@@ -25,6 +25,46 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-qingdao-departure-2026",
+        title: "IVE viaja a Qingdao desde el Aeropuerto de Incheon para cumplir su agenda internacional",
+        category: "Eventos",
+        date: "3 de diciembre de 2026",
+        isoDate: "2026-12-03",
+        isWeekly: true,
+        image: "img/ive-gala.jpg",
+        imageAlt: "Integrantes de IVE rumbo a compromisos internacionales de diciembre de 2026",
+        summary: "Yujin, Gaeul, Wonyoung, Liz y Leeseo partieron la mañana del 3 de diciembre rumbo a China para participar en compromisos internacionales y un encuentro de firmas con DIVE.",
+        content: [
+            "La mañana del 3 de diciembre de 2026, integrantes de IVE (Jang Wonyoung, An Yujin, Liz, Gaeul y Leeseo) partieron desde la Terminal 1 del Aeropuerto Internacional de Incheon rumbo a Qingdao, China, para cumplir una nueva parada de su agenda internacional.",
+            "Según reportes de medios surcoreanos como Newsen, el viaje responde a compromisos promocionales y un evento de firma de autógrafos con seguidores locales, donde las artistas captaron la atención de la prensa con sus estilos invernales de aeropuerto.",
+            "La agenda internacional del grupo continúa especialmente activa en esta primera semana de diciembre, luego de celebrar su quinto aniversario debut, estrenar \"Renegade\" junto a PUBG y prepararse para próximas apariciones de fin de año en Asia y Europa."
+        ],
+        source: "Newsen · Agenda Internacional IVE · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-ugg-holiday-2026",
+        title: "Jang Wonyoung cautiva en el evento festivo de UGG en Seúl y es tendencia con su moño alto",
+        category: "Moda y Redes",
+        date: "2 de diciembre de 2026",
+        isoDate: "2026-12-02",
+        isWeekly: true,
+        image: "img/news-wonyoung-ugg-holiday-2026.jpg",
+        imageAlt: "Jang Wonyoung en el photocall del evento festivo de UGG en Dosan",
+        summary: "La embajadora Asia-Pacífico de UGG brilló el 1 de diciembre en la tienda insignia de Dosan y volvió a viralizarse en redes al compartir sus retratos invernales de cuello alto.",
+        content: [
+            "El 1 de diciembre de 2026, Jang Wonyoung asistió al photocall del evento festivo de UGG celebrado en la tienda insignia de Dosan en Sinsa-dong, Gangnam, en su rol oficial como embajadora Asia-Pacífico de la marca.",
+            "Para la ocasión lució un cárdigan tejido sobre un suéter blanco de cuello alto, minifalda beige, bufanda de rombos y botas altas de UGG con lazos, además de posar con su característico gesto de orejas de conejo ante la prensa.",
+            "Al día siguiente, la artista publicó en sus redes sociales fotografías adicionales luciendo el suéter blanco de cuello alto y un recogido alto voluminoso, desatando elogios en medios como Chosun y comunidades en línea por su estética invernal."
+        ],
+        videos: [
+            {
+                title: "JANG WONYOUNG en el UGG Photocall (2026.12.01 · Newsen)",
+                youtubeId: "ldL-qLSQ1DU"
+            }
+        ],
+        source: "Chosun · Maeil Business · Koreaboo · Newsen · Diciembre 2026"
+    },
+    {
         id: "news-ive-5th-anniversary-kspo-encore",
         title: "IVE celebra su 5.º aniversario con transmisión especial y confirma encore \"SHOW WHAT I AM\" en el KSPO DOME",
         category: "Eventos",
@@ -53,7 +93,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "30 de noviembre de 2026",
         isoDate: "2026-11-30",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-dive-into-minive-hk.jpg",
         imageAlt: "Cartel promocional de la tienda pop-up DIVE INTO MINIVE en Hong Kong",
         summary: "La experiencia oficial protagonizada por los personajes MINIVE abrirá sus puertas en Hopewell Mall del 4 al 20 de diciembre de 2026 con mercancía exclusiva.",
@@ -70,7 +110,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "28 de noviembre de 2026",
         isoDate: "2026-11-28",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-rei-tiktok.jpg",
         imageAlt: "Rei de IVE celebrando el lanzamiento de su cuenta personal de TikTok",
         summary: "La integrante de IVE estrenó su perfil individual en TikTok con videos de bienvenida y tendencias creativas que acumularon rápidamente miles de interacciones de DIVE.",

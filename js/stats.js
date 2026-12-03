@@ -123,6 +123,7 @@ const iveAlbumsData = [
         tracks: "Looks Can Kill, SNAKESKIN, Mirror Mirror",
         sales: "1.05M+ · Million Seller",
         accent: "#ff2e93",
+        cover: "img/album-lkc.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -134,6 +135,7 @@ const iveAlbumsData = [
         tracks: "BANG BANG, BLACKHOLE",
         sales: "960K+ · 3x Platinum KMCA",
         accent: "#5ce1e6",
+        cover: "img/album-revive.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -145,6 +147,7 @@ const iveAlbumsData = [
         tracks: "Sencillo principal de la era Secret",
         sales: "1.10M+ · Million Seller",
         accent: "#b78bfa",
+        cover: "img/album-ivesecret.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -156,6 +159,7 @@ const iveAlbumsData = [
         tracks: "REBEL HEART, ATTITUDE",
         sales: "1.40M+ · Top Ventas 2025",
         accent: "#ff5cb1",
+        cover: "img/album-empathy.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -167,6 +171,7 @@ const iveAlbumsData = [
         tracks: "HEYA, Accendio",
         sales: "1.35M+ · Million Certified",
         accent: "#4e2a84",
+        cover: "img/album-switch.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -178,6 +183,7 @@ const iveAlbumsData = [
         tracks: "Baddie, Either Way, Off The Record",
         sales: "1.88M+ · Multi-Million KMCA",
         accent: "#2d1b69",
+        cover: "img/album-mine.jpg",
         url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
     },
     {
@@ -189,6 +195,7 @@ const iveAlbumsData = [
         tracks: "I AM, Kitsch, Blue Blood",
         sales: "1.71M+ · Álbum del Año MMA",
         accent: "#17102c",
+        cover: "img/album-ive.jpg",
         url: "https://open.spotify.com/album/44o1vxlF7j6J82iCZZYqV6"
     },
     {
@@ -200,6 +207,7 @@ const iveAlbumsData = [
         tracks: "After LIKE, My Satisfaction",
         sales: "1.77M+ · Million Certified",
         accent: "#19a9b5",
+        cover: "img/album-afterlike.jpg",
         url: "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG"
     },
     {
@@ -211,6 +219,7 @@ const iveAlbumsData = [
         tracks: "LOVE DIVE, ROYAL",
         sales: "1.05M+ · Canción del Año",
         accent: "#d61c77",
+        cover: "img/album-lovedive.jpg",
         url: "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi"
     },
     {
@@ -222,6 +231,7 @@ const iveAlbumsData = [
         tracks: "ELEVEN, Take It",
         sales: "580K+ · 2x Platinum KMCA",
         accent: "#2c2447",
+        cover: "img/album-eleven.jpg",
         url: "https://open.spotify.com/track/7n2FZQsaLb7ZRfRPfEeIvr"
     }
 ];
@@ -380,16 +390,21 @@ document.addEventListener("DOMContentLoaded", () => {
         if (albumsGridEl) {
             albumsGridEl.innerHTML = filtered.map((album) => `
                 <article class="album-card" style="border-top-color: ${album.accent};">
-                    <div class="album-card-head">
-                        <span class="gq-kicker">${album.format}</span>
-                        <span class="album-year-badge">${album.year}</span>
-                    </div>
-                    <h3>${album.title}</h3>
-                    <p class="album-date">${album.date}</p>
-                    <p class="album-tracks"><strong>Sencillos:</strong> ${album.tracks}</p>
-                    <div class="album-card-foot">
-                        <span class="album-sales-pill">${album.sales}</span>
-                        <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="gq-read-link">Spotify ↗</a>
+                    <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="album-cover-wrap" aria-label="Escuchar ${album.title} en Spotify">
+                        <img src="${album.cover}" alt="Portada oficial del álbum ${album.title} de IVE" loading="lazy">
+                        <span class="album-cover-year">${album.year}</span>
+                    </a>
+                    <div class="album-card-body">
+                        <div class="album-card-head">
+                            <span class="gq-kicker">${album.format}</span>
+                            <span class="album-date">${album.date}</span>
+                        </div>
+                        <h3>${album.title}</h3>
+                        <p class="album-tracks"><strong>Sencillos:</strong> ${album.tracks}</p>
+                        <div class="album-card-foot">
+                            <span class="album-sales-pill">${album.sales}</span>
+                            <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="gq-read-link">Spotify ↗</a>
+                        </div>
                     </div>
                 </article>
             `).join("");
@@ -399,7 +414,12 @@ document.addEventListener("DOMContentLoaded", () => {
             tableBodyEl.innerHTML = filtered.map((album) => `
                 <tr>
                     <td>${album.year}</td>
-                    <td><strong>${album.title}</strong></td>
+                    <td>
+                        <div class="table-album-cell">
+                            <img src="${album.cover}" alt="Portada ${album.title}" class="table-album-thumb" loading="lazy">
+                            <strong>${album.title}</strong>
+                        </div>
+                    </td>
                     <td>${album.format}</td>
                     <td>${album.tracks}</td>
                     <td>${album.sales}</td>

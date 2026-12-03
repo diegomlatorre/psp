@@ -1,74 +1,98 @@
-// Radio IVE (DiVE FM) - Estaciones embebidas oficiales de Spotify y enlaces a YouTube Music
+// Radio IVE (DiVE FM) - Reproductor oficial en YouTube Music con accesos de referencia a Spotify y Apple Music
 const iveRadioStations = [
     {
-        title: "Radio Oficial IVE (Top Hits)",
-        subtitle: "Mix completo · Era Looks Can Kill & éxitos globales",
-        tag: "Radio",
-        embedUrl: "https://open.spotify.com/embed/artist/6RHTUrRF63xao58xh9FXYJ?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+Looks+Can+Kill",
-        height: 352
+        title: "Renegade (THE SQUAD)",
+        subtitle: "Sencillo colaborativo oficial (2026) · PUBG x IVE",
+        tag: "Nuevo",
+        youtubeId: "Zsxo-9dW_2Y",
+        ytMusicUrl: "https://music.youtube.com/watch?v=Zsxo-9dW_2Y"
     },
     {
-        title: "I've IVE (Álbum Completo)",
-        subtitle: "Studio Album (2023) · I AM, Kitsch, Blue Blood",
-        tag: "Álbum",
-        embedUrl: "https://open.spotify.com/embed/album/44o1vxlF7j6J82iCZZYqV6?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/album/44o1vxlF7j6J82iCZZYqV6",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+Ive+IVE+album",
-        height: 352
-    },
-    {
-        title: "LOVE DIVE",
-        subtitle: "Single Album: LOVE DIVE (2022) · Daesang Song of the Year",
-        tag: "Track",
-        embedUrl: "https://open.spotify.com/embed/track/0Q5VnK2DYzRyfqQRJuUtvi?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+LOVE+DIVE",
-        height: 352
-    },
-    {
-        title: "After LIKE",
-        subtitle: "Single Album: After LIKE (2022) · Himno Disco-Pop",
-        tag: "Track",
-        embedUrl: "https://open.spotify.com/embed/track/2gYj9lubBorOPIVWsTXugG?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+After+LIKE",
-        height: 352
+        title: "BANG BANG",
+        subtitle: "2nd Studio Album: REVIVE+ (2026) · Daesang MMA 2026",
+        tag: "2026",
+        youtubeId: "9qkpcLK422o",
+        ytMusicUrl: "https://music.youtube.com/watch?v=9qkpcLK422o"
     },
     {
         title: "I AM",
-        subtitle: "Studio Album: I've IVE (2023) · Tema Insignia",
-        tag: "Track",
-        embedUrl: "https://open.spotify.com/embed/track/70t7Q6ayG6ZgTYmJWcnkUM?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/track/70t7Q6ayG6ZgTYmJWcnkUM",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+I+AM",
-        height: 352
+        subtitle: "1st Studio Album: I've IVE (2023) · Perfect All-Kill",
+        tag: "Hit",
+        youtubeId: "6ZUIwj3FgUY",
+        ytMusicUrl: "https://music.youtube.com/watch?v=6ZUIwj3FgUY"
+    },
+    {
+        title: "LOVE DIVE",
+        subtitle: "2nd Single Album (2022) · Song of the Year Grand Slam",
+        tag: "Daesang",
+        youtubeId: "Y8JFxS1HlDo",
+        ytMusicUrl: "https://music.youtube.com/watch?v=Y8JFxS1HlDo"
+    },
+    {
+        title: "After LIKE",
+        subtitle: "3rd Single Album (2022) · Himno Disco-Pop PAK",
+        tag: "PAK",
+        youtubeId: "F0B7HDiY-10",
+        ytMusicUrl: "https://music.youtube.com/watch?v=F0B7HDiY-10"
     },
     {
         title: "ELEVEN",
-        subtitle: "Single Album: ELEVEN (2021) · Sencillo Debut",
-        tag: "Track",
-        embedUrl: "https://open.spotify.com/embed/track/7n2FZQsaLb7ZRfRPfEeIvr?utm_source=generator&theme=0",
-        spotifyUrl: "https://open.spotify.com/track/7n2FZQsaLb7ZRfRPfEeIvr",
-        ytMusicUrl: "https://music.youtube.com/search?q=IVE+ELEVEN",
-        height: 352
+        subtitle: "1st Single Album (2021) · Sencillo Debut",
+        tag: "Debut",
+        youtubeId: "--FmExEAsM8",
+        ytMusicUrl: "https://music.youtube.com/watch?v=--FmExEAsM8"
     }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
     const playlistEl = document.getElementById("radioPlaylist");
-    const iframeEl = document.getElementById("spotifyRadioIframe");
+    const embedHostEl = document.getElementById("ytMusicEmbedHost");
     const statusTextEl = document.getElementById("radioStatusText");
     const stationDescEl = document.getElementById("radioStationDesc");
-    const spotifyLinkEl = document.getElementById("radioSpotifyLink");
     const ytMusicLinkEl = document.getElementById("radioYtMusicLink");
 
-    if (!playlistEl || !iframeEl) {
+    if (!playlistEl || !embedHostEl) {
         return;
     }
 
+    const isFileProtocol = window.location.protocol === "file:";
     let activeIndex = 0;
+
+    const renderPlayer = (station) => {
+        const embedUrl = `https://www.youtube-nocookie.com/embed/${station.youtubeId}?rel=0`;
+        const maxResThumb = `https://i.ytimg.com/vi/${station.youtubeId}/maxresdefault.jpg`;
+        const fallbackThumb = `https://i.ytimg.com/vi/${station.youtubeId}/hqdefault.jpg`;
+
+        if (isFileProtocol) {
+            embedHostEl.innerHTML = `
+                <a href="${station.ytMusicUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback radio-yt-preview" aria-label="Reproducir ${station.title} en YouTube Music">
+                    <img src="${maxResThumb}" alt="${station.title} - IVE" onerror="this.onerror=null;this.src='${fallbackThumb}';">
+                    <span class="news-video-play-btn" aria-hidden="true">
+                        <svg viewBox="0 0 68 48" width="68" height="48">
+                            <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
+                            <path d="M45 24 27 14v20" fill="#ffffff"></path>
+                        </svg>
+                    </span>
+                    <span class="news-video-badge">Reproducir en YouTube Music ↗</span>
+                </a>
+            `;
+            return;
+        }
+
+        embedHostEl.innerHTML = `
+            <div class="news-video-frame radio-yt-embed">
+                <iframe
+                    id="ytMusicRadioIframe"
+                    src="${embedUrl}"
+                    title="YouTube Music: ${station.title} - IVE"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
+        `;
+    };
 
     const renderStationList = () => {
         playlistEl.innerHTML = "";
@@ -90,18 +114,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const selectStation = (index) => {
         activeIndex = index;
         const station = iveRadioStations[activeIndex];
-        iframeEl.src = station.embedUrl;
-        iframeEl.height = String(station.height);
-        iframeEl.title = "Spotify Embed: " + station.title;
+        renderPlayer(station);
 
         if (statusTextEl) {
             statusTextEl.textContent = "EN EL AIRE · " + station.title;
         }
         if (stationDescEl) {
             stationDescEl.innerHTML = `<strong>Estación actual:</strong> ${station.title}: ${station.subtitle}.`;
-        }
-        if (spotifyLinkEl) {
-            spotifyLinkEl.href = station.spotifyUrl;
         }
         if (ytMusicLinkEl) {
             ytMusicLinkEl.href = station.ytMusicUrl;
@@ -121,5 +140,5 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 
-    renderStationList();
+    selectStation(0);
 });

@@ -7,7 +7,7 @@ const topGlobalData = [
         peak: "#15 Billboard Global 200",
         metric: "514M streams",
         pct: 100,
-        url: "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi"
+        url: "https://music.youtube.com/watch?v=Y8JFxS1HlDo"
     },
     {
         rank: "02",
@@ -16,7 +16,7 @@ const topGlobalData = [
         peak: "#48 Billboard Global 200",
         metric: "494M streams",
         pct: 96,
-        url: "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG"
+        url: "https://music.youtube.com/watch?v=F0B7HDiY-10"
     },
     {
         rank: "03",
@@ -25,7 +25,7 @@ const topGlobalData = [
         peak: "#21 Billboard Global 200",
         metric: "439M streams",
         pct: 85,
-        url: "https://open.spotify.com/track/70t7Q6ayG6ZgTYmJWcnkUM"
+        url: "https://music.youtube.com/watch?v=6ZUIwj3FgUY"
     },
     {
         rank: "04",
@@ -34,7 +34,7 @@ const topGlobalData = [
         peak: "#68 Billboard Global 200",
         metric: "390M streams",
         pct: 76,
-        url: "https://open.spotify.com/track/7n2FZQsaLb7ZRfRPfEeIvr"
+        url: "https://music.youtube.com/watch?v=--FmExEAsM8"
     },
     {
         rank: "05",
@@ -43,7 +43,7 @@ const topGlobalData = [
         peak: "#61 Billboard Global 200",
         metric: "245M+ streams",
         pct: 52,
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=9qkpcLK422o"
     },
     {
         rank: "06",
@@ -52,7 +52,7 @@ const topGlobalData = [
         peak: "#97 Billboard Global 200",
         metric: "220M+ streams",
         pct: 46,
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=g36q0ZLvygQ"
     }
 ];
 
@@ -64,7 +64,7 @@ const topKoreaData = [
         badge: "#1 Anual Circle",
         detail: "4 semanas consecutivas #1 en Circle Digital · Canción #1 de 2022 en Corea",
         pct: 100,
-        url: "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi"
+        url: "https://music.youtube.com/watch?v=Y8JFxS1HlDo"
     },
     {
         rank: "02",
@@ -73,7 +73,7 @@ const topKoreaData = [
         badge: "Perfect All-Kill",
         detail: "#1 en Melon, Genie, Bugs, FLO y Circle Digital · Himno de I've IVE",
         pct: 95,
-        url: "https://open.spotify.com/track/70t7Q6ayG6ZgTYmJWcnkUM"
+        url: "https://music.youtube.com/watch?v=6ZUIwj3FgUY"
     },
     {
         rank: "03",
@@ -82,7 +82,7 @@ const topKoreaData = [
         badge: "Perfect All-Kill",
         detail: "#1 en Circle Digital e iChart · 14 victorias en programas musicales",
         pct: 92,
-        url: "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG"
+        url: "https://music.youtube.com/watch?v=F0B7HDiY-10"
     },
     {
         rank: "04",
@@ -91,7 +91,7 @@ const topKoreaData = [
         badge: "PAK · MMA Daesang",
         detail: "Perfect All-Kill en 2026 · Ganadora de Best Song of the Year en MMA 2026",
         pct: 89,
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=9qkpcLK422o"
     },
     {
         rank: "05",
@@ -100,7 +100,7 @@ const topKoreaData = [
         badge: "Perfect All-Kill",
         detail: "#1 Circle Digital y primer PAK femenino de 2025 en Corea del Sur",
         pct: 84,
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=g36q0ZLvygQ"
     },
     {
         rank: "06",
@@ -109,7 +109,7 @@ const topKoreaData = [
         badge: "Perfect All-Kill",
         detail: "Prelanzamiento #1 en todas las plataformas coreanas antes de I've IVE",
         pct: 80,
-        url: "https://open.spotify.com/album/44o1vxlF7j6J82iCZZYqV6"
+        url: "https://music.youtube.com/watch?v=pG6iaOMV46I"
     }
 ];
 
@@ -124,7 +124,7 @@ const iveAlbumsData = [
         sales: "1.05M+ · Million Seller",
         accent: "#ff2e93",
         cover: "img/album-lkc.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/search?q=IVE+Looks+Can+Kill"
     },
     {
         year: "2026",
@@ -136,7 +136,7 @@ const iveAlbumsData = [
         sales: "960K+ · 3x Platinum KMCA",
         accent: "#5ce1e6",
         cover: "img/album-revive.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=9qkpcLK422o"
     },
     {
         year: "2025",
@@ -148,7 +148,7 @@ const iveAlbumsData = [
         sales: "1.10M+ · Million Seller",
         accent: "#b78bfa",
         cover: "img/album-ivesecret.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/search?q=IVE+SECRET"
     },
     {
         year: "2025",
@@ -160,7 +160,7 @@ const iveAlbumsData = [
         sales: "1.40M+ · Top Ventas 2025",
         accent: "#ff5cb1",
         cover: "img/album-empathy.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=g36q0ZLvygQ"
     },
     {
         year: "2024",
@@ -172,7 +172,7 @@ const iveAlbumsData = [
         sales: "1.35M+ · Million Certified",
         accent: "#4e2a84",
         cover: "img/album-switch.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=07EzMbVH3QE"
     },
     {
         year: "2023",
@@ -184,7 +184,7 @@ const iveAlbumsData = [
         sales: "1.88M+ · Multi-Million KMCA",
         accent: "#2d1b69",
         cover: "img/album-mine.jpg",
-        url: "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        url: "https://music.youtube.com/watch?v=Da4P2uT4mVc"
     },
     {
         year: "2023",
@@ -196,7 +196,7 @@ const iveAlbumsData = [
         sales: "1.71M+ · Álbum del Año MMA",
         accent: "#17102c",
         cover: "img/album-ive.jpg",
-        url: "https://open.spotify.com/album/44o1vxlF7j6J82iCZZYqV6"
+        url: "https://music.youtube.com/watch?v=6ZUIwj3FgUY"
     },
     {
         year: "2022",
@@ -208,7 +208,7 @@ const iveAlbumsData = [
         sales: "1.77M+ · Million Certified",
         accent: "#19a9b5",
         cover: "img/album-afterlike.jpg",
-        url: "https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG"
+        url: "https://music.youtube.com/watch?v=F0B7HDiY-10"
     },
     {
         year: "2022",
@@ -220,7 +220,7 @@ const iveAlbumsData = [
         sales: "1.05M+ · Canción del Año",
         accent: "#d61c77",
         cover: "img/album-lovedive.jpg",
-        url: "https://open.spotify.com/track/0Q5VnK2DYzRyfqQRJuUtvi"
+        url: "https://music.youtube.com/watch?v=Y8JFxS1HlDo"
     },
     {
         year: "2021",
@@ -232,7 +232,7 @@ const iveAlbumsData = [
         sales: "580K+ · 2x Platinum KMCA",
         accent: "#2c2447",
         cover: "img/album-eleven.jpg",
-        url: "https://open.spotify.com/track/7n2FZQsaLb7ZRfRPfEeIvr"
+        url: "https://music.youtube.com/watch?v=--FmExEAsM8"
     }
 ];
 
@@ -355,7 +355,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <span class="chart-bar-fill" style="width: ${item.pct}%;"></span>
                         </div>
                     </div>
-                    <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="chart-play-link" aria-label="Escuchar ${item.title} en Spotify">Spotify ↗</a>
+                    <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="chart-play-link" aria-label="Escuchar ${item.title} en YouTube Music">YT Music ↗</a>
                 </li>
             `).join("");
         }
@@ -376,7 +376,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <span class="chart-bar-fill chart-bar-fill-kr" style="width: ${item.pct}%;"></span>
                         </div>
                     </div>
-                    <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="chart-play-link" aria-label="Escuchar ${item.title} en Spotify">Oír ↗</a>
+                    <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="chart-play-link" aria-label="Escuchar ${item.title} en YouTube Music">YT Music ↗</a>
                 </li>
             `).join("");
         }
@@ -390,7 +390,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (albumsGridEl) {
             albumsGridEl.innerHTML = filtered.map((album) => `
                 <article class="album-card" style="border-top-color: ${album.accent};">
-                    <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="album-cover-wrap" aria-label="Escuchar ${album.title} en Spotify">
+                    <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="album-cover-wrap" aria-label="Escuchar ${album.title} en YouTube Music">
                         <img src="${album.cover}" alt="Portada oficial del álbum ${album.title} de IVE" loading="lazy">
                         <span class="album-cover-year">${album.year}</span>
                     </a>
@@ -403,7 +403,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <p class="album-tracks"><strong>Sencillos:</strong> ${album.tracks}</p>
                         <div class="album-card-foot">
                             <span class="album-sales-pill">${album.sales}</span>
-                            <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="gq-read-link">Spotify ↗</a>
+                            <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="gq-read-link">YouTube Music ↗</a>
                         </div>
                     </div>
                 </article>
@@ -423,7 +423,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <td>${album.format}</td>
                     <td>${album.tracks}</td>
                     <td>${album.sales}</td>
-                    <td><a href="${album.url}" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a></td>
+                    <td><a href="${album.url}" target="_blank" rel="noopener noreferrer">Escuchar en YouTube Music ↗</a></td>
                 </tr>
             `).join("");
         }

@@ -3171,3 +3171,25 @@ main {
         grid-column: 2;
     }
 }
+
+
+/* Reproductor YouTube Music y botones de referencia (Spotify / Apple Music) */
+
+.radio-yt-frame {
+    min-height: auto;
+    padding: 0;
+}
+
+.radio-yt-embed,
+.radio-yt-preview {
+    border: 0;
+    border-radius: 10px;
+}
+
+.radio-platform-links,
+.stats-platform-refs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+}

@@ -1,46 +1,46 @@
-// Radio IVE (DiVE FM) - Reproductor oficial en YouTube Music con accesos de referencia a Spotify y Apple Music
+// Radio IVE (DiVE FM) - Reproductor embebido oficial de YouTube con accesos de referencia a Spotify y Apple Music
 const iveRadioStations = [
     {
         title: "Renegade (THE SQUAD)",
         subtitle: "Sencillo colaborativo oficial (2026) · PUBG x IVE",
         tag: "Nuevo",
         youtubeId: "Zsxo-9dW_2Y",
-        ytMusicUrl: "https://music.youtube.com/watch?v=Zsxo-9dW_2Y"
+        youtubeUrl: "https://www.youtube.com/watch?v=Zsxo-9dW_2Y"
     },
     {
         title: "BANG BANG",
         subtitle: "2nd Studio Album: REVIVE+ (2026) · Daesang MMA 2026",
         tag: "2026",
         youtubeId: "9qkpcLK422o",
-        ytMusicUrl: "https://music.youtube.com/watch?v=9qkpcLK422o"
+        youtubeUrl: "https://www.youtube.com/watch?v=9qkpcLK422o"
     },
     {
         title: "I AM",
         subtitle: "1st Studio Album: I've IVE (2023) · Perfect All-Kill",
         tag: "Hit",
         youtubeId: "6ZUIwj3FgUY",
-        ytMusicUrl: "https://music.youtube.com/watch?v=6ZUIwj3FgUY"
+        youtubeUrl: "https://www.youtube.com/watch?v=6ZUIwj3FgUY"
     },
     {
         title: "LOVE DIVE",
         subtitle: "2nd Single Album (2022) · Song of the Year Grand Slam",
         tag: "Daesang",
         youtubeId: "Y8JFxS1HlDo",
-        ytMusicUrl: "https://music.youtube.com/watch?v=Y8JFxS1HlDo"
+        youtubeUrl: "https://www.youtube.com/watch?v=Y8JFxS1HlDo"
     },
     {
         title: "After LIKE",
         subtitle: "3rd Single Album (2022) · Himno Disco-Pop PAK",
         tag: "PAK",
         youtubeId: "F0B7HDiY-10",
-        ytMusicUrl: "https://music.youtube.com/watch?v=F0B7HDiY-10"
+        youtubeUrl: "https://www.youtube.com/watch?v=F0B7HDiY-10"
     },
     {
         title: "ELEVEN",
         subtitle: "1st Single Album (2021) · Sencillo Debut",
         tag: "Debut",
         youtubeId: "--FmExEAsM8",
-        ytMusicUrl: "https://music.youtube.com/watch?v=--FmExEAsM8"
+        youtubeUrl: "https://www.youtube.com/watch?v=--FmExEAsM8"
     }
 ];
 
@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const embedHostEl = document.getElementById("ytMusicEmbedHost");
     const statusTextEl = document.getElementById("radioStatusText");
     const stationDescEl = document.getElementById("radioStationDesc");
-    const ytMusicLinkEl = document.getElementById("radioYtMusicLink");
+    const ytLinkEl = document.getElementById("radioYtMusicLink");
 
     if (!playlistEl || !embedHostEl) {
         return;
@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (isFileProtocol) {
             embedHostEl.innerHTML = `
-                <a href="${station.ytMusicUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback radio-yt-preview" aria-label="Reproducir ${station.title} en YouTube Music">
+                <a href="${station.youtubeUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback radio-yt-preview" aria-label="Reproducir ${station.title} en YouTube">
                     <img src="${maxResThumb}" alt="${station.title} - IVE" onerror="this.onerror=null;this.src='${fallbackThumb}';">
                     <span class="news-video-play-btn" aria-hidden="true">
                         <svg viewBox="0 0 68 48" width="68" height="48">
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <path d="M45 24 27 14v20" fill="#ffffff"></path>
                         </svg>
                     </span>
-                    <span class="news-video-badge">Reproducir en YouTube Music ↗</span>
+                    <span class="news-video-badge">Reproducir en YouTube ↗</span>
                 </a>
             `;
             return;
@@ -82,9 +82,9 @@ document.addEventListener("DOMContentLoaded", () => {
         embedHostEl.innerHTML = `
             <div class="news-video-frame radio-yt-embed">
                 <iframe
-                    id="ytMusicRadioIframe"
+                    id="ytRadioIframe"
                     src="${embedUrl}"
-                    title="YouTube Music: ${station.title} - IVE"
+                    title="YouTube: ${station.title} - IVE"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen
@@ -122,8 +122,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (stationDescEl) {
             stationDescEl.innerHTML = `<strong>Estación actual:</strong> ${station.title}: ${station.subtitle}.`;
         }
-        if (ytMusicLinkEl) {
-            ytMusicLinkEl.href = station.ytMusicUrl;
+        if (ytLinkEl) {
+            ytLinkEl.href = station.youtubeUrl;
         }
 
         renderStationList();

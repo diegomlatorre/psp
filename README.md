@@ -26,10 +26,3 @@ También puedes usar el servidor de desarrollo de Webpack incluido en `package.j
 npm install
 npm start
 ```
-
-## Publicación en GitHub Pages
-
-1. Ve a **Settings → Pages** en tu repositorio de GitHub.
-2. En **Build and deployment → Source**, elige **Deploy from a branch**.
-3. Selecciona la rama **`main`** y la carpeta **`/ (root)`**, luego guarda.
-4. En unos minutos tu portal quedará en línea en `https://<tu-usuario>.github.io/<nombre-del-repo>/`.

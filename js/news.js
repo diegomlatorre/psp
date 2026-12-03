@@ -31,13 +31,19 @@ const diveNewsData = [
         date: "3 de diciembre de 2026",
         isoDate: "2026-12-03",
         isWeekly: true,
-        image: "img/ive-gala.jpg",
-        imageAlt: "Integrantes de IVE rumbo a compromisos internacionales de diciembre de 2026",
+        image: "img/news-ive-qingdao-departure-2026.jpg",
+        imageAlt: "Salida de IVE desde el Aeropuerto Internacional de Incheon rumbo a Qingdao (Newsen)",
         summary: "Yujin, Gaeul, Wonyoung, Liz y Leeseo partieron la mañana del 3 de diciembre rumbo a China para participar en compromisos internacionales y un encuentro de firmas con DIVE.",
         content: [
             "La mañana del 3 de diciembre de 2026, integrantes de IVE (Jang Wonyoung, An Yujin, Liz, Gaeul y Leeseo) partieron desde la Terminal 1 del Aeropuerto Internacional de Incheon rumbo a Qingdao, China, para cumplir una nueva parada de su agenda internacional.",
             "Según reportes de medios surcoreanos como Newsen, el viaje responde a compromisos promocionales y un evento de firma de autógrafos con seguidores locales, donde las artistas captaron la atención de la prensa con sus estilos invernales de aeropuerto.",
             "La agenda internacional del grupo continúa especialmente activa en esta primera semana de diciembre, luego de celebrar su quinto aniversario debut, estrenar \"Renegade\" junto a PUBG y prepararse para próximas apariciones de fin de año en Asia y Europa."
+        ],
+        videos: [
+            {
+                title: "IVE ICN Airport Departure (2026.12.03 · Newsen)",
+                youtubeId: "8CpH3-ojVMg"
+            }
         ],
         source: "Newsen · Agenda Internacional IVE · Diciembre 2026"
     },

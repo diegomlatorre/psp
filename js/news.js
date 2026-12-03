@@ -134,7 +134,7 @@ const diveNewsData = [
         date: "27 de noviembre de 2026",
         isoDate: "2026-11-27",
         isWeekly: false,
-        image: "img/ive-gala.jpg",
+        image: "img/ive-5th-anniversary-berriez.jpg",
         imageAlt: "IVE celebrando junto a DIVE de cara a su quinto aniversario debut",
         summary: "Starship Entertainment confirmó una transmisión en vivo el 1 de diciembre a las 6:00 PM KST en Berriz, acompañada de una dinámica interactiva para el fandom.",
         content: [

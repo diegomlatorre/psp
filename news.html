@@ -1,0 +1,86 @@
+<!-- Historico de noticias de IVE - DiVE Community Portal -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiVE Community Portal - Histórico de Noticias</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;0,800;1,600&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ive-theme.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-bar">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="img/logo.png" alt="Logo DiVE Community Portal">
+                <span class="brand-text">
+                    <span class="brand-title">DiVE Community Portal</span>
+                    <span class="brand-subtitle">Looks Can Kill Edition · IVE</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación">☰</button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="news.html" class="active">Noticias</a></li>
+                    <li><a href="members.html">Conoce a las Integrantes</a></li>
+                    <li><a href="stats.html">Estadísticas y Discografía</a></li>
+                    <li><a href="forum.html" class="nav-forum-btn">Foro DiVE</a></li>
+                    <li><a href="forum-register.html">Registro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>Histórico de Noticias de IVE</h1>
+            <p>Archivo cronológico con las novedades de la semana, premios, lanzamientos discográficos, apariciones de moda y próximos eventos de IVE.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="forum-toolbar">
+                    <div class="filter-bar" id="newsCategoryFilters" style="margin-bottom: 0;" role="group" aria-label="Filtrar noticias por categoría">
+                        <button type="button" class="filter-chip active" data-news-cat="Todas">Todas</button>
+                        <button type="button" class="filter-chip" data-news-cat="Premios">Premios</button>
+                        <button type="button" class="filter-chip" data-news-cat="Lanzamientos">Lanzamientos</button>
+                        <button type="button" class="filter-chip" data-news-cat="Moda y Redes">Moda y Redes</button>
+                        <button type="button" class="filter-chip" data-news-cat="Eventos">Eventos</button>
+                    </div>
+
+                    <div class="form-field" style="min-width: 240px;">
+                        <input type="search" id="newsSearchInput" placeholder="Buscar en el histórico..." aria-label="Buscar noticias">
+                    </div>
+                </div>
+
+                <div class="news-grid" id="archiveNewsGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <p>&copy; 2026 DiVE Community Portal. Proyecto PSP (Politécnico Grancolombiano).</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="members.html">Integrantes</a>
+                <a href="stats.html">Estadísticas</a>
+                <a href="forum.html">Foro</a>
+                <a href="forum-register.html">Registro</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>

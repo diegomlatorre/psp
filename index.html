@@ -1,0 +1,236 @@
+<!-- Pagina principal de DiVE Community Portal (Edicion Editorial GQ x Vogue) -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiVE Community Portal - Edición Digital IVE</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;0,800;1,600&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ive-theme.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-bar">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="img/logo.png" alt="Logo DiVE Community Portal">
+                <span class="brand-text">
+                    <span class="brand-title">DiVE Community Portal</span>
+                    <span class="brand-subtitle">Looks Can Kill Edition · IVE</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación">☰</button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="news.html">Noticias</a></li>
+                    <li><a href="members.html">Conoce a las Integrantes</a></li>
+                    <li><a href="stats.html">Estadísticas y Discografía</a></li>
+                    <li><a href="forum.html" class="nav-forum-btn">Foro DiVE</a></li>
+                    <li><a href="forum-register.html">Registro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Portada Editorial GQ x Vogue: Masthead + Historia de Portada + Columna Ultima Hora -->
+        <section class="gq-frontpage-section" id="gqCoverSection">
+            <div class="container">
+                <div class="gq-masthead-bar">
+                    <div class="gq-masthead-meta">
+                        <span class="gq-edition-pill">Edición Digital · IVE</span>
+                        <span class="gq-masthead-edition">5th EP Looks Can Kill · Actualización Diaria</span>
+                    </div>
+                    <div class="gq-masthead-links">
+                        <a href="news.html">Archivo de Noticias</a>
+                        <a href="#membersPreviewSection">Las 6 Protagonistas</a>
+                        <a href="#iveRadioSection">Radio &amp; Instagram</a>
+                        <a href="forum.html" class="gq-masthead-cta">Foro DiVE →</a>
+                    </div>
+                </div>
+
+                <div class="gq-frontpage-grid">
+                    <div class="gq-cover-column" id="gqCoverStory"></div>
+
+                    <aside class="gq-latest-column" aria-label="Últimas noticias de IVE">
+                        <div class="gq-latest-head">
+                            <span class="gq-kicker">Última Hora</span>
+                            <h2>Lo más reciente</h2>
+                        </div>
+                        <div class="gq-latest-list" id="gqLatestSidebar"></div>
+                        <div class="gq-latest-footer">
+                            <a href="news.html" class="gq-read-link">Explorar todas las noticias →</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seleccion Editorial: 3 historias destacadas en distintas categorias sin repetir la portada -->
+        <section class="section section-alt" id="weeklyNewsSection">
+            <div class="container">
+                <div class="section-header gq-section-header">
+                    <div>
+                        <span class="gq-kicker">Selección Editorial</span>
+                        <h2>Premios, Lanzamientos y Cultura Pop</h2>
+                        <p>Cobertura verificada de lanzamientos, galas internacionales, moda y agenda oficial de IVE.</p>
+                    </div>
+                    <a href="news.html" class="btn btn-outline-dark">Ver Histórico Completo</a>
+                </div>
+
+                <div class="news-grid" id="weeklyNewsGrid"></div>
+            </div>
+        </section>
+
+        <!-- The Roster estilo Vogue / Harper's Bazaar: retratos MMA 2026 en fila limpia -->
+        <section class="section gq-roster-section" id="membersPreviewSection">
+            <div class="container">
+                <div class="section-header gq-section-header">
+                    <div>
+                        <span class="gq-kicker">The Roster · Alfombra Roja MMA 2026</span>
+                        <h2>Las Seis Protagonistas</h2>
+                        <p>Toca cualquier retrato para abrir su ficha editorial completa, momentos icónicos y visualizador oficial de Instagram.</p>
+                    </div>
+                    <a href="members.html" class="btn btn-outline-dark">Abrir Módulo Completo</a>
+                </div>
+
+                <div class="roster-grid" id="homeMembersGrid"></div>
+            </div>
+        </section>
+
+        <!-- Bloque Oscuro Unificado: Radio Spotify IVE + Instagram Oficial @ivestarship -->
+        <section class="section section-dark" id="iveRadioSection">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="gq-kicker gq-kicker-light">Multimedia &amp; Redes en Vivo</span>
+                        <h2><a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" class="radio-heading-link">Radio IVE en Spotify</a> &amp; Instagram Oficial</h2>
+                        <p>Escucha el catálogo oficial de IVE mientras exploras la actividad reciente de @ivestarship en un mismo espacio.</p>
+                        <div class="radio-header-actions">
+                            <a href="https://music.youtube.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent">Escucha a IVE en YouTube Music</a>
+                            <a href="https://www.instagram.com/ivestarship/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Abrir @ivestarship ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="multimedia-hub-grid">
+                    <div class="radio-shell multimedia-radio-shell" id="iveRadioContainer">
+                        <div>
+                            <div class="radio-status">
+                                <span class="live-badge"><span class="live-dot"></span><span id="radioStatusText">EN EL AIRE · Radio Oficial IVE</span></span>
+                                <span class="user-pill">Spotify</span>
+                            </div>
+
+                            <div class="radio-embed-frame" id="spotifyEmbedHost">
+                                <iframe
+                                    id="spotifyRadioIframe"
+                                    src="https://open.spotify.com/embed/artist/6RHTUrRF63xao58xh9FXYJ?utm_source=generator&amp;theme=0"
+                                    height="352"
+                                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                    loading="lazy"
+                                    title="Radio oficial embebida de IVE en Spotify">
+                                </iframe>
+                            </div>
+
+                            <div class="radio-meta-bar">
+                                <p id="radioStationDesc"><strong>Estación actual:</strong> Radio Oficial de IVE: éxitos principales y era <em>Looks Can Kill</em>.</p>
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                                    <a href="https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent" id="radioSpotifyLink">Abrir en Spotify</a>
+                                    <a href="https://music.youtube.com/search?q=IVE+Looks+Can+Kill" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" id="radioYtMusicLink">YouTube Music</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="radio-station-heading">Estaciones y Canciones IVE</h3>
+                            <ul class="radio-playlist multimedia-playlist" id="radioPlaylist"></ul>
+                        </div>
+                    </div>
+
+                    <div class="ig-embed-card multimedia-ig-card" id="iveInstagramSection">
+                        <div class="ig-profile-bar">
+                            <div class="ig-profile-identity">
+                                <img src="img/logo.png" alt="Avatar IVE Official" class="ig-avatar">
+                                <div>
+                                    <strong>@ivestarship <span class="ig-verified" title="Perfil Oficial">✓</span></strong>
+                                    <small>IVE OFFICIAL · Starship Entertainment</small>
+                                </div>
+                            </div>
+                            <a href="https://www.instagram.com/ivestarship/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent">Seguir</a>
+                        </div>
+
+                        <div class="ig-iframe-wrap multimedia-ig-iframe">
+                            <iframe
+                                src="https://www.instagram.com/ivestarship/embed"
+                                title="Visualizador oficial de Instagram de @ivestarship"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <p class="ig-embed-note">¿No carga el perfil por bloqueo de cookies? Ábrelo en <a href="https://www.instagram.com/ivestarship/" target="_blank" rel="noopener noreferrer">instagram.com/ivestarship</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cierre Comunitario + Banda de Datos y Discografia -->
+        <section class="section">
+            <div class="container">
+                <div class="forum-cta-banner">
+                    <div>
+                        <h2>Participa en el Foro Comunitario DiVE</h2>
+                        <p>Comparte teorías sobre <em>Looks Can Kill</em> y <em>THE SQUAD</em>, comenta las galas de 2026 y conecta con DIVEs de todo el mundo.</p>
+                    </div>
+                    <div class="hero-actions" style="margin-bottom: 0;">
+                        <a href="forum.html" class="btn btn-accent">Entrar al Foro DiVE</a>
+                        <a href="forum-register.html" class="btn btn-outline">Crear Cuenta DiVE</a>
+                    </div>
+                </div>
+
+                <div class="gq-stats-strip">
+                    <div class="gq-stats-strip-item">
+                        <span class="gq-stats-num">5 Años</span>
+                        <span class="gq-stats-label">Desde su debut con ELEVEN (1 dic 2021)</span>
+                    </div>
+                    <div class="gq-stats-strip-item">
+                        <span class="gq-stats-num">11 Daesangs</span>
+                        <span class="gq-stats-label">Incluyendo Song of the Year en MMA 2026</span>
+                    </div>
+                    <div class="gq-stats-strip-item">
+                        <span class="gq-stats-num">Grammy 69</span>
+                        <span class="gq-stats-label">Nominación por "BANG BANG" en Asian Pop</span>
+                    </div>
+                    <div class="gq-stats-strip-action">
+                        <a href="stats.html" class="btn btn-outline-dark btn-sm">Ver Estadísticas y Discografía →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <p>&copy; 2026 DiVE Community Portal. Proyecto PSP (Politécnico Grancolombiano).</p>
+            <div class="footer-links">
+                <a href="news.html">Noticias</a>
+                <a href="members.html">Integrantes</a>
+                <a href="stats.html">Estadísticas</a>
+                <a href="forum.html">Foro</a>
+                <a href="forum-register.html">Registro</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/members.js"></script>
+    <script src="js/radio.js"></script>
+</body>
+</html>

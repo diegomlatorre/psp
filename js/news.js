@@ -1,0 +1,631 @@
+// Datos y renderizado del sistema editorial de noticias estilo GQ
+const diveNewsData = [
+    {
+        id: "news-renegade-mv-2026",
+        title: "IVE y PUBG estrenan el videoclip oficial de \"Renegade\" (THE SQUAD) con letra de Tablo",
+        category: "Lanzamientos",
+        date: "2 de diciembre de 2026",
+        isoDate: "2026-12-02",
+        isWeekly: true,
+        isFeaturedVideo: true,
+        image: "img/news-renegade-mv-2026.jpg",
+        imageAlt: "IVE en el videoclip oficial de Renegade para THE SQUAD de PUBG",
+        summary: "El sencillo inaugural de THE SQUAD ya está disponible con videoclip oficial, letra coescrita por Tablo de Epik High, mejoras de personajes en el juego y estreno en vivo confirmado en Estambul.",
+        content: [
+            "El 2 de diciembre de 2026 IVE lanzó oficialmente el sencillo y videoclip de \"Renegade\" en colaboración con PUBG: BATTLEGROUNDS y PUBG MOBILE, inaugurando el proyecto musical estacional \"THE SQUAD\" de Krafton.",
+            "La canción presenta un sonido épico inspirado en el campo de batalla con coros potentes y letra coescrita por Tablo de Epik High, centrada en avanzar con confianza y autenticidad frente a las críticas externas.",
+            "El lanzamiento llegó acompañado de una listening party en vivo, actualizaciones para los modelos legendarios de las seis integrantes dentro del juego y la confirmación de que IVE interpretará \"Renegade\" por primera vez en vivo el 11 de diciembre durante la ceremonia de apertura de PUBG UNITED 2026 en Estambul."
+        ],
+        videos: [
+            {
+                title: "THE SQUAD | IVE - \"Renegade\" MV Oficial",
+                youtubeId: "Zsxo-9dW_2Y"
+            }
+        ],
+        source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
+    },
+    {
+        id: "news-ive-5th-anniversary-kspo-encore",
+        title: "IVE celebra su 5.º aniversario con transmisión especial y confirma encore \"SHOW WHAT I AM\" en el KSPO DOME",
+        category: "Eventos",
+        date: "1 de diciembre de 2026",
+        isoDate: "2026-12-01",
+        isWeekly: true,
+        image: "img/news-ive-5th-anniversary-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE celebrando su quinto aniversario debut",
+        summary: "El grupo conmemoró cinco años desde ELEVEN con el especial en Berriz y YouTube, anunció contenido rumbo al DIVE Day del 9 de diciembre y confirmó conciertos encore en Seúl para enero de 2027.",
+        content: [
+            "El 1 de diciembre de 2026 IVE celebró oficialmente el quinto aniversario de su debut con \"ELEVEN\" reuniendo a Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo en la transmisión especial \"IVE 5TH ANNIVERSARY\" a través de Berriz y su canal oficial de YouTube.",
+            "Durante la celebración las integrantes repasaron los hitos de 2026 en segmentos como \"IVE 2026 Activity Capture\", \"IVE 5 Encounter IVE\" y la lectura de cartas anónimas \"From IVE to IVE\", agradeciendo el respaldo constante del fandom DIVE.",
+            "Starship Entertainment anunció además sorpresas exclusivas hasta el DIVE Day del 9 de diciembre y confirmó que la gira mundial \"SHOW WHAT I AM\" tendrá conciertos encore en el KSPO DOME de Seúl del 29 al 31 de enero de 2027."
+        ],
+        videos: [
+            {
+                title: "HAPPY IVE DAY · IVE Debut 5th Anniversary (Oficial)",
+                youtubeId: "w364KYdm2bg"
+            }
+        ],
+        source: "Starship Entertainment · SBS / Chosun · Diciembre 2026"
+    },
+    {
+        id: "news-dive-into-minive-hk",
+        title: "Anuncian la tienda pop-up \"DIVE INTO MINIVE\" en Hong Kong para celebrar diciembre con DIVE",
+        category: "Eventos",
+        date: "30 de noviembre de 2026",
+        isoDate: "2026-11-30",
+        isWeekly: true,
+        image: "img/news-dive-into-minive-hk.jpg",
+        imageAlt: "Cartel promocional de la tienda pop-up DIVE INTO MINIVE en Hong Kong",
+        summary: "La experiencia oficial protagonizada por los personajes MINIVE abrirá sus puertas en Hopewell Mall del 4 al 20 de diciembre de 2026 con mercancía exclusiva.",
+        content: [
+            "Como parte de la agenda internacional de cierre de año y las celebraciones del quinto aniversario de IVE, se anunció la llegada de la tienda pop-up oficial \"DIVE INTO MINIVE\" a Hong Kong.",
+            "El espacio temático estará abierto al público en Hopewell Mall del 4 al 20 de diciembre de 2026, ofreciendo zonas fotográficas y colección oficial inspirada en los personajes representativos de las seis integrantes.",
+            "La iniciativa refuerza la presencia internacional del grupo en Asia mientras los seguidores se preparan para el DIVE Day del 9 de diciembre y los conciertos encore de enero en Seúl."
+        ],
+        source: "Agenda Internacional IVE · Noviembre 2026"
+    },
+    {
+        id: "news-rei-tiktok-launch",
+        title: "Rei inaugura su cuenta personal oficial de TikTok (@reinyourheart) y enciende las redes",
+        category: "Moda y Redes",
+        date: "28 de noviembre de 2026",
+        isoDate: "2026-11-28",
+        isWeekly: true,
+        image: "img/news-rei-tiktok.jpg",
+        imageAlt: "Rei de IVE celebrando el lanzamiento de su cuenta personal de TikTok",
+        summary: "La integrante de IVE estrenó su perfil individual en TikTok con videos de bienvenida y tendencias creativas que acumularon rápidamente miles de interacciones de DIVE.",
+        content: [
+            "El 28 de noviembre de 2026 Rei sorprendió a sus seguidores al abrir oficialmente su cuenta personal de TikTok bajo el usuario @reinyourheart, ampliando su cercanía directa con el público internacional.",
+            "Desde sus primeras publicaciones de bienvenida, la rapera y vocalista de IVE destacó por su estilo visual distintivo, humor espontáneo y afinidad con las tendencias virales de la plataforma.",
+            "El lanzamiento llegó justo en la antesala de las celebraciones por el quinto aniversario del grupo, sumando un nuevo espacio para compartir detrás de cámaras y retos de baile con DIVE."
+        ],
+        source: "TikTok Oficial @reinyourheart · KFriday · Noviembre 2026"
+    },
+    {
+        id: "news-ive-5th-anniversary-berriz",
+        title: "IVE anuncia transmisión especial en Berriz y evento DIVE BEST PICK por su 5.º aniversario",
+        category: "Eventos",
+        date: "27 de noviembre de 2026",
+        isoDate: "2026-11-27",
+        isWeekly: false,
+        image: "img/ive-gala.jpg",
+        imageAlt: "IVE celebrando junto a DIVE de cara a su quinto aniversario debut",
+        summary: "Starship Entertainment confirmó una transmisión en vivo el 1 de diciembre a las 6:00 PM KST en Berriz, acompañada de una dinámica interactiva para el fandom.",
+        content: [
+            "Con motivo del quinto aniversario desde su debut el 1 de diciembre de 2021, IVE y Starship Entertainment anunciaron una celebración especial dirigida a la comunidad global de DIVE a través de la plataforma Berriz.",
+            "La transmisión en vivo oficial fue programada para el 1 de diciembre de 2026 a las 6:00 PM KST y reunirá a las seis integrantes para repasar los hitos más importantes de su trayectoria durante estos cinco años.",
+            "Como antesala del festejo, la agencia habilitó el evento previo \"DIVE BEST PICK\", una dinámica en la que los seguidores pueden participar prediciendo los momentos favoritos elegidos por Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo."
+        ],
+        source: "Starship Entertainment · Berriz · Noviembre 2026"
+    },
+    {
+        id: "news-krafton-the-squad-renegade",
+        title: "Krafton oficializa \"THE SQUAD\" con IVE y confirma el estreno de \"Renegade\" para el 2 de diciembre",
+        category: "Lanzamientos",
+        date: "26 de noviembre de 2026",
+        isoDate: "2026-11-26",
+        isWeekly: false,
+        image: "img/news-krafton-the-squad-renegade.jpg",
+        imageAlt: "Arte promocional oficial de PUBG THE SQUAD x IVE para Renegade",
+        summary: "La compañía anunció el calendario completo del proyecto musical entre PUBG: BATTLEGROUNDS y PUBG MOBILE, incluyendo un evento pop-up en PUBG Seongsu.",
+        content: [
+            "Krafton presentó oficialmente \"THE SQUAD\", un proyecto musical estacional diseñado para conectar PUBG: BATTLEGROUNDS y PUBG MOBILE rumbo al décimo aniversario de la franquicia, nombrando a IVE como el primer artista protagonista de la iniciativa.",
+            "El tema principal \"Renegade\", compuesto de manera original para reflejar la atmósfera de supervivencia del juego, se estrenará junto con su videoclip oficial el 2 de diciembre de 2026, acompañado de una tienda pop-up y una listening party en PUBG Seongsu, en Seúl.",
+            "Además del lanzamiento musical, Krafton confirmó el despliegue escalonado de contenido y objetos colaborativos dentro del juego: la versión de PC recibirá la actualización el 2 de diciembre, PUBG MOBILE el 7 de diciembre y consolas el 10 de diciembre."
+        ],
+        source: "Krafton / KR Newsroom · Inven Global · Noviembre 2026"
+    },
+    {
+        id: "news-pubg-mobile-ive",
+        title: "PUBG MOBILE x IVE: nuevo teaser de canción colaborativa y versión especial de \"LOVE DIVE\"",
+        category: "Lanzamientos",
+        date: "25 de noviembre de 2026",
+        isoDate: "2026-11-25",
+        isWeekly: false,
+        image: "img/letsdive.jpg",
+        imageAlt: "Colaboración especial de PUBG MOBILE x IVE",
+        summary: "IVE se une a PUBG MOBILE con el adelanto de \"Renegade\" bajo el seudónimo THE SQUAD y una recreación especial de \"LOVE DIVE\" pensada para la comunidad gamer y DIVE.",
+        content: [
+            "PUBG MOBILE e IVE sorprendieron a los seguidores del K-Pop y de los videojuegos con una colaboración especial que incluye el teaser oficial de una canción colaborativa diseñada exclusivamente para el universo del juego. La canción se titula \"Renegade\" y estará bajo el seudónimo de THE SQUAD.",
+            "Además del nuevo adelanto musical, la campaña presentó una recreación especial de \"LOVE DIVE\" adaptada para PUBG MOBILE, fusionando la energía visual del battle royale con el estilo emblemático del grupo.",
+            "A continuación puedes reproducir directamente los dos videos oficiales de la colaboración en YouTube."
+        ],
+        videos: [
+            {
+                title: "Teaser oficial · Canción colaborativa PUBG MOBILE x IVE",
+                youtubeId: "Dz60dmyxnCU"
+            },
+            {
+                title: "LOVE DIVE · Versión especial para PUBG MOBILE",
+                youtubeId: "4lA9n7ejDi4"
+            }
+        ],
+        source: "PUBG MOBILE x IVE · YouTube Oficial"
+    },
+    {
+        id: "news-pubg-istanbul",
+        title: "Expectativa internacional por la posible aparición de IVE en el PUBG Global Championship 2026",
+        category: "Eventos",
+        date: "24 de noviembre de 2026",
+        isoDate: "2026-11-24",
+        isWeekly: false,
+        image: "img/rei.webp",
+        imageAlt: "Rei de IVE en aparición de evento internacional",
+        summary: "Circulan reportes sobre una posible presentación de apertura en Estambul en diciembre, a la espera de confirmación oficial de Starship Entertainment.",
+        content: [
+            "Durante esta semana tomaron fuerza los reportes sobre una eventual participación de IVE en la ceremonia de apertura de las finales del PUBG Global Championship (PUBG United 2026), previstas para mediados de diciembre en Estambul, Turquía.",
+            "Aunque Starship Entertainment aún no ha publicado un comunicado confirmando la agenda, la posibilidad despertó gran entusiasmo entre DIVEs de Europa, Medio Oriente y Latinoamérica por tratarse de un escenario global de esports con millones de espectadores en línea.",
+            "En DiVE Community Portal actualizaremos esta nota tan pronto la agencia confirme el calendario oficial de cierre de año."
+        ],
+        source: "Agenda Internacional K-Pop · Noviembre 2026"
+    },
+    {
+        id: "news-wonyoung-backstage",
+        title: "Las fotos tras bambalinas de Wonyoung y IVE tras los MAMA se vuelven tendencia en Instagram",
+        category: "Moda y Redes",
+        date: "22 de noviembre de 2026",
+        isoDate: "2026-11-22",
+        isWeekly: false,
+        image: "img/ive-gala.jpg",
+        imageAlt: "IVE en sesión de gala y backstage de los premios 2026",
+        summary: "Tras la ceremonia en Osaka, los retratos del grupo y los atuendos marfil de corsé compartidos en Instagram acumularon cientos de miles de reacciones.",
+        content: [
+            "Horas después de concluir la gala de los MAMA Awards 2026, las cuentas oficiales y el perfil de Jang Wonyoung en Instagram publicaron una serie de fotografías tras bambalinas que rápidamente se posicionaron en tendencias globales.",
+            "Los vestuarios en tono marfil con detalles de corsetería y los atuendos de gala en negro y café oscuro recibieron elogios por reflejar la estética de alta moda que IVE viene consolidando desde su era Looks Can Kill.",
+            "Los seguidores también destacaron la complicidad entre Rei, Gaeul, Wonyoung, Yujin, Leeseo y Liz al posar juntas con los dos galardones obtenidos en Japón."
+        ],
+        source: "Redes oficiales @ivestarship · Noviembre 2026"
+    },
+    {
+        id: "news-mama-2026",
+        title: "IVE brilla en los MAMA Awards 2026 con doble trofeo y un medley cinematográfico",
+        category: "Premios",
+        date: "21 de noviembre de 2026",
+        isoDate: "2026-11-21",
+        isWeekly: false,
+        image: "img/ive-mama-awards.jpg",
+        imageAlt: "IVE sosteniendo sus trofeos en los MAMA Awards 2026",
+        summary: "En el Kyocera Dome de Osaka, IVE ganó Best Female Group y Best Song Top 10 por \"BANG BANG\", además de presentar \"SNAKESKIN\" y \"BLACKHOLE\".",
+        content: [
+            "IVE protagonizó uno de los momentos más comentados de los MAMA Awards 2026 celebrados en el Kyocera Dome Osaka, en Japón. Las seis integrantes se llevaron a casa dos reconocimientos principales: Best Female Group y Best Song Top 10 gracias a su éxito \"BANG BANG\".",
+            "Sobre el escenario principal presentaron una producción cinematográfica que abrió con \"SNAKESKIN\", pista de su quinto EP Looks Can Kill, continuó con \"BLACKHOLE\" de su segundo álbum REVIVE+ y cerró con una versión especial de \"BANG BANG\" que encendió al público del estadio.",
+            "Al recibir los premios, An Yu-jin y las demás integrantes agradecieron el apoyo constante de DIVE durante un año marcado por lanzamientos consecutivos y escenarios internacionales."
+        ],
+        source: "Cobertura MAMA Awards 2026 · Osaka"
+    },
+    {
+        id: "news-ive-grammy-69-nomination",
+        title: "Histórico: IVE logra nominación a los 69.º Premios Grammy por \"BANG BANG\"",
+        category: "Premios",
+        date: "16 de noviembre de 2026",
+        isoDate: "2026-11-16",
+        isWeekly: false,
+        image: "img/news-ive-grammy-bangbang.jpg",
+        imageAlt: "Escena oficial del videoclip BANG BANG de IVE nominado a los 69.º Premios Grammy",
+        summary: "La Academia de la Grabación nominó a IVE en la nueva categoría Best Asian Pop Music Performance rumbo a la gala del 7 de febrero de 2027 en Los Ángeles.",
+        content: [
+            "El 16 de noviembre de 2026 la Academia de la Grabación dio a conocer los nominados oficiales a la 69.ª edición de los Premios Grammy, destacando el nombre de IVE con su éxito \"BANG BANG\" en la recién inaugurada categoría Best Asian Pop Music Performance.",
+            "El reconocimiento corona un año sobresaliente para el segundo álbum de estudio REVIVE+, después de que \"BANG BANG\" lograra Perfect All-Kill en Corea y llevara el sonido del grupo a audiencias globales.",
+            "La ceremonia de los 69.º Premios Grammy se celebrará el 7 de febrero de 2027 en el Crypto.com Arena de Los Ángeles, marcando un nuevo capítulo en la proyección internacional de IVE."
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'BANG BANG' MV Oficial",
+                youtubeId: "9qkpcLK422o"
+            }
+        ],
+        source: "Recording Academy · Grammy.com · Noviembre 2026"
+    },
+    {
+        id: "news-ive-mma-2026-daesang",
+        title: "IVE conquista 5 trofeos y el Daesang a Canción del Año en los Melon Music Awards 2026",
+        category: "Premios",
+        date: "15 de noviembre de 2026",
+        isoDate: "2026-11-15",
+        isWeekly: false,
+        image: "img/news-ive-mma-2026.jpg",
+        imageAlt: "IVE sobre el escenario del Gocheok Sky Dome durante los Melon Music Awards 2026",
+        summary: "En el Gocheok Sky Dome de Seúl, el grupo se llevó Best Song of the Year por \"BANG BANG\", sumando 11 Daesangs en su carrera con un despliegue escénico en 4K.",
+        content: [
+            "Durante la segunda noche de los Melon Music Awards 2026 en el Gocheok Sky Dome de Seúl, IVE se consagró como una de las grandes triunfadoras de la edición al llevarse cinco galardones, incluido el premio mayor Best Song of the Year (Daesang) por \"BANG BANG\".",
+            "Con este reconocimiento el sexteto alcanzó un total acumulado de 11 premios Daesang en su trayectoria, consolidando su dominio digital y escénico rumbo a su quinto aniversario.",
+            "Su presentación completa de la gala incluyó un potente medley de \"DEAR. CUPID\", \"BANG BANG\" y \"Looks Can Kill\", disponible en calidad 4K en el canal oficial de Melon."
+        ],
+        videos: [
+            {
+                title: "[#MMA2026] IVE - DEAR. CUPID + BANGBANG + Looks Can Kill (4K)",
+                youtubeId: "tVzFbxTKaDI"
+            }
+        ],
+        source: "Melon Music Awards 2026 · Chosun / Manila Bulletin · Noviembre 2026"
+    },
+    {
+        id: "news-looks-can-kill-ep",
+        title: "IVE estrena su 5th EP \"Looks Can Kill\" con una apuesta visual estilo Girl Hero",
+        category: "Lanzamientos",
+        date: "26 de octubre de 2026",
+        isoDate: "2026-10-26",
+        isWeekly: false,
+        image: "img/yujin.jpg",
+        imageAlt: "An Yu-jin en foto conceptual de Looks Can Kill",
+        summary: "El quinto mini álbum combina acción cinematográfica, proyecciones urbanas y temas destacados como \"Looks Can Kill\", \"Mirror Mirror\" y \"SNAKESKIN\".",
+        content: [
+            "El 26 de octubre de 2026 IVE lanzó su quinto EP titulado Looks Can Kill, apostando por un concepto \"Girl Hero\" de alto contraste cromático con elementos urbanos, metálicos y de acción cinematográfica.",
+            "Las ediciones físicas Planet y los digipacks individuales por integrante destacaron por sus colores vibrantes y gráficos editoriales, acompañados de teasers proyectados sobre rascacielos en Seúl.",
+            "El repertorio incluye el tema principal \"Looks Can Kill\" junto a cortes favoritos del fandom como \"Mirror Mirror\" y \"SNAKESKIN\"."
+        ],
+        source: "Starship Entertainment · Archivo de lanzamientos"
+    },
+    {
+        id: "news-revive-plus",
+        title: "La era \"REVIVE+\" marca el rumbo sonoro de IVE en 2026 con \"BLACKHOLE\" y \"BANG BANG\"",
+        category: "Lanzamientos",
+        date: "14 de septiembre de 2026",
+        isoDate: "2026-09-14",
+        isWeekly: false,
+        image: "img/leeseo.jpg",
+        imageAlt: "Leeseo en foto conceptual Challengers de REVIVE+",
+        summary: "El segundo álbum de estudio del grupo impulsó las listas digitales y cimentó el éxito que llevó a IVE al podio de premios de fin de año.",
+        content: [
+            "Con su segundo álbum de estudio REVIVE+, IVE demostró una madurez artística que conectó tanto con el público coreano como con la audiencia internacional.",
+            "Las sesiones conceptuales Challengers mostraron una faceta intensa y dramática de las seis integrantes, respaldada por sencillos de alto impacto en streaming como \"BANG BANG\" y \"BLACKHOLE\".",
+            "Este impulso comercial y crítico preparó el terreno para la llegada posterior de Looks Can Kill y su reconocimiento en los premios de noviembre."
+        ],
+        source: "Archivo Discográfico DiVE · 2026"
+    },
+    {
+        id: "news-wonyoung-bulgari",
+        title: "Jang Wonyoung acapara titulares en el evento Bulgari Eclettica en Seúl",
+        category: "Moda y Redes",
+        date: "12 de mayo de 2026",
+        isoDate: "2026-05-12",
+        isWeekly: false,
+        image: "img/wonyoung.png",
+        imageAlt: "Jang Wonyoung en el evento Bulgari Eclettica en Seúl",
+        summary: "La integrante de IVE asistió a la gala de alta joyería en Seúl reafirmando su presencia como ícono editorial de la cuarta generación.",
+        content: [
+            "Jang Wonyoung fue una de las figuras más fotografiadas durante el evento Bulgari Eclettica celebrado en Seúl el 12 de mayo de 2026.",
+            "Con un collar de alta joyería en tonos rubí y diamantes sobre un vestido negro minimalista, su aparición recorrió portadas de moda y plataformas sociales internacionales.",
+            "Su actividad en eventos de lujo a lo largo del año fortaleció la proyección global de IVE más allá de los escenarios musicales."
+        ],
+        source: "Archivo de Moda y Eventos · Mayo 2026"
+    }
+];
+
+document.addEventListener("DOMContentLoaded", () => {
+    const coverStoryContainer = document.getElementById("gqCoverStory");
+    const latestSidebarContainer = document.getElementById("gqLatestSidebar");
+    const weeklyContainer = document.getElementById("weeklyNewsGrid");
+    const archiveContainer = document.getElementById("archiveNewsGrid");
+    const categoryBar = document.getElementById("newsCategoryFilters");
+    const searchInput = document.getElementById("newsSearchInput");
+    const articleContainer = document.getElementById("gqArticleContainer");
+    const relatedContainer = document.getElementById("relatedNewsGrid");
+
+    let selectedCategory = "Todas";
+    let searchQuery = "";
+
+    const getArticleUrl = (id) => `article.html?id=${encodeURIComponent(id)}`;
+
+    const isFileProtocol = window.location.protocol === "file:";
+
+    const buildVideosHtml = (videos) => {
+        if (!videos || videos.length === 0) {
+            return "";
+        }
+        return videos.map((video) => {
+            const watchUrl = `https://www.youtube.com/watch?v=${video.youtubeId}`;
+            const embedUrl = `https://www.youtube-nocookie.com/embed/${video.youtubeId}?rel=0`;
+            const maxResThumb = `https://i.ytimg.com/vi/${video.youtubeId}/maxresdefault.jpg`;
+            const fallbackThumb = `https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`;
+
+            if (isFileProtocol) {
+                return `
+                    <div class="news-video-item">
+                        <div class="news-video-head">
+                            <span class="news-video-label">${video.title}</span>
+                            <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="news-video-ext">Ver en YouTube ↗</a>
+                        </div>
+                        <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback" aria-label="Reproducir ${video.title} en YouTube">
+                            <img src="${maxResThumb}" alt="${video.title}" onerror="this.onerror=null;this.src='${fallbackThumb}';">
+                            <span class="news-video-play-btn" aria-hidden="true">
+                                <svg viewBox="0 0 68 48" width="68" height="48">
+                                    <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
+                                    <path d="M45 24 27 14v20" fill="#ffffff"></path>
+                                </svg>
+                            </span>
+                            <span class="news-video-badge">Abrir en YouTube ↗</span>
+                        </a>
+                    </div>
+                `;
+            }
+
+            return `
+                <div class="news-video-item">
+                    <div class="news-video-head">
+                        <span class="news-video-label">${video.title}</span>
+                        <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="news-video-ext">YouTube ↗</a>
+                    </div>
+                    <div class="news-video-frame">
+                        <iframe
+                            src="${embedUrl}"
+                            title="${video.title}"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            `;
+        }).join("");
+    };
+
+    const getVideosGridClass = (videos) => (videos && videos.length === 1 ? "news-videos-grid single-video" : "news-videos-grid");
+
+    const buildLocalVideoNotice = () => (isFileProtocol
+        ? "<p class=\"news-video-local-note\">Estás abriendo el sitio como archivo local (<code>file://</code>). YouTube bloquea la reproducción embebida directa sin servidor HTTP (Error 153); haz clic en la miniatura para abrirlo en YouTube o inicia el sitio en <code>http://localhost</code> para reproducirlo integrado aquí.</p>"
+        : "");
+
+    const buildFeaturedVideoCard = (item, showBadge) => {
+        const card = document.createElement("article");
+        const href = getArticleUrl(item.id);
+        card.className = "news-card news-card-featured";
+        card.innerHTML = `
+            <div class="news-featured-top">
+                <a href="${href}" class="news-featured-cover" aria-label="Leer artículo: ${item.title}">
+                    <img src="${item.image}" alt="${item.imageAlt}">
+                </a>
+                <div class="news-featured-head">
+                    <div class="news-featured-badges">
+                        <span class="gq-kicker">${item.category}</span>
+                        ${showBadge ? "<span class=\"news-week-inline\">Esta semana</span>" : ""}
+                        <span class="news-date">${item.date}</span>
+                    </div>
+                    <h3><a href="${href}" class="news-title-link">${item.title}</a></h3>
+                    <p class="news-summary">${item.summary}</p>
+                    <a href="${href}" class="gq-read-link">Leer artículo completo →</a>
+                </div>
+            </div>
+            <div class="${getVideosGridClass(item.videos)}">
+                ${buildVideosHtml(item.videos)}
+            </div>
+            ${buildLocalVideoNotice()}
+            <div class="news-featured-foot">
+                <span class="member-meta">${item.source}</span>
+                <a href="${href}" class="btn btn-outline-dark btn-sm">Abrir nota editorial</a>
+            </div>
+        `;
+        return card;
+    };
+
+    const buildNewsCard = (item, showBadge, compact) => {
+        if (!compact && item.isFeaturedVideo && item.videos && item.videos.length > 0) {
+            return buildFeaturedVideoCard(item, showBadge);
+        }
+        const card = document.createElement("article");
+        const href = getArticleUrl(item.id);
+        card.className = "news-card gq-news-card";
+        card.innerHTML = `
+            <a href="${href}" class="news-photo-wrap" aria-label="Leer artículo: ${item.title}">
+                <img src="${item.image}" alt="${item.imageAlt}">
+                ${showBadge && item.isWeekly ? "<span class=\"news-week-pill\">Esta semana</span>" : ""}
+            </a>
+            <div class="news-body">
+                <div class="gq-card-meta">
+                    <span class="gq-kicker">${item.category}</span>
+                    <span class="news-date">${item.date}</span>
+                </div>
+                <h3><a href="${href}" class="news-title-link">${item.title}</a></h3>
+                <p class="news-summary">${item.summary}</p>
+                <div class="news-actions">
+                    <a href="${href}" class="gq-read-link">Leer artículo →</a>
+                </div>
+            </div>
+        `;
+        return card;
+    };
+
+    const renderArchive = () => {
+        if (!archiveContainer) {
+            return;
+        }
+        archiveContainer.innerHTML = "";
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = diveNewsData.filter((item) => {
+            const matchCat = selectedCategory === "Todas" || item.category === selectedCategory;
+            const matchSearch = !q
+                || item.title.toLowerCase().includes(q)
+                || item.summary.toLowerCase().includes(q)
+                || item.category.toLowerCase().includes(q);
+            return matchCat && matchSearch;
+        });
+
+        if (filtered.length === 0) {
+            archiveContainer.innerHTML = "<article class=\"panel-card\"><p>No se encontraron noticias para esa búsqueda.</p></article>";
+            return;
+        }
+
+        filtered.forEach((item) => {
+            archiveContainer.appendChild(buildNewsCard(item, true, false));
+        });
+    };
+
+    const renderArticlePage = () => {
+        if (!articleContainer) {
+            return;
+        }
+        const params = new URLSearchParams(window.location.search);
+        const requestedId = params.get("id");
+        const item = diveNewsData.find((entry) => entry.id === requestedId) || diveNewsData[0];
+
+        document.title = item.title + " - DiVE Community Portal";
+        document.getElementById("articleCategory").textContent = item.category;
+        document.getElementById("articleTitle").textContent = item.title;
+        document.getElementById("articleSummary").textContent = item.summary;
+        document.getElementById("articleDate").textContent = item.date;
+        document.getElementById("articleSource").textContent = item.source;
+
+        const wordCount = item.content.join(" ").split(/\s+/).length;
+        const minutes = Math.max(1, Math.round(wordCount / 180));
+        document.getElementById("articleReadTime").textContent = minutes + " min de lectura";
+
+        const heroImg = document.getElementById("articleHeroImg");
+        heroImg.src = item.image;
+        heroImg.alt = item.imageAlt;
+        document.getElementById("articleHeroCaption").textContent = item.imageAlt + " · " + item.source;
+
+        const bodyEl = document.getElementById("articleBody");
+        bodyEl.innerHTML = item.content.map((paragraph) => `<p>${paragraph}</p>`).join("");
+
+        const videosEl = document.getElementById("articleVideos");
+        if (videosEl) {
+            if (item.videos && item.videos.length > 0) {
+                videosEl.innerHTML = `
+                    <div class="gq-videos-header">
+                        <span class="gq-kicker">Multimedia</span>
+                        <h3>Videos relacionados</h3>
+                    </div>
+                    <div class="${getVideosGridClass(item.videos)}">${buildVideosHtml(item.videos)}</div>
+                    ${buildLocalVideoNotice()}
+                `;
+                videosEl.style.display = "block";
+            } else {
+                videosEl.innerHTML = "";
+                videosEl.style.display = "none";
+            }
+        }
+
+        if (relatedContainer) {
+            relatedContainer.innerHTML = "";
+            const others = diveNewsData.filter((entry) => entry.id !== item.id);
+            const sameCategory = others.filter((entry) => entry.category === item.category);
+            const recentOthers = others.filter((entry) => entry.category !== item.category);
+            const recommendations = [...sameCategory, ...recentOthers].slice(0, 3);
+
+            recommendations.forEach((rec) => {
+                relatedContainer.appendChild(buildNewsCard(rec, true, true));
+            });
+        }
+    };
+
+    const renderFrontPage = () => {
+        if (!coverStoryContainer || diveNewsData.length === 0) {
+            return;
+        }
+        const cover = diveNewsData[0];
+        const coverHref = getArticleUrl(cover.id);
+        const coverVideoBlock = cover.videos && cover.videos.length > 0
+            ? `
+                <div class="gq-cover-video-block">
+                    <div class="${getVideosGridClass(cover.videos)}">${buildVideosHtml(cover.videos)}</div>
+                    ${buildLocalVideoNotice()}
+                </div>
+            `
+            : "";
+
+        coverStoryContainer.innerHTML = `
+            <article class="gq-cover-story">
+                <a href="${coverHref}" class="gq-cover-photo" aria-label="Leer historia de portada: ${cover.title}">
+                    <img src="${cover.image}" alt="${cover.imageAlt}">
+                    <span class="gq-cover-badge">Portada · ${cover.category}</span>
+                </a>
+                <div class="gq-cover-copy">
+                    <div class="gq-cover-meta">
+                        <span class="gq-kicker">${cover.category}</span>
+                        <span class="news-date">${cover.date}</span>
+                    </div>
+                    <h1><a href="${coverHref}" class="news-title-link">${cover.title}</a></h1>
+                    <p class="gq-cover-deck">${cover.summary}</p>
+                    <div class="gq-cover-foot">
+                        <a href="${coverHref}" class="gq-read-link">Leer historia de portada →</a>
+                        <span class="member-meta">${cover.source}</span>
+                    </div>
+                </div>
+                ${coverVideoBlock}
+            </article>
+        `;
+
+        if (latestSidebarContainer) {
+            const latestItems = diveNewsData.slice(1, 5);
+            latestSidebarContainer.innerHTML = latestItems.map((entry) => {
+                const href = getArticleUrl(entry.id);
+                return `
+                    <article class="gq-latest-item">
+                        <div class="gq-latest-copy">
+                            <div class="gq-latest-meta">
+                                <span class="gq-kicker">${entry.category}</span>
+                                <span class="news-date">${entry.date}</span>
+                            </div>
+                            <h3><a href="${href}" class="news-title-link">${entry.title}</a></h3>
+                        </div>
+                        <a href="${href}" class="gq-latest-thumb" aria-label="Leer: ${entry.title}">
+                            <img src="${entry.image}" alt="${entry.imageAlt}">
+                        </a>
+                    </article>
+                `;
+            }).join("");
+        }
+    };
+
+    if (coverStoryContainer) {
+        renderFrontPage();
+    }
+
+    if (weeklyContainer) {
+        if (coverStoryContainer) {
+            const remaining = diveNewsData.slice(5);
+            const preferredCategories = ["Premios", "Lanzamientos", "Moda y Redes", "Eventos"];
+            const picked = [];
+            preferredCategories.forEach((cat) => {
+                if (picked.length < 3) {
+                    const match = remaining.find((entry) => entry.category === cat && !picked.includes(entry));
+                    if (match) {
+                        picked.push(match);
+                    }
+                }
+            });
+            remaining.forEach((entry) => {
+                if (picked.length < 3 && !picked.includes(entry)) {
+                    picked.push(entry);
+                }
+            });
+            picked.forEach((item) => {
+                weeklyContainer.appendChild(buildNewsCard(item, false, true));
+            });
+        } else {
+            const weeklyItems = diveNewsData.filter((item) => item.isWeekly);
+            weeklyItems.forEach((item) => {
+                weeklyContainer.appendChild(buildNewsCard(item, false, false));
+            });
+        }
+    }
+
+    if (archiveContainer) {
+        renderArchive();
+    }
+
+    if (articleContainer) {
+        renderArticlePage();
+    }
+
+    if (categoryBar) {
+        categoryBar.addEventListener("click", (event) => {
+            const chip = event.target.closest("button[data-news-cat]");
+            if (!chip) {
+                return;
+            }
+            categoryBar.querySelectorAll(".filter-chip").forEach((el) => el.classList.remove("active"));
+            chip.classList.add("active");
+            selectedCategory = chip.getAttribute("data-news-cat");
+            renderArchive();
+        });
+    }
+
+    if (searchInput) {
+        searchInput.addEventListener("input", () => {
+            searchQuery = searchInput.value;
+            renderArchive();
+        });
+    }
+});

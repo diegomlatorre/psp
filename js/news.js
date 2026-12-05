@@ -117,7 +117,7 @@ const diveNewsData = [
         date: "4 de diciembre de 2026",
         isoDate: "2026-12-04",
         isWeekly: false,
-        image: "img/wonyoung-mma2026.jpg",
+        image: "img/wonyoungaaa2026.jpg",
         imageAlt: "Jang Wonyoung de IVE en ceremonia de premios de 2026",
         summary: "Medios surcoreanos destacaron el 4 de diciembre la participación de Jang Wonyoung como anfitriona de la 11.ª edición de los AAA en Kaohsiung junto al actor Ji Chang-wook.",
         content: [

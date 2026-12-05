@@ -25,12 +25,75 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-wonyoung-gimpo-aaa-2026",
+        title: "Jang Wonyoung viaja a Kaohsiung junto a su hermana Jang Da-ah para los Asia Artist Awards 2026",
+        category: "Eventos",
+        date: "5 de diciembre de 2026",
+        isoDate: "2026-12-05",
+        isWeekly: true,
+        image: "img/news-wonyoung-gimpo-aaa-2026.jpg",
+        imageAlt: "Jang Wonyoung en su salida desde el Aeropuerto Internacional de Gimpo rumbo a Kaohsiung",
+        summary: "La integrante de IVE partió la mañana del 5 de diciembre desde el Aeropuerto Internacional de Gimpo acompañada por su hermana, la actriz Jang Da-ah, rumbo a la gala en Taiwán.",
+        content: [
+            "La mañana del 5 de diciembre de 2026, Jang Wonyoung partió desde el Aeropuerto Internacional de Gimpo en Seúl con destino a Kaohsiung, Taiwán, para cumplir su agenda en la undécima edición de los Asia Artist Awards (AAA 2026).",
+            "La artista realizó el viaje acompañada por su hermana mayor, la actriz Jang Da-ah, captando de inmediato la atención de medios como Chosun, Dispatch, Newsen y Top Star News por su estilo invernal en tono azul marino con detalles de peluche, falda y botas UGG.",
+            "Wonyoung encabeza la conducción de la segunda jornada del evento el 6 de diciembre en el Estadio Nacional de Kaohsiung junto al actor Ji Chang-wook, completando su sexto año consecutivo como MC principal de la ceremonia."
+        ],
+        videos: [
+            {
+                title: "IVE JANGWONYOUNG 'AAA 2026' GMP Airport Departure (2026.12.05 · Newsen)",
+                youtubeId: "fAGzxED-Ca4"
+            }
+        ],
+        source: "Chosun · Dispatch · Newsen · Top Star News · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-nyoung-log-dior-2026",
+        title: "IVE estrena el vlog \"NYOUNG LOG\" con el detrás de cámaras de Jang Wonyoung junto a Dior en París",
+        category: "Moda y Redes",
+        date: "4 de diciembre de 2026",
+        isoDate: "2026-12-04",
+        isWeekly: true,
+        image: "img/news-wonyoung-nyoung-log-dior-2026.jpg",
+        imageAlt: "Jang Wonyoung en el vlog NYOUNG LOG junto a Dior en París",
+        summary: "El canal oficial de IVE en YouTube publicó el 4 de diciembre un diario audiovisual que sigue a la embajadora de Dior durante las pruebas de vestuario y su primer desfile en París.",
+        content: [
+            "El 4 de diciembre de 2026 el canal oficial de IVE en YouTube lanzó el episodio \"[IVE LOG] DIOR과 함께 장원영한 하루 보내기 | NYOUNG LOG\", centrado en la jornada parisina de Jang Wonyoung como embajadora de Dior.",
+            "Las imágenes muestran a la integrante antes de pasar por maquillaje y peinado, bromeando con su equipo de estilismo y preparándose para su primer desfile de la casa francesa junto a pruebas de vestuario y la fiesta posterior.",
+            "Medios como Allkpop, Sports Chosun y Xportsnews destacaron la naturalidad de la artista frente a cámara y el contraste entre sus momentos cotidianos tras bambalinas y su presencia en la semana de la moda de París."
+        ],
+        videos: [
+            {
+                title: "[IVE LOG] DIOR과 함께 장원영한 하루 보내기 | NYOUNG LOG",
+                youtubeId: "qs7dqPI6A9U"
+            }
+        ],
+        source: "Canal Oficial IVE · Allkpop · Sports Chosun · Xportsnews · Diciembre 2026"
+    },
+    {
+        id: "news-leeseo-gaming-instagram-2026",
+        title: "Leeseo comparte una selfi con estética gamer en Instagram y conecta con la era \"Renegade\"",
+        category: "Moda y Redes",
+        date: "4 de diciembre de 2026",
+        isoDate: "2026-12-04",
+        isWeekly: true,
+        image: "img/news-leeseo-gaming-instagram-2026.jpg",
+        imageAlt: "Leeseo de IVE posando con diadema gamer frente a monitores en estudio",
+        summary: "La integrante menor de IVE publicó el 4 de diciembre una fotografía desde un estudio de videojuegos usando auriculares con micrófono y un mensaje divertido para sus seguidores.",
+        content: [
+            "El 4 de diciembre de 2026 Leeseo sorprendió a DIVE en su cuenta oficial de Instagram con una publicación ambientada en un estudio de videojuegos, posando frente a múltiples monitores con unos auriculares gamer de gran tamaño.",
+            "La artista acompañó la imagen con la expresión breve y juguetona \"Apaah\", despertando comentarios positivos de sus seguidores por su estética relajada y su guiño al universo de PUBG tras el estreno de \"Renegade\" junto a THE SQUAD.",
+            "Portales como Top Star News y Kstarfashion resaltaron la publicación en medio de una temporada muy activa para Leeseo y el grupo tras los lanzamientos de \"BANG BANG\", \"REVIVE+\" y su quinto EP \"Looks Can Kill\"."
+        ],
+        source: "Top Star News · Kstarfashion · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-ive-billboard-japan-2026",
         title: "IVE destaca en los rankings anuales 2026 de Billboard Japan y \"LUCID DREAM\" entra al Top 20 de ventas",
         category: "Lanzamientos",
         date: "4 de diciembre de 2026",
         isoDate: "2026-12-04",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-billboard-japan-2026.jpg",
         imageAlt: "IVE en el videoclip oficial de LUCID DREAM para su cuarto EP japonés",
         summary: "Billboard Japan publicó el 4 de diciembre sus listas anuales de 2026, ubicando al cuarto EP japonés \"LUCID DREAM\" en el puesto 20 de Top Albums Sales con 280,277 copias vendidas.",
@@ -53,7 +116,7 @@ const diveNewsData = [
         category: "Premios",
         date: "4 de diciembre de 2026",
         isoDate: "2026-12-04",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/wonyoung-mma2026.jpg",
         imageAlt: "Jang Wonyoung de IVE en ceremonia de premios de 2026",
         summary: "Medios surcoreanos destacaron el 4 de diciembre la participación de Jang Wonyoung como anfitriona de la 11.ª edición de los AAA en Kaohsiung junto al actor Ji Chang-wook.",
@@ -70,8 +133,8 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "3 de diciembre de 2026",
         isoDate: "2026-12-03",
-        isWeekly: true,
-        image: "img/gaeul.jpg",
+        isWeekly: false,
+        image: "img/gaeul-dic-4.jpg",
         imageAlt: "Gaeul de IVE en retrato editorial reciente",
         summary: "La integrante de IVE publicó el 3 de diciembre una original fotografía reflejada en un televisor CRT vintage acompañada de un divertido mensaje que encantó a sus seguidores.",
         content: [

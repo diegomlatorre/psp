@@ -25,12 +25,69 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-billboard-japan-2026",
+        title: "IVE destaca en los rankings anuales 2026 de Billboard Japan y \"LUCID DREAM\" entra al Top 20 de ventas",
+        category: "Lanzamientos",
+        date: "4 de diciembre de 2026",
+        isoDate: "2026-12-04",
+        isWeekly: true,
+        image: "img/news-ive-billboard-japan-2026.jpg",
+        imageAlt: "IVE en el videoclip oficial de LUCID DREAM para su cuarto EP japonés",
+        summary: "Billboard Japan publicó el 4 de diciembre sus listas anuales de 2026, ubicando al cuarto EP japonés \"LUCID DREAM\" en el puesto 20 de Top Albums Sales con 280,277 copias vendidas.",
+        content: [
+            "El 4 de diciembre de 2026 Billboard Japan dio a conocer sus esperados rankings anuales (Year-End Charts) correspondientes al periodo de medición comprendido del 24 de noviembre de 2025 al 22 de noviembre de 2026.",
+            "Según reportes de la agencia Yonhap News y las listas oficiales de Billboard Japan, IVE figuró entre los grupos de K-Pop destacados del año en el mercado japonés, alcanzando el puesto 20 en el listado anual Top Albums Sales gracias a las 280,277 copias acumuladas por su cuarto EP japonés, \"LUCID DREAM\".",
+            "Este resultado consolida el desempeño constante del sexteto en Japón a lo largo de 2026, luego de que el mismo lanzamiento debutara previamente en el primer lugar semanal tanto de Oricon como de Billboard Japan."
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'LUCID DREAM' MV",
+                youtubeId: "trlOTS4nKO4"
+            }
+        ],
+        source: "Billboard Japan · Yonhap News · Sony Music Japan · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-aaa-2026-mc",
+        title: "Jang Wonyoung confirma su sexto año consecutivo como MC principal de los Asia Artist Awards 2026",
+        category: "Premios",
+        date: "4 de diciembre de 2026",
+        isoDate: "2026-12-04",
+        isWeekly: true,
+        image: "img/wonyoung-mma2026.jpg",
+        imageAlt: "Jang Wonyoung de IVE en ceremonia de premios de 2026",
+        summary: "Medios surcoreanos destacaron el 4 de diciembre la participación de Jang Wonyoung como anfitriona de la 11.ª edición de los AAA en Kaohsiung junto al actor Ji Chang-wook.",
+        content: [
+            "El 4 de diciembre de 2026 medios surcoreanos como Money Today y Star News Korea confirmaron que Jang Wonyoung volverá a encabezar la conducción de los Asia Artist Awards (AAA 2026), consolidando una racha de seis años consecutivos al frente de la ceremonia desde su debut como la MC más joven en 2021.",
+            "La undécima edición del evento se celebrará los días 5 y 6 de diciembre en el Estadio Nacional de Kaohsiung, en Taiwán, con transmisión en vivo a través de Disney+. Jang Wonyoung compartirá escenario como presentadora de la segunda jornada del 6 de diciembre junto al actor Ji Chang-wook.",
+            "Conocida por su fluidez en coreano, inglés y japonés sobre el escenario internacional, la integrante de IVE reafirma su posición como una de las figuras centrales de la gala anual que reúne a estrellas de la música y la actuación asiática."
+        ],
+        source: "Money Today · Star News Korea · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-retro-tv-instagram-2026",
+        title: "Gaeul sorprende en Instagram con una creativa selfi en televisor retro y despierta elogios de DIVE",
+        category: "Moda y Redes",
+        date: "3 de diciembre de 2026",
+        isoDate: "2026-12-03",
+        isWeekly: true,
+        image: "img/gaeul.jpg",
+        imageAlt: "Gaeul de IVE en retrato editorial reciente",
+        summary: "La integrante de IVE publicó el 3 de diciembre una original fotografía reflejada en un televisor CRT vintage acompañada de un divertido mensaje que encantó a sus seguidores.",
+        content: [
+            "El 3 de diciembre de 2026 Gaeul compartió en su cuenta oficial de Instagram una publicación que captó rápidamente la atención de DIVE y medios de entretenimiento surcoreanos como Top Star News.",
+            "En la imagen, la artista apostó por una estética nostálgica al capturar su selfi dentro de la pantalla de un televisor CRT vintage, acompañando el retrato con el mensaje juguetón \"싸우자( •̀∀•́ )\" (\"Peleemos\") y un emoticón expresivo.",
+            "La ocurrencia visual y el tono cercano de la publicación generaron una ola de comentarios positivos entre sus seguidores en medio de la intensa agenda decembrina de IVE."
+        ],
+        source: "Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-ive-qingdao-departure-2026",
         title: "IVE viaja a Qingdao desde el Aeropuerto de Incheon para cumplir su agenda internacional",
         category: "Eventos",
         date: "3 de diciembre de 2026",
         isoDate: "2026-12-03",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-qingdao-departure-2026.jpg",
         imageAlt: "Salida de IVE desde el Aeropuerto Internacional de Incheon rumbo a Qingdao (Newsen)",
         summary: "Yujin, Gaeul, Wonyoung, Liz y Leeseo partieron la mañana del 3 de diciembre rumbo a China para participar en compromisos internacionales y un encuentro de firmas con DIVE.",
@@ -53,7 +110,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "2 de diciembre de 2026",
         isoDate: "2026-12-02",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-wonyoung-ugg-holiday-2026.jpg",
         imageAlt: "Jang Wonyoung en el photocall del evento festivo de UGG en Dosan",
         summary: "La embajadora Asia-Pacífico de UGG brilló el 1 de diciembre en la tienda insignia de Dosan y volvió a viralizarse en redes al compartir sus retratos invernales de cuello alto.",
@@ -76,7 +133,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "1 de diciembre de 2026",
         isoDate: "2026-12-01",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-5th-anniversary-2026.jpg",
         imageAlt: "Las seis integrantes de IVE celebrando su quinto aniversario debut",
         summary: "El grupo conmemoró cinco años desde ELEVEN con el especial en Berriz y YouTube, anunció contenido rumbo al DIVE Day del 9 de diciembre y confirmó conciertos encore en Seúl para enero de 2027.",

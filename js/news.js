@@ -25,12 +25,75 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-aaa-2026-awards",
+        title: "IVE gana Best Artist y Jang Wonyoung logra triple corona en los Asia Artist Awards 2026",
+        category: "Premios",
+        date: "6 de diciembre de 2026",
+        isoDate: "2026-12-06",
+        isWeekly: true,
+        image: "img/news-wonyoung-aaa-2026-triple.jpg",
+        imageAlt: "Jang Wonyoung de IVE sosteniendo tres trofeos en los Asia Artist Awards 2026",
+        summary: "En la segunda jornada de los AAA 2026 en Kaohsiung, IVE obtuvo el premio Best Artist y Jang Wonyoung sumó AAA Muse y Asia Celebrity mientras cumplía su sexto año consecutivo como MC.",
+        content: [
+            "El 6 de diciembre de 2026 se celebró la segunda jornada de los Asia Artist Awards 2026 (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán, donde IVE y Jang Wonyoung destacaron entre los principales ganadores de la noche.",
+            "IVE fue reconocido con el galardón Best Artist en la categoría musical. Jang Wonyoung subió al escenario para recibir el premio en representación del grupo, agradeciendo a DIVE por su apoyo durante la gira mundial de este año y recordando a sus compañeras por los cinco años de trayectoria compartida rumbo a los conciertos encore en Seúl.",
+            "En el plano individual, Wonyoung completó una triple corona al recibir los trofeos AAA Muse y Asia Celebrity, además de encabezar la conducción de la gala por sexto año consecutivo junto al actor Ji Chang-wook."
+        ],
+        videos: [
+            {
+                title: "[#AAA2026] DAY2 | Alfombra Roja Oficial (ASIA ARTIST AWARDS · STARNEWS)",
+                youtubeId: "IikoFYy6ano"
+            }
+        ],
+        source: "Soompi · StarNews Korea · Money Today · Diciembre 2026"
+    },
+    {
+        id: "news-rei-qingdao-absence-2026",
+        title: "Medios destacan la ausencia de Rei en el encuentro de firmas de IVE en Qingdao",
+        category: "Eventos",
+        date: "6 de diciembre de 2026",
+        isoDate: "2026-12-06",
+        isWeekly: true,
+        image: "img/news-rei-qingdao-absence-2026.jpg",
+        imageAlt: "Retrato de Rei de IVE publicado por The Korea Herald",
+        summary: "The Korea Herald reportó el 6 de diciembre que la integrante japonesa no participó junto a sus cinco compañeras en el evento promocional de Looks Can Kill en China.",
+        content: [
+            "El 6 de diciembre de 2026, el diario surcoreano The Korea Herald publicó un reporte sobre la ausencia de Rei en el reciente encuentro de firmas de IVE en Qingdao, China, realizado para promocionar su quinto EP \"Looks Can Kill\".",
+            "A la actividad promocional asistieron las cinco integrantes surcoreanas del grupo (An Yujin, Gaeul, Jang Wonyoung, Liz y Leeseo), mientras que Starship Entertainment no emitió un comunicado oficial detallando el motivo de la ausencia de la artista japonesa.",
+            "El medio señaló que la situación ocurrió en medio de tensiones diplomáticas recientes entre China y Japón, un contexto que también ha afectado agendas promocionales y apariciones de otros artistas multinacionales en la región."
+        ],
+        source: "The Korea Herald · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-chanel-behind-2026",
+        title: "An Yu-jin comparte el detrás de cámaras junto a Chanel Watches y W Korea en \"IVE ON\"",
+        category: "Moda y Redes",
+        date: "3 de diciembre de 2026",
+        isoDate: "2026-12-03",
+        isWeekly: true,
+        image: "img/news-yujin-chanel-behind-2026.jpg",
+        imageAlt: "An Yu-jin en el episodio de IVE ON junto a Chanel Watches",
+        summary: "El canal oficial de IVE estrenó el video \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", mostrando a la líder durante su sesión editorial con el reloj Chanel Première.",
+        content: [
+            "El 3 de diciembre de 2026 el canal oficial de IVE en YouTube publicó el episodio \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", dedicado al detrás de cámaras de la sesión fotográfica de An Yu-jin junto a Chanel Watches y la revista W Korea.",
+            "El video sigue a la líder de IVE durante las distintas tomas en estudio luciendo piezas de alta relojería, destacando el clásico modelo Chanel Première y sus cambios de estilismo minimalista.",
+            "La publicación se suma a los lanzamientos audiovisuales recientes del canal oficial en la primera semana de diciembre, acompañando las celebraciones del quinto aniversario del grupo."
+        ],
+        videos: [
+            {
+                title: "[IVE ON] ANYUJIN X CHANEL WATCH BEHIND",
+                youtubeId: "i9BJM2Ny9Jw"
+            }
+        ],
+        source: "Canal Oficial IVE · YouTube · Diciembre 2026"
+    },
+    {
         id: "news-wonyoung-gimpo-aaa-2026",
         title: "Jang Wonyoung viaja a Kaohsiung junto a su hermana Jang Da-ah para los Asia Artist Awards 2026",
         category: "Eventos",
         date: "5 de diciembre de 2026",
         isoDate: "2026-12-05",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-wonyoung-gimpo-aaa-2026.jpg",
         imageAlt: "Jang Wonyoung en su salida desde el Aeropuerto Internacional de Gimpo rumbo a Kaohsiung",
         summary: "La integrante de IVE partió la mañana del 5 de diciembre desde el Aeropuerto Internacional de Gimpo acompañada por su hermana, la actriz Jang Da-ah, rumbo a la gala en Taiwán.",
@@ -53,7 +116,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "4 de diciembre de 2026",
         isoDate: "2026-12-04",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-wonyoung-nyoung-log-dior-2026.jpg",
         imageAlt: "Jang Wonyoung en el vlog NYOUNG LOG junto a Dior en París",
         summary: "El canal oficial de IVE en YouTube publicó el 4 de diciembre un diario audiovisual que sigue a la embajadora de Dior durante las pruebas de vestuario y su primer desfile en París.",
@@ -76,7 +139,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "4 de diciembre de 2026",
         isoDate: "2026-12-04",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-leeseo-gaming-instagram-2026.jpg",
         imageAlt: "Leeseo de IVE posando con diadema gamer frente a monitores en estudio",
         summary: "La integrante menor de IVE publicó el 4 de diciembre una fotografía desde un estudio de videojuegos usando auriculares con micrófono y un mensaje divertido para sus seguidores.",

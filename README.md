@@ -1,28 +1,80 @@
 # DiVE Community Portal · Edición Digital IVE
 
-Portal web editorial y comunitario dedicado al grupo femenino surcoreano **IVE** (Starship Entertainment), desarrollado en HTML5, CSS3 y JavaScript modular bajo metodología **Proceso de Software Personal (PSP)**.
+Portal web editorial y comunitario dedicado al grupo femenino surcoreano **IVE** (Starship Entertainment), desarrollado con **HTML5, CSS3 y JavaScript modular** como proyecto personal siguiendo la metodología **Proceso de Software Personal (PSP)**.
 
-## Módulos principales
+**Sitio publicado:** [diegomlatorre.github.io/psp](https://diegomlatorre.github.io/psp/)
 
-- **Portada Editorial GQ × Vogue (`index.html`):** Historia de portada automática con video oficial embebido, columna *Última Hora*, selección editorial sin duplicados, tira fotográfica *The Roster* con los retratos de la alfombra roja MMA 2026 y hub multimedia unificado de **Radio Spotify** + **Instagram `@ivestarship`**.
-- **Noticias y Lectura Editorial (`news.html`, `article.html`):** Archivo histórico con búsqueda en vivo y filtros por categoría (`Premios`, `Lanzamientos`, `Moda y Redes`, `Eventos`), artículos en formato revista con fotografías en proporción original, videos oficiales embebidos y sección *"Otras noticias"*.
-- **Conoce a las Integrantes (`members.html`):** Perfiles clicables de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo con filtros por rol artístico, momentos icónicos y visualizador oficial de Instagram integrado en cada ficha.
-- **Estadísticas y Discografía (`stats.html`):** *Data Desk* interactivo con rankings **Top Global** (*Spotify / Billboard Global 200*) y **Top Corea** (*Circle Digital / iChart PAK*), catálogo de álbumes filtrable por formato, palmarés de premios y gráficos dinámicos en **HTML5 Canvas** (reproducciones y ventas físicas por era + balance de trofeos).
-- **Foro Comunitario DiVE (`forum.html`, `forum-register.html`):** Publicación de hilos, comentarios, reacciones y registro de miembros con persistencia local en `localStorage` y validación modular (`js/validator.js`).
+## Características
 
-## Cómo ejecutarlo localmente
+- **Portada editorial:** Historia de portada automática, vídeo oficial, columna `Última Hora`, selección editorial sin duplicados y conexión con `@ivestarship`.
+- **Noticias:** Archivo histórico, búsqueda en vivo y filtros por categorías como Premios, Lanzamientos, Moda y Redes, y Eventos.
+- **Integrantes:** Perfiles interactivos de An Yu-jin, Gaeul, Rei, Jang Won-young, Liz y Leeseo, con filtros por rol artístico e información visual.
+- **Estadísticas y discografía:** Rankings Top Global y Top Corea, catálogo de álbumes filtrable, premios y gráficos dinámicos en HTML5 Canvas.
+- **Foro comunitario:** Publicación de hilos y comentarios, reacciones y registro de miembros con persistencia local mediante `localStorage`.
+- **Diseño adaptable:** Interfaz responsive y recursos gráficos optimizados para escritorio y dispositivos móviles.
 
-Para que los videos embebidos de YouTube, la Radio de Spotify y los visualizadores de Instagram carguen con encabezado HTTP válido (`http://localhost`), inicia un servidor local desde la raíz del proyecto:
+## Tecnologías
+
+- HTML5
+- CSS3
+- JavaScript
+- HTML5 Canvas
+- Webpack
+- LocalStorage
+
+## Estructura del proyecto
+
+```text
+psp/
+├── css/                 # Hojas de estilo
+├── img/                 # Recursos gráficos
+├── js/                  # Módulos JavaScript
+├── index.html           # Portada
+├── news.html            # Noticias
+├── article.html         # Lectura de artículos
+├── members.html         # Integrantes
+├── stats.html           # Estadísticas y discografía
+├── forum.html           # Foro comunitario
+├── forum-register.html  # Registro del foro
+└── webpack.config.*.js  # Configuración de desarrollo y producción
+```
+
+## Ejecutar localmente
+
+### Con Python
+
+Desde la raíz del proyecto:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Luego abre `http://localhost:8080/index.html` en tu navegador.
+Abre <http://localhost:8080> en el navegador.
 
-También puedes usar el servidor de desarrollo de Webpack incluido en `package.json`:
+> Se recomienda usar HTTP local en lugar de abrir los archivos directamente para que se carguen correctamente los recursos, vídeos, módulos y visualizadores embebidos.
+
+### Con npm y Webpack
+
+Instala las dependencias:
 
 ```bash
 npm install
+```
+
+Inicia el servidor de desarrollo:
+
+```bash
 npm start
 ```
+
+Crea la versión de producción:
+
+```bash
+npm run build
+```
+
+Los archivos generados se guardarán según la configuración del proyecto en Webpack.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [LICENSE.txt](LICENSE.txt) para obtener más información.

@@ -25,6 +25,40 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-wonyoung-aaa-2026-backstage",
+        title: "Jang Wonyoung cautiva con fotos tras bambalinas de los AAA 2026 en vestido blanco con pedrería",
+        category: "Moda y Redes",
+        date: "8 de diciembre de 2026",
+        isoDate: "2026-12-08",
+        isWeekly: true,
+        image: "img/wonyoungaaa2026.jpg",
+        imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería y trofeo en los AAA 2026",
+        summary: "La integrante de IVE compartió en Instagram imágenes desde el camerino de Kaohsiung tras su sexta conducción consecutiva y su triple corona en los Asia Artist Awards 2026.",
+        content: [
+            "El 8 de diciembre de 2026, Jang Wonyoung publicó en su cuenta personal de Instagram una serie de fotografías inéditas tomadas tras bambalinas y en el camerino durante los Asia Artist Awards 2026 (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán.",
+            "En las postales, la artista luce el vestido blanco sin tirantes bordado con pedrería plateada y el peinado recogido que llevó en la primera parte de la gala, desatando elogios en medios surcoreanos como Chosun Ilbo, SPOTV News y Sports Seoul por su porte elegante.",
+            "La actualización llega después de que Wonyoung completara su sexto año consecutivo como presentadora principal del evento y obtuviera una triple corona con los premios Asia Celebrity, Muse y el reconocimiento Best Artist para IVE."
+        ],
+        source: "Chosun Ilbo · SPOTV News · Sports Seoul · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-ive-golden-disc-41-lineup",
+        title: "IVE confirma su participación en los 41.º Golden Disc Awards en Hanói",
+        category: "Premios",
+        date: "7 de diciembre de 2026",
+        isoDate: "2026-12-07",
+        isWeekly: true,
+        image: "img/ive-gala.jpg",
+        imageAlt: "Las seis integrantes de IVE en atuendos de gala rumbo a los escenarios de premios",
+        summary: "La organización HLL anunció el 7 de diciembre la incorporación de IVE al cartel de la 41.ª edición de los premios, que se celebrará los días 9 y 10 de enero de 2027 en Vietnam.",
+        content: [
+            "El 7 de diciembre de 2026, la organizadora HLL dio a conocer una nueva tanda de artistas confirmados para los 41.º Golden Disc Awards, incluyendo oficialmente a IVE en la programación de la segunda jornada de la ceremonia.",
+            "La gala se llevará a cabo el 9 y 10 de enero de 2027 en el escenario especial al aire libre del Vietnam Exposition Center (VEC) en Hanói, con la conducción de Sung Si-kyung y Moon Ga-young, y la presencia de figuras como Jay Park, Soyeon de (G)I-DLE, Hwasa, P1Harmony y HIEUTHUHAI.",
+            "Además de su presentación en vivo, IVE llega a esta edición con doble nominación al premio Bonsang tanto en la categoría de Canción Digital como en la de Álbum."
+        ],
+        source: "Forbes · Korea JoongAng Daily · Maeil Business · Soompi · Diciembre 2026"
+    },
+    {
         id: "news-ive-aaa-2026-awards",
         title: "IVE gana Best Artist y Jang Wonyoung logra triple corona en los Asia Artist Awards 2026",
         category: "Premios",
@@ -53,7 +87,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "6 de diciembre de 2026",
         isoDate: "2026-12-06",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-rei-qingdao-absence-2026.jpg",
         imageAlt: "Retrato de Rei de IVE publicado por The Korea Herald",
         summary: "The Korea Herald reportó el 6 de diciembre que la integrante japonesa no participó junto a sus cinco compañeras en el evento promocional de Looks Can Kill en China.",
@@ -70,7 +104,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "3 de diciembre de 2026",
         isoDate: "2026-12-03",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-yujin-chanel-behind-2026.jpg",
         imageAlt: "An Yu-jin en el episodio de IVE ON junto a Chanel Watches",
         summary: "El canal oficial de IVE estrenó el video \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", mostrando a la líder durante su sesión editorial con el reloj Chanel Première.",

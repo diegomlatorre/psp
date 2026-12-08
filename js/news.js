@@ -48,7 +48,7 @@ const diveNewsData = [
         date: "7 de diciembre de 2026",
         isoDate: "2026-12-07",
         isWeekly: true,
-        image: "img/ive-gala.jpg",
+        image: "img/IVElooks.jpg",
         imageAlt: "Las seis integrantes de IVE en atuendos de gala rumbo a los escenarios de premios",
         summary: "La organización HLL anunció el 7 de diciembre la incorporación de IVE al cartel de la 41.ª edición de los premios, que se celebrará los días 9 y 10 de enero de 2027 en Vietnam.",
         content: [

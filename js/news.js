@@ -31,7 +31,7 @@ const diveNewsData = [
         date: "8 de diciembre de 2026",
         isoDate: "2026-12-08",
         isWeekly: true,
-        image: "img/wonyoungwhitedress.jpg",
+        image: "img/wongyoungwhitedress.jpg",
         imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería y trofeo en los AAA 2026",
         summary: "La integrante de IVE compartió en Instagram imágenes desde el camerino de Kaohsiung tras su sexta conducción consecutiva y su triple corona en los Asia Artist Awards 2026.",
         content: [

@@ -391,7 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
             albumsGridEl.innerHTML = filtered.map((album) => `
                 <article class="album-card" style="border-top-color: ${album.accent};">
                     <a href="${album.url}" target="_blank" rel="noopener noreferrer" class="album-cover-wrap" aria-label="Escuchar ${album.title} en YouTube">
-                        <img src="${album.cover}" alt="Portada oficial del álbum ${album.title} de IVE" loading="lazy">
+                        <img src="${album.cover}" alt="Portada oficial del álbum ${album.title} de IVE" loading="lazy" decoding="async">
                         <span class="album-cover-year">${album.year}</span>
                     </a>
                     <div class="album-card-body">
@@ -416,7 +416,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <td>${album.year}</td>
                     <td>
                         <div class="table-album-cell">
-                            <img src="${album.cover}" alt="Portada ${album.title}" class="table-album-thumb" loading="lazy">
+                            <img src="${album.cover}" alt="Portada ${album.title}" class="table-album-thumb" loading="lazy" decoding="async">
                             <strong>${album.title}</strong>
                         </div>
                     </td>

@@ -122,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const primaryRole = member.role.split("·")[0].trim();
         card.innerHTML = `
             <div class="roster-photo-wrap">
-                <img src="${member.photo}" alt="Retrato de ${member.name} en los MMA 2026">
+                <img src="${member.photo}" alt="Retrato de ${member.name} en los MMA 2026" loading="lazy" decoding="async">
             </div>
             <div class="roster-body">
                 <span class="roster-role">${primaryRole}</span>
@@ -148,7 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         card.innerHTML = `
             <div class="member-photo-wrap">
-                <img src="${member.photo}" alt="Fotografía oficial de ${member.name}">
+                <img src="${member.photo}" alt="Fotografía oficial de ${member.name}" loading="lazy" decoding="async">
                 <span class="member-role-badge">${member.role}</span>
             </div>
             <div class="member-body">

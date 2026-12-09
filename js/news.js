@@ -65,7 +65,7 @@ const diveNewsData = [
         date: "8 de diciembre de 2026",
         isoDate: "2026-12-08",
         isWeekly: true,
-        image: "img/yujin-mma2026.jpg",
+        image: "img/anyujintiara.jpg",
         imageAlt: "An Yu-jin de IVE en retrato de gala con estilismo nocturno",
         summary: "La líder de IVE publicó el 8 de diciembre una serie de fotografías en vestido strapless plateado con joyería a juego y tiara decorada con estrellas, sumando elogios en medios surcoreanos.",
         content: [
@@ -594,7 +594,7 @@ const diveNewsData = [
         date: "12 de mayo de 2026",
         isoDate: "2026-05-12",
         isWeekly: false,
-        image: "img/wonyoung.png",
+        image: "img/wonyoung.jpg",
         imageAlt: "Jang Wonyoung en el evento Bulgari Eclettica en Seúl",
         summary: "La integrante de IVE asistió a la gala de alta joyería en Seúl reafirmando su presencia como ícono editorial de la cuarta generación.",
         content: [
@@ -641,7 +641,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="news-video-ext">Ver en YouTube ↗</a>
                         </div>
                         <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback" aria-label="Reproducir ${video.title} en YouTube">
-                            <img src="${maxResThumb}" alt="${video.title}" onerror="this.onerror=null;this.src='${fallbackThumb}';">
+                            <img src="${maxResThumb}" alt="${video.title}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fallbackThumb}';">
                             <span class="news-video-play-btn" aria-hidden="true">
                                 <svg viewBox="0 0 68 48" width="68" height="48">
                                     <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
@@ -688,7 +688,7 @@ document.addEventListener("DOMContentLoaded", () => {
         card.innerHTML = `
             <div class="news-featured-top">
                 <a href="${href}" class="news-featured-cover" aria-label="Leer artículo: ${item.title}">
-                    <img src="${item.image}" alt="${item.imageAlt}">
+                    <img src="${item.image}" alt="${item.imageAlt}" decoding="async">
                 </a>
                 <div class="news-featured-head">
                     <div class="news-featured-badges">
@@ -722,7 +722,7 @@ document.addEventListener("DOMContentLoaded", () => {
         card.className = "news-card gq-news-card";
         card.innerHTML = `
             <a href="${href}" class="news-photo-wrap" aria-label="Leer artículo: ${item.title}">
-                <img src="${item.image}" alt="${item.imageAlt}">
+                <img src="${item.image}" alt="${item.imageAlt}" loading="lazy" decoding="async">
                 ${showBadge && item.isWeekly ? "<span class=\"news-week-pill\">Esta semana</span>" : ""}
             </a>
             <div class="news-body">
@@ -841,7 +841,7 @@ document.addEventListener("DOMContentLoaded", () => {
         coverStoryContainer.innerHTML = `
             <article class="gq-cover-story">
                 <a href="${coverHref}" class="gq-cover-photo" aria-label="Leer historia de portada: ${cover.title}">
-                    <img src="${cover.image}" alt="${cover.imageAlt}">
+                    <img src="${cover.image}" alt="${cover.imageAlt}" fetchpriority="high" decoding="async">
                     <span class="gq-cover-badge">Portada · ${cover.category}</span>
                 </a>
                 <div class="gq-cover-copy">
@@ -874,7 +874,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <h3><a href="${href}" class="news-title-link">${entry.title}</a></h3>
                         </div>
                         <a href="${href}" class="gq-latest-thumb" aria-label="Leer: ${entry.title}">
-                            <img src="${entry.image}" alt="${entry.imageAlt}">
+                            <img src="${entry.image}" alt="${entry.imageAlt}" loading="lazy" decoding="async">
                         </a>
                     </article>
                 `;

@@ -25,12 +25,63 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-pmgc-2026-istanbul-lineup",
+        title: "PUBG MOBILE confirma el cartel completo del PMGC 2026 en Estambul con IVE en la apertura",
+        category: "Eventos",
+        date: "9 de diciembre de 2026",
+        isoDate: "2026-12-09",
+        isWeekly: true,
+        image: "img/news-krafton-the-squad-renegade.jpg",
+        imageAlt: "Arte promocional de PUBG THE SQUAD x IVE para el escenario de PUBG UNITED 2026",
+        summary: "El 9 de diciembre se anunció el programa musical completo de las finales del PMGC 2026 en Estambul, donde IVE abrirá el 11 de diciembre con el estreno en vivo de \"Renegade\" junto a Alan Walker, OneRepublic y Motive.",
+        content: [
+            "El 9 de diciembre de 2026, PUBG MOBILE dio a conocer desde Estambul el cartel oficial de entretenimiento y las actividades especiales para las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC), integradas dentro del festival PUBG UNITED.",
+            "El torneo se disputará del 11 al 13 de diciembre en el Turkcell Basketball Development Center con 16 equipos compitiendo por un premio de 3 millones de dólares. IVE encabezará la ceremonia de apertura el 11 de diciembre como parte de THE SQUAD para presentar por primera vez en vivo su tema colaborativo \"Renegade\".",
+            "La programación musical se completará con Alan Walker el 12 de diciembre en la WOW Party, OneRepublic estrenando en vivo \"LEAN\" el 13 de diciembre y el rapero turco Motive, además de activaciones en la ciudad como un espectáculo de 2,026 drones, un airdrop gigante en la Torre de la Doncella, un convoy en el Bósforo y refugios invernales para gatos callejeros."
+        ],
+        source: "Games Press · Inven Global · PUBG MOBILE Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-ive-dive-day-2026-berriz",
+        title: "IVE celebra el \"DIVE DAY\" por su quinto aniversario con contenido exclusivo en Berriz y mensajes para sus fans",
+        category: "Eventos",
+        date: "9 de diciembre de 2026",
+        isoDate: "2026-12-09",
+        isWeekly: true,
+        image: "img/ive-5th-anniversary-berriez.jpg",
+        imageAlt: "IVE en celebración especial junto a Berriz por el quinto aniversario y DIVE DAY",
+        summary: "El 9 de diciembre, fecha que conmemora el nacimiento oficial del fandom DIVE, el grupo publicó fotografías inéditas, clips cortos y saludos especiales en Berriz y sus redes oficiales.",
+        content: [
+            "El 9 de diciembre de 2026, IVE y Starship Entertainment celebraron una nueva edición del \"DIVE DAY\", la fecha que marca el aniversario del anuncio oficial del nombre de su club de fans, DIVE, en 2021.",
+            "Para festejar los cinco años junto a su comunidad global, la plataforma Berriz y los canales oficiales del grupo difundieron imágenes exclusivas, contenido en formato corto, selfis y fotografías tras bambalinas de la transmisión especial por el quinto aniversario.",
+            "Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo también compartieron mensajes dedicados a sus seguidores, cerrando una semana conmemorativa que inició el 1 de diciembre con el especial en vivo y la dinámica \"From IVE to IVE\"."
+        ],
+        source: "BreakNews · Chosun Ilbo · iMBC · Berriz Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-silver-dress-tiara-2026",
+        title: "An Yu-jin cautiva en Instagram con vestido largo de lentejuelas plateadas y tiara",
+        category: "Moda y Redes",
+        date: "8 de diciembre de 2026",
+        isoDate: "2026-12-08",
+        isWeekly: true,
+        image: "img/yujin-mma2026.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato de gala con estilismo nocturno",
+        summary: "La líder de IVE publicó el 8 de diciembre una serie de fotografías en vestido strapless plateado con joyería a juego y tiara decorada con estrellas, sumando elogios en medios surcoreanos.",
+        content: [
+            "El 8 de diciembre de 2026, An Yu-jin compartió en su cuenta oficial de Instagram una sesión de fotografías en la que luce un vestido largo strapless cubierto de lentejuelas y pedrería plateada.",
+            "La líder de IVE acompañó el estilismo con un peinado recogido con mechones sueltos, joyería en tono plata, tacones claros de punta fina y una tiara brillante con detalles de estrellas, sumando emojis de corona y destellos en la publicación.",
+            "Medios surcoreanos como Sports Seoul, Top Star News, MyDaily y Kstarfashion destacaron la elegancia de las imágenes, resaltando el porte de gala de la artista en plena temporada de eventos y festivales de fin de año."
+        ],
+        source: "Sports Seoul · Top Star News · MyDaily · Kstarfashion · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-wonyoung-aaa-2026-backstage",
         title: "Jang Wonyoung cautiva con fotos tras bambalinas de los AAA 2026 en vestido blanco con pedrería",
         category: "Moda y Redes",
         date: "8 de diciembre de 2026",
         isoDate: "2026-12-08",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/wongyoungwhitedress.jpg",
         imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería y trofeo en los AAA 2026",
         summary: "La integrante de IVE compartió en Instagram imágenes desde el camerino de Kaohsiung tras su sexta conducción consecutiva y su triple corona en los Asia Artist Awards 2026.",
@@ -47,7 +98,7 @@ const diveNewsData = [
         category: "Premios",
         date: "7 de diciembre de 2026",
         isoDate: "2026-12-07",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/IVElooks.jpg",
         imageAlt: "Las seis integrantes de IVE en atuendos de gala rumbo a los escenarios de premios",
         summary: "La organización HLL anunció el 7 de diciembre la incorporación de IVE al cartel de la 41.ª edición de los premios, que se celebrará los días 9 y 10 de enero de 2027 en Vietnam.",
@@ -64,7 +115,7 @@ const diveNewsData = [
         category: "Premios",
         date: "6 de diciembre de 2026",
         isoDate: "2026-12-06",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-wonyoung-aaa-2026-triple.jpg",
         imageAlt: "Jang Wonyoung de IVE sosteniendo tres trofeos en los Asia Artist Awards 2026",
         summary: "En la segunda jornada de los AAA 2026 en Kaohsiung, IVE obtuvo el premio Best Artist y Jang Wonyoung sumó AAA Muse y Asia Celebrity mientras cumplía su sexto año consecutivo como MC.",

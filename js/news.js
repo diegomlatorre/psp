@@ -31,13 +31,21 @@ const diveNewsData = [
         date: "9 de diciembre de 2026",
         isoDate: "2026-12-09",
         isWeekly: true,
-        image: "img/news-krafton-the-squad-renegade.jpg",
+        image: "img/ivethesquad.jpg",
         imageAlt: "Arte promocional de PUBG THE SQUAD x IVE para el escenario de PUBG UNITED 2026",
         summary: "El 9 de diciembre se anunció el programa musical completo de las finales del PMGC 2026 en Estambul, donde IVE abrirá el 11 de diciembre con el estreno en vivo de \"Renegade\" junto a Alan Walker, OneRepublic y Motive.",
         content: [
             "El 9 de diciembre de 2026, PUBG MOBILE dio a conocer desde Estambul el cartel oficial de entretenimiento y las actividades especiales para las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC), integradas dentro del festival PUBG UNITED.",
             "El torneo se disputará del 11 al 13 de diciembre en el Turkcell Basketball Development Center con 16 equipos compitiendo por un premio de 3 millones de dólares. IVE encabezará la ceremonia de apertura el 11 de diciembre como parte de THE SQUAD para presentar por primera vez en vivo su tema colaborativo \"Renegade\".",
             "La programación musical se completará con Alan Walker el 12 de diciembre en la WOW Party, OneRepublic estrenando en vivo \"LEAN\" el 13 de diciembre y el rapero turco Motive, además de activaciones en la ciudad como un espectáculo de 2,026 drones, un airdrop gigante en la Torre de la Doncella, un convoy en el Bósforo y refugios invernales para gatos callejeros."
+        ],
+        bodyImages: [
+            {
+                src: "img/pubgfinals.jpg",
+                alt: "Cartel oficial de artistas del 2026 PMGC Grand Finals en Estambul con IVE, Motive, Alan Walker y OneRepublic",
+                caption: "Cartel oficial del 2026 PMGC Grand Finals en Estambul: IVE (11 dic), Motive (12 y 13 dic), Alan Walker (12 dic) y OneRepublic (13 dic).",
+                afterParagraph: 2
+            }
         ],
         source: "Games Press · Inven Global · PUBG MOBILE Oficial · Diciembre 2026"
     },
@@ -790,7 +798,30 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("articleHeroCaption").textContent = item.imageAlt + " · " + item.source;
 
         const bodyEl = document.getElementById("articleBody");
-        bodyEl.innerHTML = item.content.map((paragraph) => `<p>${paragraph}</p>`).join("");
+        const bodyImages = Array.isArray(item.bodyImages) ? item.bodyImages : [];
+        const buildInlineFigure = (imgItem) => `
+            <figure class="gq-article-inline-figure">
+                <img src="${imgItem.src}" alt="${imgItem.alt}" loading="lazy" decoding="async">
+                ${imgItem.caption ? `<figcaption>${imgItem.caption}</figcaption>` : ""}
+            </figure>
+        `;
+        const usedBodyImages = new Set();
+        const bodyParts = item.content.map((paragraph, index) => {
+            let block = `<p>${paragraph}</p>`;
+            bodyImages.forEach((imgItem, imgIdx) => {
+                if (imgItem.afterParagraph === index + 1) {
+                    usedBodyImages.add(imgIdx);
+                    block += buildInlineFigure(imgItem);
+                }
+            });
+            return block;
+        });
+        bodyImages.forEach((imgItem, imgIdx) => {
+            if (!usedBodyImages.has(imgIdx)) {
+                bodyParts.push(buildInlineFigure(imgItem));
+            }
+        });
+        bodyEl.innerHTML = bodyParts.join("");
 
         const videosEl = document.getElementById("articleVideos");
         if (videosEl) {

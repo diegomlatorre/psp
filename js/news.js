@@ -100,7 +100,17 @@ const diveNewsData = [
                 }
             ]
         },
-        source: "BreakNews · Chosun Ilbo · iMBC · Berriz Oficial · Diciembre 2026"
+        source: "BreakNews · Chosun Ilbo · iMBC · Berriz Oficial · Diciembre 2026",
+        socialEmbeds: [
+            {
+                platform: "berriz",
+                url: "https://berriz.in/IVE",
+                handle: "IVE · Comunidad Oficial en Berriz",
+                title: "Happy DIVE Day · 5.º aniversario en Berriz",
+                caption: "Explora en Berriz las fotografías detrás de cámaras, mensajes de las seis integrantes y contenido exclusivo del DIVE DAY.",
+                previewImage: "img/dive-day-2026-group.jpg"
+            }
+        ]
     },
     {
         id: "news-yujin-silver-dress-tiara-2026",
@@ -116,6 +126,15 @@ const diveNewsData = [
             "El 8 de diciembre de 2026, An Yu-jin compartió en su cuenta oficial de Instagram una sesión de fotografías en la que luce un vestido largo strapless cubierto de lentejuelas y pedrería plateada.",
             "La líder de IVE acompañó el estilismo con un peinado recogido con mechones sueltos, joyería en tono plata, tacones claros de punta fina y una tiara brillante con detalles de estrellas, sumando emojis de corona y destellos en la publicación.",
             "Medios surcoreanos como Sports Seoul, Top Star News, MyDaily y Kstarfashion destacaron la elegancia de las imágenes, resaltando el porte de gala de la artista en plena temporada de eventos y festivales de fin de año."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/_yujin_an/",
+                handle: "@_yujin_an",
+                title: "Instagram Oficial · An Yu-jin (IVE)",
+                caption: "Consulta la publicación original del vestido plateado con tiara directamente en el perfil oficial de An Yu-jin."
+            }
         ],
         source: "Sports Seoul · Top Star News · MyDaily · Kstarfashion · Instagram Oficial · Diciembre 2026"
     },
@@ -133,6 +152,15 @@ const diveNewsData = [
             "El 8 de diciembre de 2026, Jang Wonyoung publicó en su cuenta personal de Instagram una serie de fotografías inéditas tomadas tras bambalinas y en el camerino durante los Asia Artist Awards 2026 (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán.",
             "En las postales, la artista luce el vestido blanco sin tirantes bordado con pedrería plateada y el peinado recogido que llevó en la primera parte de la gala, desatando elogios en medios surcoreanos como Chosun Ilbo, SPOTV News y Sports Seoul por su porte elegante.",
             "La actualización llega después de que Wonyoung completara su sexto año consecutivo como presentadora principal del evento y obtuviera una triple corona con los premios Asia Celebrity, Muse y el reconocimiento Best Artist para IVE."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/for_everyoung10/",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Mira las fotografías tras bambalinas de los AAA 2026 en el perfil oficial de Jang Wonyoung."
+            }
         ],
         source: "Chosun Ilbo · SPOTV News · Sports Seoul · Instagram Oficial · Diciembre 2026"
     },
@@ -277,7 +305,16 @@ const diveNewsData = [
             "La artista acompañó la imagen con la expresión breve y juguetona \"Apaah\", despertando comentarios positivos de sus seguidores por su estética relajada y su guiño al universo de PUBG tras el estreno de \"Renegade\" junto a THE SQUAD.",
             "Portales como Top Star News y Kstarfashion resaltaron la publicación en medio de una temporada muy activa para Leeseo y el grupo tras los lanzamientos de \"BANG BANG\", \"REVIVE+\" y su quinto EP \"Looks Can Kill\"."
         ],
-        source: "Top Star News · Kstarfashion · Instagram Oficial · Diciembre 2026"
+        source: "Top Star News · Kstarfashion · Instagram Oficial · Diciembre 2026",
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/eeseooes/",
+                handle: "@eeseooes",
+                title: "Instagram Oficial · Leeseo (IVE)",
+                caption: "Consulta la publicación con estética gamer en el perfil oficial de Leeseo."
+            }
+        ]
     },
     {
         id: "news-ive-billboard-japan-2026",
@@ -334,7 +371,16 @@ const diveNewsData = [
             "En la imagen, la artista apostó por una estética nostálgica al capturar su selfi dentro de la pantalla de un televisor CRT vintage, acompañando el retrato con el mensaje juguetón \"싸우자( •̀∀•́ )\" (\"Peleemos\") y un emoticón expresivo.",
             "La ocurrencia visual y el tono cercano de la publicación generaron una ola de comentarios positivos entre sus seguidores en medio de la intensa agenda decembrina de IVE."
         ],
-        source: "Top Star News · Instagram Oficial · Diciembre 2026"
+        source: "Top Star News · Instagram Oficial · Diciembre 2026",
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/fallingin__fall/",
+                handle: "@fallingin__fall",
+                title: "Instagram Oficial · Gaeul (IVE)",
+                caption: "Consulta la publicación de la selfi retro en el perfil oficial de Gaeul."
+            }
+        ]
     },
     {
         id: "news-ive-qingdao-departure-2026",
@@ -719,6 +765,141 @@ document.addEventListener("DOMContentLoaded", () => {
         }).join("");
     };
 
+    const ensureInstagramEmbedScript = () => {
+        if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === "function") {
+            window.instgrm.Embeds.process();
+            return;
+        }
+        const existing = document.querySelector("script[data-instgrm-embed-script]");
+        if (existing) {
+            return;
+        }
+        const script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.instagram.com/embed.js";
+        script.setAttribute("data-instgrm-embed-script", "true");
+        script.onload = () => {
+            if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === "function") {
+                window.instgrm.Embeds.process();
+            }
+        };
+        document.body.appendChild(script);
+    };
+
+    const normalizeInstagramEmbed = (rawUrl) => {
+        const cleanUrl = (rawUrl || "").trim().split("?")[0].replace(/\/+$/, "");
+        const postMatch = cleanUrl.match(/^https?:\/\/(?:www\.)?instagram\.com\/(p|reel)\/([^/]+)$/i);
+        if (postMatch) {
+            const type = postMatch[1].toLowerCase();
+            const code = postMatch[2];
+            return {
+                isPost: true,
+                permalink: `https://www.instagram.com/${type}/${code}/`,
+                iframeSrc: `https://www.instagram.com/${type}/${code}/embed/captioned/`
+            };
+        }
+        const profileMatch = cleanUrl.match(/^https?:\/\/(?:www\.)?instagram\.com\/([^/]+)$/i);
+        if (profileMatch) {
+            const handle = profileMatch[1];
+            return {
+                isPost: false,
+                permalink: `https://www.instagram.com/${handle}/`,
+                iframeSrc: `https://www.instagram.com/${handle}/embed`
+            };
+        }
+        return {
+            isPost: false,
+            permalink: rawUrl,
+            iframeSrc: ""
+        };
+    };
+
+    const buildSocialEmbedsHtml = (embeds, fallbackImage) => {
+        if (!Array.isArray(embeds) || embeds.length === 0) {
+            return { html: "", needsInstagramScript: false };
+        }
+        let needsInstagramScript = false;
+
+        const cardsHtml = embeds.map((embed) => {
+            const platform = (embed.platform || "").toLowerCase();
+            const safeUrl = embed.url || "#";
+            const labelHandle = embed.handle || (platform === "berriz" ? "IVE en Berriz" : "@ivestarship");
+            const labelTitle = embed.title || (platform === "berriz" ? "Publicación oficial en Berriz" : "Publicación oficial en Instagram");
+
+            if (platform === "instagram") {
+                const ig = normalizeInstagramEmbed(safeUrl);
+                let bodyHtml = "";
+                if (ig.isPost && !isFileProtocol) {
+                    needsInstagramScript = true;
+                    bodyHtml = `
+                        <div class="gq-social-ig-blockquote">
+                            <blockquote
+                                class="instagram-media"
+                                data-instgrm-captioned
+                                data-instgrm-permalink="${ig.permalink}"
+                                data-instgrm-version="14">
+                                <a href="${ig.permalink}" target="_blank" rel="noopener noreferrer">${labelTitle}</a>
+                            </blockquote>
+                        </div>
+                    `;
+                } else if (ig.iframeSrc) {
+                    bodyHtml = `
+                        <div class="gq-social-iframe-wrap${ig.isPost ? " is-post" : ""}">
+                            <iframe
+                                src="${ig.iframeSrc}"
+                                title="${labelTitle}"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    `;
+                }
+                return `
+                    <div class="gq-social-card gq-social-card-instagram">
+                        <div class="gq-social-bar">
+                            <div class="gq-social-identity">
+                                <span class="gq-social-badge gq-social-badge-ig">Instagram</span>
+                                <div>
+                                    <strong>${labelHandle} <span class="ig-verified" title="Cuenta Oficial">✓</span></strong>
+                                    <small>${labelTitle}</small>
+                                </div>
+                            </div>
+                            <a href="${ig.permalink}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent">Ver en Instagram ↗</a>
+                        </div>
+                        ${bodyHtml}
+                        ${embed.caption ? `<p class="gq-social-caption">${embed.caption}</p>` : ""}
+                        <p class="gq-social-note">¿No carga el visualizador por bloqueo de cookies o modo local? Ábrelo directamente en <a href="${ig.permalink}" target="_blank" rel="noopener noreferrer">${ig.permalink.replace(/^https?:\/\/(www\.)?/, "")}</a>.</p>
+                    </div>
+                `;
+            }
+
+            const previewSrc = embed.previewImage || fallbackImage || "";
+            return `
+                <div class="gq-social-card gq-social-card-berriz">
+                    <div class="gq-social-bar">
+                        <div class="gq-social-identity">
+                            <span class="gq-social-badge gq-social-badge-berriz">Berriz</span>
+                            <div>
+                                <strong>${labelHandle} <span class="ig-verified" title="Comunidad Oficial">✓</span></strong>
+                                <small>${labelTitle}</small>
+                            </div>
+                        </div>
+                        <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Abrir en Berriz ↗</a>
+                    </div>
+                    ${previewSrc ? `
+                        <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="gq-berriz-preview" aria-label="Abrir ${labelTitle} en Berriz">
+                            <img src="${previewSrc}" alt="${labelTitle}" loading="lazy" decoding="async">
+                            <span class="gq-berriz-overlay">Ver publicación oficial en Berriz ↗</span>
+                        </a>
+                    ` : ""}
+                    ${embed.caption ? `<p class="gq-social-caption">${embed.caption}</p>` : ""}
+                </div>
+            `;
+        }).join("");
+
+        return { html: cardsHtml, needsInstagramScript };
+    };
+
     const getVideosGridClass = (videos) => (videos && videos.length === 1 ? "news-videos-grid single-video" : "news-videos-grid");
 
     const buildLocalVideoNotice = () => (isFileProtocol
@@ -957,6 +1138,29 @@ document.addEventListener("DOMContentLoaded", () => {
                 }, { passive: true });
 
                 updateCarousel(0);
+            }
+        }
+
+        const socialEl = document.getElementById("articleSocialEmbeds");
+        if (socialEl) {
+            if (Array.isArray(item.socialEmbeds) && item.socialEmbeds.length > 0) {
+                const rendered = buildSocialEmbedsHtml(item.socialEmbeds, item.image);
+                socialEl.innerHTML = `
+                    <div class="gq-videos-header">
+                        <span class="gq-kicker">Publicación Oficial</span>
+                        <h3>Post embebido en redes</h3>
+                    </div>
+                    <div class="gq-social-embeds-grid${item.socialEmbeds.length === 1 ? " single-embed" : ""}">
+                        ${rendered.html}
+                    </div>
+                `;
+                socialEl.style.display = "block";
+                if (rendered.needsInstagramScript) {
+                    ensureInstagramEmbedScript();
+                }
+            } else {
+                socialEl.innerHTML = "";
+                socialEl.style.display = "none";
             }
         }
 

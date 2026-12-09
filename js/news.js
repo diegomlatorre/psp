@@ -56,14 +56,50 @@ const diveNewsData = [
         date: "9 de diciembre de 2026",
         isoDate: "2026-12-09",
         isWeekly: true,
-        image: "img/ive-5th-anniversary-berriez.jpg",
-        imageAlt: "IVE en celebración especial junto a Berriz por el quinto aniversario y DIVE DAY",
+        image: "img/dive-day-2026-group.jpg",
+        imageAlt: "Las seis integrantes de IVE posando juntas en la foto especial de Berriz por el DIVE DAY",
         summary: "El 9 de diciembre, fecha que conmemora el nacimiento oficial del fandom DIVE, el grupo publicó fotografías inéditas, clips cortos y saludos especiales en Berriz y sus redes oficiales.",
         content: [
             "El 9 de diciembre de 2026, IVE y Starship Entertainment celebraron una nueva edición del \"DIVE DAY\", la fecha que marca el aniversario del anuncio oficial del nombre de su club de fans, DIVE, en 2021.",
             "Para festejar los cinco años junto a su comunidad global, la plataforma Berriz y los canales oficiales del grupo difundieron imágenes exclusivas, contenido en formato corto, selfis y fotografías tras bambalinas de la transmisión especial por el quinto aniversario.",
             "Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo también compartieron mensajes dedicados a sus seguidores, cerrando una semana conmemorativa que inició el 1 de diciembre con el especial en vivo y la dinámica \"From IVE to IVE\"."
         ],
+        bodyCarousel: {
+            title: "Postales oficiales de Happy DIVE Day (12/09)",
+            afterParagraph: 2,
+            slides: [
+                {
+                    src: "img/dive-day-2026-yujin.jpg",
+                    alt: "Postal oficial de An Yu-jin por el Happy DIVE Day en Berriz",
+                    caption: "An Yu-jin · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                },
+                {
+                    src: "img/dive-day-2026-gaeul.jpg",
+                    alt: "Postal oficial de Gaeul por el Happy DIVE Day en Berriz",
+                    caption: "Gaeul · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                },
+                {
+                    src: "img/dive-day-2026-rei.jpg",
+                    alt: "Postal oficial de Rei por el Happy DIVE Day en Berriz",
+                    caption: "Rei · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                },
+                {
+                    src: "img/dive-day-2026-wonyoung.jpg",
+                    alt: "Postal oficial de Jang Wonyoung por el Happy DIVE Day en Berriz",
+                    caption: "Jang Wonyoung · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                },
+                {
+                    src: "img/dive-day-2026-liz.jpg",
+                    alt: "Postal oficial de Liz por el Happy DIVE Day en Berriz",
+                    caption: "Liz · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                },
+                {
+                    src: "img/dive-day-2026-leeseo.jpg",
+                    alt: "Postal oficial de Leeseo por el Happy DIVE Day en Berriz",
+                    caption: "Leeseo · Postal firmada por el 5.º aniversario de DIVE en Berriz (12/09)."
+                }
+            ]
+        },
         source: "BreakNews · Chosun Ilbo · iMBC · Berriz Oficial · Diciembre 2026"
     },
     {
@@ -799,13 +835,55 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const bodyEl = document.getElementById("articleBody");
         const bodyImages = Array.isArray(item.bodyImages) ? item.bodyImages : [];
+        const bodyCarousel = item.bodyCarousel && Array.isArray(item.bodyCarousel.slides) && item.bodyCarousel.slides.length > 0
+            ? item.bodyCarousel
+            : null;
         const buildInlineFigure = (imgItem) => `
             <figure class="gq-article-inline-figure">
                 <img src="${imgItem.src}" alt="${imgItem.alt}" loading="lazy" decoding="async">
                 ${imgItem.caption ? `<figcaption>${imgItem.caption}</figcaption>` : ""}
             </figure>
         `;
+        const buildInlineCarousel = (carousel) => {
+            const total = carousel.slides.length;
+            const slidesHtml = carousel.slides.map((slide, idx) => `
+                <div class="gq-carousel-slide" data-slide-index="${idx}">
+                    <img src="${slide.src}" alt="${slide.alt}" loading="lazy" decoding="async">
+                </div>
+            `).join("");
+            const thumbsHtml = carousel.slides.map((slide, idx) => `
+                <button type="button" class="gq-carousel-thumb${idx === 0 ? " active" : ""}" data-carousel-goto="${idx}" aria-label="Ver imagen ${idx + 1} de ${total}: ${slide.alt}">
+                    <img src="${slide.src}" alt="" loading="lazy" decoding="async">
+                </button>
+            `).join("");
+            return `
+                <section class="gq-article-carousel" data-article-carousel aria-roledescription="carousel" aria-label="${carousel.title || "Galería de imágenes"}">
+                    <div class="gq-carousel-head">
+                        <div>
+                            <span class="gq-kicker">Galería · Carrusel</span>
+                            ${carousel.title ? `<h3>${carousel.title}</h3>` : ""}
+                        </div>
+                        <span class="gq-carousel-counter" data-carousel-counter>1 / ${total}</span>
+                    </div>
+                    <div class="gq-carousel-stage">
+                        <button type="button" class="gq-carousel-btn gq-carousel-prev" data-carousel-prev aria-label="Imagen anterior">&#8249;</button>
+                        <div class="gq-carousel-viewport">
+                            <div class="gq-carousel-track" data-carousel-track>
+                                ${slidesHtml}
+                            </div>
+                        </div>
+                        <button type="button" class="gq-carousel-btn gq-carousel-next" data-carousel-next aria-label="Siguiente imagen">&#8250;</button>
+                    </div>
+                    <p class="gq-carousel-caption" data-carousel-caption>${carousel.slides[0].caption || carousel.slides[0].alt}</p>
+                    <div class="gq-carousel-thumbs" role="tablist" aria-label="Miniaturas de la galería">
+                        ${thumbsHtml}
+                    </div>
+                </section>
+            `;
+        };
+
         const usedBodyImages = new Set();
+        let carouselInserted = false;
         const bodyParts = item.content.map((paragraph, index) => {
             let block = `<p>${paragraph}</p>`;
             bodyImages.forEach((imgItem, imgIdx) => {
@@ -814,6 +892,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     block += buildInlineFigure(imgItem);
                 }
             });
+            if (bodyCarousel && bodyCarousel.afterParagraph === index + 1 && !carouselInserted) {
+                carouselInserted = true;
+                block += buildInlineCarousel(bodyCarousel);
+            }
             return block;
         });
         bodyImages.forEach((imgItem, imgIdx) => {
@@ -821,7 +903,62 @@ document.addEventListener("DOMContentLoaded", () => {
                 bodyParts.push(buildInlineFigure(imgItem));
             }
         });
+        if (bodyCarousel && !carouselInserted) {
+            bodyParts.push(buildInlineCarousel(bodyCarousel));
+        }
         bodyEl.innerHTML = bodyParts.join("");
+
+        if (bodyCarousel) {
+            const carouselEl = bodyEl.querySelector("[data-article-carousel]");
+            if (carouselEl) {
+                const track = carouselEl.querySelector("[data-carousel-track]");
+                const counter = carouselEl.querySelector("[data-carousel-counter]");
+                const captionEl = carouselEl.querySelector("[data-carousel-caption]");
+                const thumbs = Array.from(carouselEl.querySelectorAll("[data-carousel-goto]"));
+                const prevBtn = carouselEl.querySelector("[data-carousel-prev]");
+                const nextBtn = carouselEl.querySelector("[data-carousel-next]");
+                const total = bodyCarousel.slides.length;
+                let current = 0;
+
+                const updateCarousel = (nextIndex) => {
+                    current = (nextIndex + total) % total;
+                    track.style.transform = `translateX(-${current * 100}%)`;
+                    counter.textContent = `${current + 1} / ${total}`;
+                    captionEl.textContent = bodyCarousel.slides[current].caption || bodyCarousel.slides[current].alt;
+                    thumbs.forEach((btn, idx) => {
+                        btn.classList.toggle("active", idx === current);
+                        btn.setAttribute("aria-selected", idx === current ? "true" : "false");
+                    });
+                };
+
+                prevBtn.addEventListener("click", () => updateCarousel(current - 1));
+                nextBtn.addEventListener("click", () => updateCarousel(current + 1));
+                thumbs.forEach((btn) => {
+                    btn.addEventListener("click", () => {
+                        updateCarousel(Number(btn.getAttribute("data-carousel-goto")));
+                    });
+                });
+
+                let touchStartX = null;
+                carouselEl.addEventListener("touchstart", (ev) => {
+                    if (ev.touches && ev.touches.length === 1) {
+                        touchStartX = ev.touches[0].clientX;
+                    }
+                }, { passive: true });
+                carouselEl.addEventListener("touchend", (ev) => {
+                    if (touchStartX === null || !ev.changedTouches || ev.changedTouches.length === 0) {
+                        return;
+                    }
+                    const deltaX = ev.changedTouches[0].clientX - touchStartX;
+                    touchStartX = null;
+                    if (Math.abs(deltaX) > 40) {
+                        updateCarousel(deltaX < 0 ? current + 1 : current - 1);
+                    }
+                }, { passive: true });
+
+                updateCarousel(0);
+            }
+        }
 
         const videosEl = document.getElementById("articleVideos");
         if (videosEl) {

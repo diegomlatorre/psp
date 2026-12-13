@@ -354,8 +354,8 @@ const diveNewsData = [
         date: "10 de diciembre de 2026",
         isoDate: "2026-12-10",
         isWeekly: false,
-        image: "img/news-pubg-console-the-squad-ive-2026.jpg",
-        imageAlt: "Arte promocional oficial de PUBG BATTLEGROUNDS x THE SQUAD con las seis integrantes de IVE",
+        image: "img/pubgive3d.jpg",
+        imageAlt: "Modelos 3D mejorados de las seis integrantes de IVE en PUBG BATTLEGROUNDS para la colaboración THE SQUAD",
         summary: "Tras el mantenimiento de la actualización 44.2 del 10 de diciembre, PlayStation 5 y Xbox Series X|S recibieron el evento THE SQUAD con IVE, paquetes especiales y los rostros refinados del grupo.",
         content: [
             "El 10 de diciembre de 2026, Krafton y PUBG: BATTLEGROUNDS habilitaron oficialmente en consolas (PlayStation 5 y Xbox Series X|S) la colaboración \"THE SQUAD\" protagonizada por IVE, completando así el despliegue multiplataforma tras su llegada previa a PC el 2 de diciembre y a PUBG MOBILE el 7 de diciembre.",

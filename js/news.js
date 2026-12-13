@@ -25,12 +25,104 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-rei-pubg-time-instagram-2026",
+        title: "Rei comparte en Instagram una selfi frente al espejo con estética gamer bajo el mensaje \"PUBG time\"",
+        category: "Moda y Redes",
+        date: "12 de diciembre de 2026",
+        isoDate: "2026-12-12",
+        isWeekly: true,
+        image: "img/rei-mma2026.jpg",
+        imageAlt: "Retrato de Rei de IVE con estilismo oscuro de Top Star News",
+        summary: "La integrante de IVE publicó el 12 de diciembre una fotografía con flash frente al espejo luciendo un vestido negro con cuello de encaje blanco y detalles digitales púrpuras en sintonía con la era \"Renegade\".",
+        content: [
+            "El 12 de diciembre de 2026, Rei actualizó su cuenta oficial de Instagram con una selfi tomada con flash frente al espejo acompañada por el breve texto \"PUBG time\".",
+            "Según destacó el portal surcoreano Top Star News, la artista posó con un vestido negro de cuello de encaje blanco, ondas suaves y flequillo, enmarcando la imagen con bordes de encaje púrpura y destellos digitales de estética gamer.",
+            "La publicación conecta directamente con la colaboración de IVE junto a PUBG: BATTLEGROUNDS y PUBG MOBILE para el proyecto musical \"THE SQUAD\" y el reciente estreno en vivo de \"Renegade\"."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/reinyourheart/",
+                handle: "@reinyourheart",
+                title: "Instagram Oficial · Rei (IVE)",
+                caption: "Explora el perfil oficial de Rei para ver su selfi frente al espejo bajo el mensaje \"PUBG time\"."
+            }
+        ],
+        source: "Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-all-black-mirror-selfie-2026",
+        title: "An Yu-jin sorprende en Instagram con estilo all-black, gafas de sol y un contraste casual",
+        category: "Moda y Redes",
+        date: "12 de diciembre de 2026",
+        isoDate: "2026-12-12",
+        isWeekly: true,
+        image: "img/yujin-mma2026.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        summary: "La líder de IVE compartió el 12 de diciembre nuevas selfis frente al espejo en Instagram combinando un conjunto all-black y gafas de sol con pantuflas blancas peludas y auriculares con cable.",
+        content: [
+            "El 12 de diciembre de 2026, An Yu-jin actualizó su cuenta personal de Instagram con una nueva serie de selfis frente al espejo acompañadas únicamente por el divertido mensaje \"oooooooo\".",
+            "En las imágenes, la líder de IVE luce un conjunto all-black en capas combinado con gafas de sol de aire sofisticado, contrastado de forma relajada por pantuflas blancas peludas y auriculares con cable.",
+            "Medios surcoreanos como News1 y Top Star News destacaron la publicación por el equilibrio entre su porte chic y el tono cercano y cotidiano con el que conecta con DIVE."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/_yujin_an/",
+                handle: "@_yujin_an",
+                title: "Instagram Oficial · An Yu-jin (IVE)",
+                caption: "Explora el perfil oficial de An Yu-jin para ver sus selfis frente al espejo con estilo all-black y gafas de sol."
+            }
+        ],
+        source: "News1 · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-ive-music-bank-japan-2026-mc",
+        title: "IVE lleva su agenda a Tokio para el 2026 Music Bank Global Festival in Japan con Jang Wonyoung como MC",
+        category: "Eventos",
+        date: "12 de diciembre de 2026",
+        isoDate: "2026-12-12",
+        isWeekly: true,
+        image: "img/wonyoung-mma2026.jpg",
+        imageAlt: "Jang Wonyoung de IVE posando en alfombra roja rumbo a su quinto año como MC del festival de fin de año de KBS",
+        summary: "Tras su presentación en Estambul, IVE se prepara para subir al escenario del Estadio Nacional de Japón en Tokio el 13 de diciembre, jornada en la que Jang Wonyoung conducirá por quinto año consecutivo.",
+        content: [
+            "Después de encabezar la apertura de PUBG UNITED 2026 en Estambul, IVE trasladó su agenda internacional a Japón para participar el 13 de diciembre en la segunda jornada del 2026 Music Bank Global Festival in Japan, en el MUFG Stadium (Estadio Nacional de Japón) en Tokio.",
+            "Además de presentarse junto a sus compañeras sobre el escenario del festival, Jang Wonyoung compartirá la conducción principal del segundo día junto al actor Kim Jae-won, sumando cinco años consecutivos como presentadora de los festivales musicales de fin de año de KBS desde 2022.",
+            "Según reportes de medios surcoreanos como Newsis, iMBC y Chosun Ilbo, el evento se graba los días 12 y 13 de diciembre en Tokio y su transmisión televisiva en Corea del Sur está programada por KBS 2TV para el 29 y 30 de diciembre."
+        ],
+        source: "Newsis · iMBC · Chosun Ilbo · Top Star News · Diciembre 2026"
+    },
+    {
+        id: "news-ive-billboard-boxscore-2026",
+        title: "Billboard sitúa la gira mundial \"SHOW WHAT I AM\" de IVE en el Top 10 de las giras de K-Pop más taquilleras de 2026",
+        category: "Premios",
+        date: "11 de diciembre de 2026",
+        isoDate: "2026-12-11",
+        isWeekly: false,
+        image: "img/news-ive-billboard-boxscore-2026.jpg",
+        imageAlt: "Escena del adelanto oficial de la gira mundial SHOW WHAT I AM de IVE",
+        summary: "El listado anual Billboard Boxscore ubicó en el puesto 10 a la segunda gira mundial del grupo, que recaudó 26 millones de dólares y reunió a 183,000 asistentes en 21 conciertos.",
+        content: [
+            "De acuerdo con el informe anual de Billboard Boxscore difundido en diciembre de 2026, la gira mundial \"SHOW WHAT I AM\" de IVE ocupó el décimo lugar entre los recorridos de K-Pop con mayor recaudación del año.",
+            "Durante el periodo de medición comprendido entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, el sexteto acumuló ingresos por 26 millones de dólares y vendió 183,000 entradas a lo largo de 21 espectáculos en Asia, Oceanía, Estados Unidos y Canadá.",
+            "Este balance respalda el alcance internacional de IVE en los escenarios antes de sus conciertos encore en Seúl, programados del 29 al 31 de enero de 2027 en el KSPO DOME."
+        ],
+        videos: [
+            {
+                title: "IVE takes WORLD TOUR [SHOW WHAT I AM] worldwide! (Oficial)",
+                youtubeId: "p1ToEunYTPg"
+            }
+        ],
+        source: "Billboard Boxscore · Soompi · Zapzee · Canal Oficial IVE · Diciembre 2026"
+    },
+    {
         id: "news-ive-pubg-united-2026-opening",
         title: "IVE encabeza la ceremonia de apertura de PUBG UNITED 2026 en Estambul con el estreno en vivo de \"Renegade\"",
         category: "Eventos",
         date: "11 de diciembre de 2026",
         isoDate: "2026-12-11",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ivethesquad.jpg",
         imageAlt: "IVE como protagonistas de THE SQUAD en la apertura de PUBG UNITED 2026 en Estambul",
         summary: "El sexteto inauguró el 11 de diciembre las finales mundiales del PGC y PMGC 2026 en el Turkcell Basketball Development Center junto a un espectáculo de 2,026 drones y fuegos artificiales.",
@@ -47,7 +139,7 @@ const diveNewsData = [
         category: "Lanzamientos",
         date: "11 de diciembre de 2026",
         isoDate: "2026-12-11",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/album-revive.jpg",
         imageAlt: "Portada oficial del segundo álbum de estudio REVIVE+ de IVE",
         summary: "La publicación estadounidense destacó el 11 de diciembre a \"REVIVE+\" en su listado anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\" por la evolución sonora y narrativa del sexteto.",
@@ -64,7 +156,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "11 de diciembre de 2026",
         isoDate: "2026-12-11",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-yujin-lacoste-paris-vlog-2026.jpg",
         imageAlt: "An Yu-jin de IVE en el vlog oficial LACOSTE GIRL in Paris",
         summary: "Tras el lanzamiento de \"[IVE LOG] LACOSTE GIRL in 파리 | 윶 LOG\" en YouTube, la líder de IVE publicó en Instagram fotografías por calles y florerías parisinas con el mensaje \"just after watching my paris vlog\".",

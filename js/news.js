@@ -1453,7 +1453,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                         ${bodyHtml}
                         ${embed.caption ? `<p class="gq-social-caption">${embed.caption}</p>` : ""}
-                        <p class="gq-social-note">¿No carga el visualizador por bloqueo de cookies o modo local? Ábrelo directamente en <a href="${ig.permalink}" target="_blank" rel="noopener noreferrer">${ig.permalink.replace(/^https?:\/\/(www\.)?/, "")}</a>.</p>
+                        <p class="gq-social-note">¿No carga la publicación? Ábrela directamente en <a href="${ig.permalink}" target="_blank" rel="noopener noreferrer">${ig.permalink.replace(/^https?:\/\/(www\.)?/, "")}</a>.</p>
                     </div>
                 `;
             }
@@ -1488,7 +1488,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const getVideosGridClass = (videos) => (videos && videos.length === 1 ? "news-videos-grid single-video" : "news-videos-grid");
 
     const buildLocalVideoNotice = () => (isFileProtocol
-        ? "<p class=\"news-video-local-note\">Estás abriendo el sitio como archivo local (<code>file://</code>). YouTube bloquea la reproducción embebida directa sin servidor HTTP (Error 153); haz clic en la miniatura para abrirlo en YouTube o inicia el sitio en <code>http://localhost</code> para reproducirlo integrado aquí.</p>"
+        ? "<p class=\"news-video-local-note\">YouTube bloquea la reproducción directa desde archivos locales; haz clic en la miniatura para verlo en YouTube o abre el sitio desde un servidor local (<code>http://localhost</code>).</p>"
         : "");
 
     const buildNewsCard = (item, showBadge, eagerImage) => {
@@ -1842,7 +1842,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 socialEl.innerHTML = `
                     <div class="gq-videos-header">
                         <span class="gq-kicker">Publicación Oficial</span>
-                        <h3>Post embebido en redes</h3>
+                        <h3>En redes oficiales</h3>
                     </div>
                     <div class="gq-social-embeds-grid${item.socialEmbeds.length === 1 ? " single-embed" : ""}">
                         ${rendered.html}

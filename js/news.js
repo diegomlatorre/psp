@@ -25,12 +25,144 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-pubg-united-2026-opening",
+        title: "IVE encabeza la ceremonia de apertura de PUBG UNITED 2026 en Estambul con el estreno en vivo de \"Renegade\"",
+        category: "Eventos",
+        date: "11 de diciembre de 2026",
+        isoDate: "2026-12-11",
+        isWeekly: true,
+        image: "img/ivethesquad.jpg",
+        imageAlt: "IVE como protagonistas de THE SQUAD en la apertura de PUBG UNITED 2026 en Estambul",
+        summary: "El sexteto inauguró el 11 de diciembre las finales mundiales del PGC y PMGC 2026 en el Turkcell Basketball Development Center junto a un espectáculo de 2,026 drones y fuegos artificiales.",
+        content: [
+            "El 11 de diciembre de 2026, IVE encabezó la ceremonia de apertura de PUBG UNITED 2026 en el Turkcell Basketball Development Center de Estambul, Turquía, marcando el arranque oficial de las finales mundiales conjuntas de PUBG: BATTLEGROUNDS (PGC) y PUBG MOBILE (PMGC).",
+            "Como primer artista invitado del proyecto musical estacional \"THE SQUAD\" de Krafton, el grupo presentó por primera vez en vivo su sencillo colaborativo \"Renegade\" dentro de un repertorio de alto impacto que incluyó éxitos como \"Bang Bang\", \"Love Dive\", \"Looks Can Kill\" e \"I AM\".",
+            "La jornada inaugural del torneo, que reúne a 16 equipos por disciplina con una bolsa base combinada de 4.5 millones de dólares hasta el 13 de diciembre, estuvo acompañada además por un despliegue visual con 2,026 drones y fuegos artificiales sobre el recinto."
+        ],
+        source: "Games Press · Krafton · JoongAng Ilbo · ETNews · Insider Gaming · Diciembre 2026"
+    },
+    {
+        id: "news-ive-billboard-revive-best-2026",
+        title: "Billboard incluye el segundo álbum de IVE, \"REVIVE+\", entre los 25 mejores discos de K-Pop de 2026",
+        category: "Lanzamientos",
+        date: "11 de diciembre de 2026",
+        isoDate: "2026-12-11",
+        isWeekly: true,
+        image: "img/album-revive.jpg",
+        imageAlt: "Portada oficial del segundo álbum de estudio REVIVE+ de IVE",
+        summary: "La publicación estadounidense destacó el 11 de diciembre a \"REVIVE+\" en su listado anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\" por la evolución sonora y narrativa del sexteto.",
+        content: [
+            "El 11 de diciembre de 2026 (hora local), la revista estadounidense Billboard publicó su selección editorial anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\", incluyendo al segundo álbum de estudio de IVE, \"REVIVE+\", entre los lanzamientos más destacados del año.",
+            "Billboard elogió la evolución natural del grupo al ampliar su narrativa característica centrada en la autoconfianza del \"yo\" hacia las conexiones y vínculos compartidos del \"nosotros\", resaltando la cohesión artística del proyecto publicado en febrero de 2026.",
+            "La reseña editorial subrayó la energía de apertura con temas como \"BLACKHOLE\" y \"BANG BANG\", seguida por las canciones en solitario de cada integrante, demostrando una amplia versatilidad musical sin perder la identidad propia de IVE."
+        ],
+        source: "Billboard · Chosun Ilbo · StarNews Korea · BreakNews · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-paris-vlog-instagram-2026",
+        title: "An Yu-jin estrena su vlog de París con Lacoste y comparte postales en Instagram",
+        category: "Moda y Redes",
+        date: "11 de diciembre de 2026",
+        isoDate: "2026-12-11",
+        isWeekly: true,
+        image: "img/news-yujin-lacoste-paris-vlog-2026.jpg",
+        imageAlt: "An Yu-jin de IVE en el vlog oficial LACOSTE GIRL in Paris",
+        summary: "Tras el lanzamiento de \"[IVE LOG] LACOSTE GIRL in 파리 | 윶 LOG\" en YouTube, la líder de IVE publicó en Instagram fotografías por calles y florerías parisinas con el mensaje \"just after watching my paris vlog\".",
+        content: [
+            "El 10 de diciembre de 2026, el canal oficial de IVE en YouTube estrenó el episodio \"[IVE LOG] LACOSTE GIRL~(,,﹥﹤,,)♡ in 파리 | 윶 LOG\", que sigue a An Yu-jin durante su visita a París con motivo del desfile de Lacoste.",
+            "Al día siguiente, 11 de diciembre, la líder del grupo compartió en su cuenta oficial de Instagram una galería de recuerdos bajo la frase \"just after watching my paris vlog\", posando frente a una florería y en distintos paseos por las calles parisinas.",
+            "Medios surcoreanos como Chosun Ilbo, Top Star News y Korea Daily destacaron la frescura de sus estilismos casuales, que combinaron camisetas a rayas, minifalda y cárdigans, sumando elogios entre seguidores dentro y fuera de Corea."
+        ],
+        videos: [
+            {
+                title: "[IVE LOG] LACOSTE GIRL~(,,﹥﹤,,)♡ in 파리 | 윶 LOG",
+                youtubeId: "WG5SwUGLgwQ"
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/_yujin_an/",
+                handle: "@_yujin_an",
+                title: "Instagram Oficial · An Yu-jin (IVE)",
+                caption: "Explora el perfil oficial de An Yu-jin para ver sus fotografías en las calles y florerías de París tras el estreno de su vlog."
+            }
+        ],
+        source: "Canal Oficial IVE · Chosun Ilbo · Top Star News · Korea Daily · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-ive-istanbul-departure-2026",
+        title: "IVE parte desde el Aeropuerto Internacional de Incheon rumbo a Estambul para su debut en vivo en el PMGC 2026",
+        category: "Eventos",
+        date: "10 de diciembre de 2026",
+        isoDate: "2026-12-10",
+        isWeekly: false,
+        image: "img/news-ive-istanbul-departure-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en su salida desde el Aeropuerto Internacional de Incheon rumbo a Estambul",
+        summary: "Las seis integrantes de IVE viajaron la tarde del 10 de diciembre desde la Terminal 2 de Incheon hacia Turquía para encabezar la ceremonia de apertura del 2026 PMGC.",
+        content: [
+            "La tarde del 10 de diciembre de 2026, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo se presentaron en la Terminal 2 del Aeropuerto Internacional de Incheon para abordar su vuelo rumbo a Estambul, Turquía.",
+            "Medios surcoreanos como Newsen registraron la partida del sexteto con sus estilismos de invierno antes de cumplir su agenda internacional dentro del festival PUBG UNITED y las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC).",
+            "El grupo tiene previsto encabezar la ceremonia de apertura el 11 de diciembre en Estambul como parte del proyecto musical THE SQUAD, donde interpretarán por primera vez en vivo su tema colaborativo \"Renegade\"."
+        ],
+        videos: [
+            {
+                title: "IVE ICN Airport Departure 2026.12.10 (Newsen)",
+                youtubeId: "54b43kSZXTs"
+            }
+        ],
+        source: "Newsen · YouTube Newsen · PUBG MOBILE Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-piglet-life4cuts-2026",
+        title: "Jang Wonyoung comparte en Instagram selfis junto a Piglet y postales \"Life4Cuts\" en vestido blanco",
+        category: "Moda y Redes",
+        date: "10 de diciembre de 2026",
+        isoDate: "2026-12-10",
+        isWeekly: false,
+        image: "img/wongyoungwhitedress.jpg",
+        imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería plateada y peinado recogido",
+        summary: "La integrante de IVE publicó el 10 de diciembre nuevas selfis frente al espejo abrazando un peluche de Piglet y tiras fotográficas en solitario que conquistaron los titulares surcoreanos.",
+        content: [
+            "El 10 de diciembre de 2026, Jang Wonyoung actualizó su cuenta oficial de Instagram con una nueva serie de fotografías tras bambalinas en las que luce el vestido blanco sin tirantes bordado con pedrería plateada y su clásico peinado recogido.",
+            "Junto al breve mensaje \"내 때지\" acompañado de un emoji de nariz de cerdito, la artista posó frente al espejo abrazando un peluche de Piglet de Winnie the Pooh e incluyó tiras fotográficas en solitario estilo \"Life4Cuts\" con poses juguetonas.",
+            "Portales surcoreanos como News1, StarNews Korea, FnNews, Top Star News y Seoul Shinmun destacaron la publicación por el contraste entre su elegancia de gala y el encanto cercano de las postales."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/for_everyoung10/",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Explora el perfil oficial de Jang Wonyoung para ver sus selfis junto a Piglet y las postales Life4Cuts."
+            }
+        ],
+        source: "News1 · StarNews Korea · FnNews · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-pubg-console-the-squad-ive-2026",
+        title: "PUBG: BATTLEGROUNDS estrena en consolas la colaboración \"THE SQUAD\" junto a IVE y modelos mejorados",
+        category: "Lanzamientos",
+        date: "10 de diciembre de 2026",
+        isoDate: "2026-12-10",
+        isWeekly: false,
+        image: "img/news-pubg-console-the-squad-ive-2026.jpg",
+        imageAlt: "Arte promocional oficial de PUBG BATTLEGROUNDS x THE SQUAD con las seis integrantes de IVE",
+        summary: "Tras el mantenimiento de la actualización 44.2 del 10 de diciembre, PlayStation 5 y Xbox Series X|S recibieron el evento THE SQUAD con IVE, paquetes especiales y los rostros refinados del grupo.",
+        content: [
+            "El 10 de diciembre de 2026, Krafton y PUBG: BATTLEGROUNDS habilitaron oficialmente en consolas (PlayStation 5 y Xbox Series X|S) la colaboración \"THE SQUAD\" protagonizada por IVE tras concluir el mantenimiento de la actualización 44.2.",
+            "El lanzamiento en consola incorpora las mejoras visuales aplicadas a los modelos de personaje de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo, además de escenarios temáticos en Erangel como cafeterías decoradas y áreas inspiradas en \"Renegade\".",
+            "Junto con el estreno, los jugadores de consola ya pueden acceder a los Step-Up Packs, eventos de registro desde el 10 de diciembre y fabricación especial de THE SQUAD con ventanas de tienda y canje extendidas hasta enero de 2027."
+        ],
+        source: "PUBG: BATTLEGROUNDS Oficial · Krafton · Inven Global · Diciembre 2026"
+    },
+    {
         id: "news-pmgc-2026-istanbul-lineup",
         title: "PUBG MOBILE confirma el cartel completo del PMGC 2026 en Estambul con IVE en la apertura",
         category: "Eventos",
         date: "9 de diciembre de 2026",
         isoDate: "2026-12-09",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ivethesquad.jpg",
         imageAlt: "Arte promocional de PUBG THE SQUAD x IVE para el escenario de PUBG UNITED 2026",
         summary: "El 9 de diciembre se anunció el programa musical completo de las finales del PMGC 2026 en Estambul, donde IVE abrirá el 11 de diciembre con el estreno en vivo de \"Renegade\" junto a Alan Walker, OneRepublic y Motive.",
@@ -55,7 +187,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "9 de diciembre de 2026",
         isoDate: "2026-12-09",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/dive-day-2026-group.jpg",
         imageAlt: "Las seis integrantes de IVE posando juntas en la foto especial de Berriz por el DIVE DAY",
         summary: "El 9 de diciembre, fecha que conmemora el nacimiento oficial del fandom DIVE, el grupo publicó fotografías inéditas, clips cortos y saludos especiales en Berriz y sus redes oficiales.",
@@ -118,7 +250,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "8 de diciembre de 2026",
         isoDate: "2026-12-08",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/anyujintiara.jpg",
         imageAlt: "An Yu-jin de IVE en retrato de gala con estilismo nocturno",
         summary: "La líder de IVE publicó el 8 de diciembre una serie de fotografías en vestido strapless plateado con joyería a juego y tiara decorada con estrellas, sumando elogios en medios surcoreanos.",
@@ -130,7 +262,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/_yujin_an/",
+                url: "https://www.instagram.com/p/DgrqUqkE_Ps/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@_yujin_an",
                 title: "Instagram Oficial · An Yu-jin (IVE)",
                 caption: "Consulta la publicación original del vestido plateado con tiara directamente en el perfil oficial de An Yu-jin."
@@ -156,7 +288,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/for_everyoung10/",
+                url: "https://www.instagram.com/p/DgsLzwIESLs/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@for_everyoung10",
                 title: "Instagram Oficial · Jang Wonyoung (IVE)",
                 caption: "Mira las fotografías tras bambalinas de los AAA 2026 en el perfil oficial de Jang Wonyoung."
@@ -309,7 +441,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/eeseooes/",
+                url: "https://www.instagram.com/p/DghhDd9EsZW/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ==",
                 handle: "@eeseooes",
                 title: "Instagram Oficial · Leeseo (IVE)",
                 caption: "Consulta la publicación con estética gamer en el perfil oficial de Leeseo."

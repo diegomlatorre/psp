@@ -63,7 +63,7 @@ const diveNewsData = [
         imageAlt: "An Yu-jin de IVE en su selfi frente al espejo con estilo all-black y gafas de sol",
         summary: "La líder de IVE compartió el 12 de diciembre nuevas selfis frente al espejo en Instagram combinando un conjunto all-black y gafas de sol con pantuflas blancas peludas y auriculares con cable.",
         content: [
-            "El 12 de diciembre de 2026, An Yu-jin compartió en su cuenta personal de Instagram una nueva serie de selfis frente al espejo acompañadas únicamente por el divertido mensaje \"oooooooo\", sumando miles de reacciones de DIVE en cuestión de minutos.",
+            "El 12 de diciembre de 2026, An Yu-jin compartió en su cuenta personal de Instagram una nueva serie de selfis frente al espejo acompañadas únicamente por el divertido mensaje \"shoooooooo\", sumando miles de reacciones de DIVE en cuestión de minutos.",
             "En las fotografías, la líder de IVE apostó por un estilismo all-black en capas combinado con gafas de sol oscuras de aire minimalista y sofisticado, contrastado de forma inesperada y relajada por unas pantuflas blancas peludas y auriculares con cable.",
             "Portales surcoreanos como News1 y Top Star News elogiaron la naturalidad de la publicación, resaltando cómo An Yu-jin logra equilibrar una presencia editorial digna de pasarela con gestos cotidianos y cercanos que refuerzan su carisma fuera de los escenarios.",
             "Esta actualización llega en medio de una semana de enorme visibilidad para la artista, marcada por el estreno de su vlog parisino junto a Lacoste, la presentación de IVE en Estambul por PUBG UNITED 2026 y el traslado del grupo hacia Japón para los festivales de fin de año."
@@ -1491,48 +1491,13 @@ document.addEventListener("DOMContentLoaded", () => {
         ? "<p class=\"news-video-local-note\">Estás abriendo el sitio como archivo local (<code>file://</code>). YouTube bloquea la reproducción embebida directa sin servidor HTTP (Error 153); haz clic en la miniatura para abrirlo en YouTube o inicia el sitio en <code>http://localhost</code> para reproducirlo integrado aquí.</p>"
         : "");
 
-    const buildFeaturedVideoCard = (item, showBadge) => {
-        const card = document.createElement("article");
-        const href = getArticleUrl(item.id);
-        card.className = "news-card news-card-featured";
-        card.innerHTML = `
-            <div class="news-featured-top">
-                <a href="${href}" class="news-featured-cover" aria-label="Leer artículo: ${item.title}">
-                    <img src="${item.image}" alt="${item.imageAlt}" decoding="async">
-                </a>
-                <div class="news-featured-head">
-                    <div class="news-featured-badges">
-                        <span class="gq-kicker">${item.category}</span>
-                        ${showBadge ? "<span class=\"news-week-inline\">Esta semana</span>" : ""}
-                        <span class="news-date">${item.date}</span>
-                    </div>
-                    <h3><a href="${href}" class="news-title-link">${item.title}</a></h3>
-                    <p class="news-summary">${item.summary}</p>
-                    <a href="${href}" class="gq-read-link">Leer artículo completo →</a>
-                </div>
-            </div>
-            <div class="${getVideosGridClass(item.videos)}">
-                ${buildVideosHtml(item.videos)}
-            </div>
-            ${buildLocalVideoNotice()}
-            <div class="news-featured-foot">
-                <span class="member-meta">${item.source}</span>
-                <a href="${href}" class="btn btn-outline-dark btn-sm">Abrir nota editorial</a>
-            </div>
-        `;
-        return card;
-    };
-
-    const buildNewsCard = (item, showBadge, compact) => {
-        if (!compact && item.isFeaturedVideo && item.videos && item.videos.length > 0) {
-            return buildFeaturedVideoCard(item, showBadge);
-        }
+    const buildNewsCard = (item, showBadge, eagerImage) => {
         const card = document.createElement("article");
         const href = getArticleUrl(item.id);
         card.className = "news-card gq-news-card";
         card.innerHTML = `
             <a href="${href}" class="news-photo-wrap" aria-label="Leer artículo: ${item.title}">
-                <img src="${item.image}" alt="${item.imageAlt}" loading="lazy" decoding="async">
+                <img src="${item.image}" alt="${item.imageAlt}"${eagerImage ? "" : " loading=\"lazy\""} decoding="async">
                 ${showBadge && item.isWeekly ? "<span class=\"news-week-pill\">Esta semana</span>" : ""}
             </a>
             <div class="news-body">
@@ -1550,30 +1515,126 @@ document.addEventListener("DOMContentLoaded", () => {
         return card;
     };
 
-    const renderArchive = () => {
+    let currentArchiveCards = [];
+    let archiveRelayoutTimer = null;
+    let lastArchiveColCount = null;
+
+    const getMasonryColumnCount = () => {
+        if (window.innerWidth <= 680) {
+            return 1;
+        }
+        if (window.innerWidth <= 980) {
+            return 2;
+        }
+        return 3;
+    };
+
+    const distributeArchiveCards = (cards) => {
         if (!archiveContainer) {
             return;
         }
         archiveContainer.innerHTML = "";
-        const q = searchQuery.trim().toLowerCase();
-        const filtered = diveNewsData.filter((item) => {
-            const matchCat = selectedCategory === "Todas" || item.category === selectedCategory;
-            const matchSearch = !q
-                || item.title.toLowerCase().includes(q)
-                || item.summary.toLowerCase().includes(q)
-                || item.category.toLowerCase().includes(q);
-            return matchCat && matchSearch;
-        });
-
-        if (filtered.length === 0) {
+        if (cards.length === 0) {
+            archiveContainer.classList.remove("news-masonry");
+            lastArchiveColCount = null;
             archiveContainer.innerHTML = "<article class=\"panel-card\"><p>No se encontraron noticias para esa búsqueda.</p></article>";
             return;
         }
 
-        filtered.forEach((item) => {
-            archiveContainer.appendChild(buildNewsCard(item, true, false));
+        const colCount = getMasonryColumnCount();
+        lastArchiveColCount = colCount;
+        if (colCount === 1) {
+            archiveContainer.classList.remove("news-masonry");
+            cards.forEach((card) => archiveContainer.appendChild(card));
+            return;
+        }
+
+        archiveContainer.classList.add("news-masonry");
+        const columns = [];
+        for (let i = 0; i < colCount; i += 1) {
+            const col = document.createElement("div");
+            col.className = "news-masonry-col";
+            archiveContainer.appendChild(col);
+            columns.push(col);
+        }
+
+        cards.forEach((card) => {
+            let shortestCol = columns[0];
+            let minHeight = shortestCol.offsetHeight;
+            for (let i = 1; i < columns.length; i += 1) {
+                const h = columns[i].offsetHeight;
+                if (h < minHeight) {
+                    minHeight = h;
+                    shortestCol = columns[i];
+                }
+            }
+            shortestCol.appendChild(card);
         });
     };
+
+    const scheduleArchiveRelayout = (force) => {
+        if (!archiveContainer || currentArchiveCards.length === 0) {
+            return;
+        }
+        if (!force && window.scrollY > 120) {
+            return;
+        }
+        if (archiveRelayoutTimer) {
+            clearTimeout(archiveRelayoutTimer);
+        }
+        archiveRelayoutTimer = setTimeout(() => {
+            archiveRelayoutTimer = null;
+            distributeArchiveCards(currentArchiveCards);
+        }, 70);
+    };
+
+    const renderArchive = () => {
+        if (!archiveContainer) {
+            return;
+        }
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = diveNewsData
+            .map((item, idx) => ({ item, idx }))
+            .filter(({ item }) => {
+                const matchCat = selectedCategory === "Todas" || item.category === selectedCategory;
+                const matchSearch = !q
+                    || item.title.toLowerCase().includes(q)
+                    || item.summary.toLowerCase().includes(q)
+                    || item.category.toLowerCase().includes(q);
+                return matchCat && matchSearch;
+            })
+            .sort((a, b) => {
+                const dateDiff = (b.item.isoDate || "").localeCompare(a.item.isoDate || "");
+                return dateDiff !== 0 ? dateDiff : a.idx - b.idx;
+            })
+            .map(({ item }) => item);
+
+        if (filtered.length === 0) {
+            currentArchiveCards = [];
+            distributeArchiveCards([]);
+            return;
+        }
+
+        currentArchiveCards = filtered.map((item) => {
+            const card = buildNewsCard(item, true, true);
+            const img = card.querySelector("img");
+            if (img && !img.complete) {
+                img.addEventListener("load", () => scheduleArchiveRelayout(false), { once: true });
+                img.addEventListener("error", () => scheduleArchiveRelayout(false), { once: true });
+            }
+            return card;
+        });
+
+        distributeArchiveCards(currentArchiveCards);
+    };
+
+    if (archiveContainer) {
+        window.addEventListener("resize", () => {
+            if (getMasonryColumnCount() !== lastArchiveColCount) {
+                scheduleArchiveRelayout(true);
+            }
+        });
+    }
 
     const renderArticlePage = () => {
         if (!articleContainer) {
@@ -1834,14 +1895,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const cover = diveNewsData[0];
         const coverHref = getArticleUrl(cover.id);
-        const coverVideoBlock = cover.videos && cover.videos.length > 0
-            ? `
-                <div class="gq-cover-video-block">
-                    <div class="${getVideosGridClass(cover.videos)}">${buildVideosHtml(cover.videos)}</div>
-                    ${buildLocalVideoNotice()}
-                </div>
-            `
-            : "";
 
         coverStoryContainer.innerHTML = `
             <article class="gq-cover-story">
@@ -1861,7 +1914,6 @@ document.addEventListener("DOMContentLoaded", () => {
                         <span class="member-meta">${cover.source}</span>
                     </div>
                 </div>
-                ${coverVideoBlock}
             </article>
         `;
 

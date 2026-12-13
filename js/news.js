@@ -12,9 +12,10 @@ const diveNewsData = [
         imageAlt: "IVE en el videoclip oficial de Renegade para THE SQUAD de PUBG",
         summary: "El sencillo inaugural de THE SQUAD ya está disponible con videoclip oficial, letra coescrita por Tablo de Epik High, mejoras de personajes en el juego y estreno en vivo confirmado en Estambul.",
         content: [
-            "El 2 de diciembre de 2026 IVE lanzó oficialmente el sencillo y videoclip de \"Renegade\" en colaboración con PUBG: BATTLEGROUNDS y PUBG MOBILE, inaugurando el proyecto musical estacional \"THE SQUAD\" de Krafton.",
-            "La canción presenta un sonido épico inspirado en el campo de batalla con coros potentes y letra coescrita por Tablo de Epik High, centrada en avanzar con confianza y autenticidad frente a las críticas externas.",
-            "El lanzamiento llegó acompañado de una listening party en vivo, actualizaciones para los modelos legendarios de las seis integrantes dentro del juego y la confirmación de que IVE interpretará \"Renegade\" por primera vez en vivo el 11 de diciembre durante la ceremonia de apertura de PUBG UNITED 2026 en Estambul."
+            "El 2 de diciembre de 2026, IVE estrenó oficialmente el sencillo y videoclip de \"Renegade\" en colaboración con PUBG: BATTLEGROUNDS y PUBG MOBILE, inaugurando el proyecto musical estacional \"THE SQUAD\" de Krafton rumbo al décimo aniversario de la franquicia.",
+            "Con un sonido épico inspirado en el campo de batalla, guitarras intensas y coros de gran escala, la canción cuenta con letra coescrita por Tablo de Epik High. El mensaje gira en torno a avanzar con determinación, seguridad y autenticidad sin dejarse frenar por el ruido ni las críticas externas, una línea temática que dialoga directamente con la identidad construida por IVE desde su debut.",
+            "El videoclip sitúa a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo en escenarios tácticos y futuristas cargados de acción, estética cinematográfica y guiños directos al universo battle royale, mostrando al sexteto como un escuadrón unido de alto impacto visual.",
+            "El estreno llegó acompañado por una listening party especial en PUBG Seongsu, mejoras visuales para los modelos legendarios de las seis integrantes dentro del juego y la antesala de su debut en vivo el 11 de diciembre en Estambul durante la ceremonia de apertura de PUBG UNITED 2026."
         ],
         videos: [
             {
@@ -31,21 +32,22 @@ const diveNewsData = [
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
         isWeekly: true,
-        image: "img/rei-mma2026.jpg",
-        imageAlt: "Retrato de Rei de IVE con estilismo oscuro de Top Star News",
+        image: "img/rei-pubgtime.jpg",
+        imageAlt: "Rei de IVE en su selfi frente al espejo publicada en Instagram bajo el mensaje PUBG time",
         summary: "La integrante de IVE publicó el 12 de diciembre una fotografía con flash frente al espejo luciendo un vestido negro con cuello de encaje blanco y detalles digitales púrpuras en sintonía con la era \"Renegade\".",
         content: [
-            "El 12 de diciembre de 2026, Rei actualizó su cuenta oficial de Instagram con una selfi tomada con flash frente al espejo acompañada por el breve texto \"PUBG time\".",
-            "Según destacó el portal surcoreano Top Star News, la artista posó con un vestido negro de cuello de encaje blanco, ondas suaves y flequillo, enmarcando la imagen con bordes de encaje púrpura y destellos digitales de estética gamer.",
-            "La publicación conecta directamente con la colaboración de IVE junto a PUBG: BATTLEGROUNDS y PUBG MOBILE para el proyecto musical \"THE SQUAD\" y el reciente estreno en vivo de \"Renegade\"."
+            "El 12 de diciembre de 2026, Rei actualizó su cuenta oficial de Instagram con una selfi tomada con flash frente al espejo acompañada por el breve mensaje \"PUBG time\", captando de inmediato la atención de DIVE y de la prensa de entretenimiento surcoreana.",
+            "Según destacó el portal Top Star News, la integrante de IVE posó con un vestido negro de cuello de encaje blanco, ondas suaves y flequillo recto, complementando el retrato con una edición creativa de bordes en encaje púrpura y destellos digitales que refuerzan una estética gamer y juvenil.",
+            "Conocida por su sensibilidad estética y su manera original de decorar sus publicaciones en redes sociales, Rei volvió a demostrar por qué es una de las voces visuales más distintivas de la cuarta generación del K-Pop, convirtiendo una foto cotidiana tras bambalinas en tendencia entre sus seguidores.",
+            "La actualización conecta directamente con el cierre de la exitosa campaña de IVE junto a PUBG: BATTLEGROUNDS y PUBG MOBILE para el proyecto musical \"THE SQUAD\", publicada apenas horas después del debut en vivo de \"Renegade\" sobre el escenario de PUBG UNITED 2026 en Estambul."
         ],
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/reinyourheart/",
+                url: "https://www.instagram.com/p/Dg2RIWAFCG3/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@reinyourheart",
                 title: "Instagram Oficial · Rei (IVE)",
-                caption: "Explora el perfil oficial de Rei para ver su selfi frente al espejo bajo el mensaje \"PUBG time\"."
+                caption: "Consulta la publicación original de Rei con su selfi frente al espejo bajo el mensaje \"PUBG time\"."
             }
         ],
         source: "Top Star News · Instagram Oficial · Diciembre 2026"
@@ -57,21 +59,22 @@ const diveNewsData = [
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
         isWeekly: true,
-        image: "img/yujin-mma2026.jpg",
-        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        image: "img/yujin-shoo.jpg",
+        imageAlt: "An Yu-jin de IVE en su selfi frente al espejo con estilo all-black y gafas de sol",
         summary: "La líder de IVE compartió el 12 de diciembre nuevas selfis frente al espejo en Instagram combinando un conjunto all-black y gafas de sol con pantuflas blancas peludas y auriculares con cable.",
         content: [
-            "El 12 de diciembre de 2026, An Yu-jin actualizó su cuenta personal de Instagram con una nueva serie de selfis frente al espejo acompañadas únicamente por el divertido mensaje \"oooooooo\".",
-            "En las imágenes, la líder de IVE luce un conjunto all-black en capas combinado con gafas de sol de aire sofisticado, contrastado de forma relajada por pantuflas blancas peludas y auriculares con cable.",
-            "Medios surcoreanos como News1 y Top Star News destacaron la publicación por el equilibrio entre su porte chic y el tono cercano y cotidiano con el que conecta con DIVE."
+            "El 12 de diciembre de 2026, An Yu-jin compartió en su cuenta personal de Instagram una nueva serie de selfis frente al espejo acompañadas únicamente por el divertido mensaje \"oooooooo\", sumando miles de reacciones de DIVE en cuestión de minutos.",
+            "En las fotografías, la líder de IVE apostó por un estilismo all-black en capas combinado con gafas de sol oscuras de aire minimalista y sofisticado, contrastado de forma inesperada y relajada por unas pantuflas blancas peludas y auriculares con cable.",
+            "Portales surcoreanos como News1 y Top Star News elogiaron la naturalidad de la publicación, resaltando cómo An Yu-jin logra equilibrar una presencia editorial digna de pasarela con gestos cotidianos y cercanos que refuerzan su carisma fuera de los escenarios.",
+            "Esta actualización llega en medio de una semana de enorme visibilidad para la artista, marcada por el estreno de su vlog parisino junto a Lacoste, la presentación de IVE en Estambul por PUBG UNITED 2026 y el traslado del grupo hacia Japón para los festivales de fin de año."
         ],
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/_yujin_an/",
+                url: "https://www.instagram.com/p/Dg1uz3oEV3m/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@_yujin_an",
                 title: "Instagram Oficial · An Yu-jin (IVE)",
-                caption: "Explora el perfil oficial de An Yu-jin para ver sus selfis frente al espejo con estilo all-black y gafas de sol."
+                caption: "Consulta el carrusel original de An Yu-jin con sus selfis frente al espejo en estilo all-black y gafas de sol."
             }
         ],
         source: "News1 · Top Star News · Instagram Oficial · Diciembre 2026"
@@ -83,13 +86,41 @@ const diveNewsData = [
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
         isWeekly: true,
-        image: "img/wonyoung-mma2026.jpg",
-        imageAlt: "Jang Wonyoung de IVE posando en alfombra roja rumbo a su quinto año como MC del festival de fin de año de KBS",
+        image: "img/won-mbfj.jpg",
+        imageAlt: "Jang Wonyoung de IVE en el 2026 Music Bank Global Festival in Japan",
         summary: "Tras su presentación en Estambul, IVE se prepara para subir al escenario del Estadio Nacional de Japón en Tokio el 13 de diciembre, jornada en la que Jang Wonyoung conducirá por quinto año consecutivo.",
         content: [
-            "Después de encabezar la apertura de PUBG UNITED 2026 en Estambul, IVE trasladó su agenda internacional a Japón para participar el 13 de diciembre en la segunda jornada del 2026 Music Bank Global Festival in Japan, en el MUFG Stadium (Estadio Nacional de Japón) en Tokio.",
-            "Además de presentarse junto a sus compañeras sobre el escenario del festival, Jang Wonyoung compartirá la conducción principal del segundo día junto al actor Kim Jae-won, sumando cinco años consecutivos como presentadora de los festivales musicales de fin de año de KBS desde 2022.",
-            "Según reportes de medios surcoreanos como Newsis, iMBC y Chosun Ilbo, el evento se graba los días 12 y 13 de diciembre en Tokio y su transmisión televisiva en Corea del Sur está programada por KBS 2TV para el 29 y 30 de diciembre."
+            "Después de encabezar la ceremonia de apertura de PUBG UNITED 2026 en Estambul, IVE trasladó su apretada agenda internacional a Japón para protagonizar el 13 de diciembre la segunda jornada del 2026 Music Bank Global Festival in Japan, celebrado en el imponente MUFG Stadium (Estadio Nacional de Japón) en Tokio.",
+            "El festival otorga un doble protagonismo a la familia de IVE: además del esperado espectáculo grupal de las seis integrantes frente a decenas de miles de asistentes, Jang Wonyoung asume la conducción principal del segundo día junto al actor Kim Jae-won. Con esta edición, Wonyoung completa cinco años consecutivos como presentadora de los festivales musicales de fin de año de KBS desde 2022, consolidándose como el rostro indiscutible de la gala.",
+            "La cita de dos noches en Tokio reúne a 25 artistas y agrupaciones clave del K-Pop y el J-Pop, combinando figuras consolidadas y la nueva generación. Mientras la primera jornada del 12 de diciembre cuenta con Sana de TWICE junto a Kim Jae-won en la conducción y actuaciones de aespa, ATEEZ, MISAMO y RIIZE, la segunda jornada del 13 de diciembre junta a IVE con Stray Kids, LE SSERAFIM, ITZY, ZEROBASEONE y BOYNEXTDOOR.",
+            "Según reportes de medios surcoreanos como Newsis, iMBC, Chosun Ilbo y Soompi, tras las dos noches presenciales en el Estadio Nacional de Japón, la transmisión televisiva oficial en Corea del Sur se emitirá por KBS 2TV los días 29 y 30 de diciembre."
+        ],
+        bodyLists: [
+            {
+                kicker: "Cartel completo · Día 2 (13 de diciembre)",
+                title: "2026 Music Bank Global Festival in Japan · Jornada de IVE y MC Jang Wonyoung",
+                note: "MUFG Stadium (Estadio Nacional de Japón), Tokio · Conducción principal: Jang Wonyoung (IVE) y Kim Jae-won.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "MC", label: "Jang Wonyoung (IVE) y Kim Jae-won", detail: "Quinto año consecutivo de Wonyoung como anfitriona del festival de fin de año de KBS", highlight: true },
+                    { rank: "LIVE", label: "IVE", detail: "Presentación estelar del Día 2 en Tokio tras su paso por Estambul", highlight: true },
+                    { rank: "LIVE", label: "Stray Kids · LE SSERAFIM · ITZY", detail: "Actuaciones principales del Día 2" },
+                    { rank: "LIVE", label: "ZEROBASEONE · BOYNEXTDOOR · &TEAM", detail: "Alineación del Día 2" },
+                    { rank: "LIVE", label: "xikers · NEXZ · CORTIS · RESCENE · TUIDE · AEN", detail: "Alineación del Día 2" }
+                ]
+            },
+            {
+                kicker: "Cartel completo · Día 1 (12 de diciembre)",
+                title: "Artistas confirmados en la primera jornada en Tokio",
+                note: "Conducción principal: Sana (TWICE) y Kim Jae-won.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "MC", label: "Sana (TWICE) y Kim Jae-won", detail: "Anfitriones de la jornada inaugural" },
+                    { rank: "LIVE", label: "aespa · ATEEZ · MISAMO (TWICE) · Nayeon (TWICE)", detail: "Actuaciones principales del Día 1" },
+                    { rank: "LIVE", label: "RIIZE · TWS · NCT WISH · NiziU", detail: "Alineación del Día 1" },
+                    { rank: "LIVE", label: "INI · ALPHA DRIVE ONE · Hearts2Hearts · KickFlip", detail: "Alineación del Día 1" }
+                ]
+            }
         ],
         source: "Newsis · iMBC · Chosun Ilbo · Top Star News · Diciembre 2026"
     },
@@ -104,9 +135,31 @@ const diveNewsData = [
         imageAlt: "Escena del adelanto oficial de la gira mundial SHOW WHAT I AM de IVE",
         summary: "El listado anual Billboard Boxscore ubicó en el puesto 10 a la segunda gira mundial del grupo, que recaudó 26 millones de dólares y reunió a 183,000 asistentes en 21 conciertos.",
         content: [
-            "De acuerdo con el informe anual de Billboard Boxscore difundido en diciembre de 2026, la gira mundial \"SHOW WHAT I AM\" de IVE ocupó el décimo lugar entre los recorridos de K-Pop con mayor recaudación del año.",
-            "Durante el periodo de medición comprendido entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, el sexteto acumuló ingresos por 26 millones de dólares y vendió 183,000 entradas a lo largo de 21 espectáculos en Asia, Oceanía, Estados Unidos y Canadá.",
-            "Este balance respalda el alcance internacional de IVE en los escenarios antes de sus conciertos encore en Seúl, programados del 29 al 31 de enero de 2027 en el KSPO DOME."
+            "De acuerdo con el informe anual de Billboard Boxscore difundido en diciembre de 2026, la segunda gira mundial de IVE, \"SHOW WHAT I AM\", ocupó el puesto 10 entre las giras de K-Pop más taquilleras del año, situando al sexteto de Starship Entertainment dentro de la élite global de recaudación en vivo.",
+            "Durante el periodo oficial de medición comprendido entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, IVE acumuló 26 millones de dólares en taquilla y reunió a 183,000 asistentes a lo largo de 21 conciertos en Asia, Oceanía, Estados Unidos y Canadá. Con estas cifras, el grupo se posicionó además como uno de los únicos tres grupos femeninos presentes en todo el Top 10 junto a TWICE y LE SSERAFIM.",
+            "El listado anual refleja un año histórico para los espectáculos de K-Pop en estadios y arenas alrededor del mundo, encabezado por BTS con 586.3 millones de dólares, seguido por TWICE, SEVENTEEN, BIGBANG, TOMORROW X TOGETHER, ENHYPEN, Stray Kids, G-Dragon y LE SSERAFIM antes de cerrar el podio de las diez mayores giras con IVE.",
+            "Este respaldo en taquilla llega justo antes de que IVE regrese a Seúl para celebrar los conciertos encore de \"SHOW WHAT I AM\" del 29 al 31 de enero de 2027 en el KSPO DOME, cerrando el ciclo de su quinto aniversario con un récord consolidado en escenarios internacionales."
+        ],
+        bodyLists: [
+            {
+                kicker: "Ranking completo · Billboard Boxscore 2026",
+                title: "Top 10 de las giras de K-Pop más taquilleras de 2026",
+                note: "Periodo contabilizado por Billboard Boxscore: 1 de octubre de 2025 al 30 de septiembre de 2026.",
+                ordered: true,
+                afterParagraph: 3,
+                items: [
+                    { rank: "#1", label: "BTS", detail: "586.3 millones USD · 3,000,000 entradas · 48 conciertos" },
+                    { rank: "#2", label: "TWICE", detail: "183.9 millones USD · 1,200,000 entradas · 66 conciertos" },
+                    { rank: "#3", label: "SEVENTEEN", detail: "92.4 millones USD · 620,000 entradas · 27 conciertos" },
+                    { rank: "#4", label: "BIGBANG", detail: "61.4 millones USD · 306,000 entradas · 8 conciertos" },
+                    { rank: "#5", label: "TOMORROW X TOGETHER (TXT)", detail: "53.0 millones USD · 412,000 entradas · 20 conciertos" },
+                    { rank: "#6", label: "ENHYPEN", detail: "41.3 millones USD · 277,000 entradas · 21 conciertos" },
+                    { rank: "#7", label: "Stray Kids", detail: "34.5 millones USD · 252,000 entradas · 5 conciertos" },
+                    { rank: "#8", label: "G-Dragon", detail: "33.8 millones USD · 256,000 entradas · 9 conciertos" },
+                    { rank: "#9", label: "LE SSERAFIM", detail: "28.7 millones USD · 246,000 entradas · 23 conciertos" },
+                    { rank: "#10", label: "IVE (SHOW WHAT I AM World Tour)", detail: "26.0 millones USD · 183,000 entradas · 21 conciertos", highlight: true }
+                ]
+            }
         ],
         videos: [
             {
@@ -123,13 +176,36 @@ const diveNewsData = [
         date: "11 de diciembre de 2026",
         isoDate: "2026-12-11",
         isWeekly: false,
-        image: "img/ivethesquad.jpg",
-        imageAlt: "IVE como protagonistas de THE SQUAD en la apertura de PUBG UNITED 2026 en Estambul",
+        image: "img/ivepubgmc.jpg",
+        imageAlt: "IVE actuando en vivo sobre el escenario de la ceremonia de apertura de PUBG UNITED 2026 en Estambul",
         summary: "El sexteto inauguró el 11 de diciembre las finales mundiales del PGC y PMGC 2026 en el Turkcell Basketball Development Center junto a un espectáculo de 2,026 drones y fuegos artificiales.",
         content: [
-            "El 11 de diciembre de 2026, IVE encabezó la ceremonia de apertura de PUBG UNITED 2026 en el Turkcell Basketball Development Center de Estambul, Turquía, marcando el arranque oficial de las finales mundiales conjuntas de PUBG: BATTLEGROUNDS (PGC) y PUBG MOBILE (PMGC).",
-            "Como primer artista invitado del proyecto musical estacional \"THE SQUAD\" de Krafton, el grupo presentó por primera vez en vivo su sencillo colaborativo \"Renegade\" dentro de un repertorio de alto impacto que incluyó éxitos como \"Bang Bang\", \"Love Dive\", \"Looks Can Kill\" e \"I AM\".",
-            "La jornada inaugural del torneo, que reúne a 16 equipos por disciplina con una bolsa base combinada de 4.5 millones de dólares hasta el 13 de diciembre, estuvo acompañada además por un despliegue visual con 2,026 drones y fuegos artificiales sobre el recinto."
+            "El 11 de diciembre de 2026, IVE encabezó la ceremonia de apertura de PUBG UNITED 2026 en el Turkcell Basketball Development Center de Estambul, Turquía, marcando el arranque oficial de las finales mundiales conjuntas de PUBG: BATTLEGROUNDS (PGC) y PUBG MOBILE (PMGC) ante miles de aficionados locales e internacionales.",
+            "Presentadas como primer artista invitado del proyecto musical estacional \"THE SQUAD\" de Krafton, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo salieron al escenario con estilismos tácticos inspirados en sus personajes del juego para ofrecer el estreno mundial en vivo de \"Renegade\", desatando cánticos masivos en toda la arena.",
+            "El repertorio de IVE combinó arreglos exclusivos de PUBG con los mayores himnos de su carrera: abrieron con versiones mash-up de \"BANG BANG\" y \"LOVE DIVE\", mantuvieron la intensidad con \"Looks Can Kill\" e \"I AM\", y culminaron con el debut escénico de \"Renegade\".",
+            "La actuación de IVE inauguró un fin de semana histórico del 11 al 13 de diciembre con 16 equipos por disciplina, una bolsa base combinada de 4.5 millones de dólares, un espectáculo de 2,026 drones y fuegos artificiales, y un cartel musical que también incluyó a Alan Walker, OneRepublic y el rapero turco Motive."
+        ],
+        bodyLists: [
+            {
+                kicker: "Repertorio en vivo · Estambul",
+                title: "Setlist de IVE en la ceremonia de apertura de PUBG UNITED 2026",
+                note: "11 de diciembre de 2026 · Turkcell Basketball Development Center, Estambul (THE SQUAD feat. IVE).",
+                ordered: true,
+                afterParagraph: 3,
+                items: [
+                    { rank: "01", label: "BANG BANG (PUBG Mash-up)", detail: "Apertura de alto impacto con arreglo especial del torneo", highlight: true },
+                    { rank: "02", label: "LOVE DIVE (PUBG Mash-up)", detail: "Versión adaptada al universo visual de PUBG MOBILE", highlight: true },
+                    { rank: "03", label: "Looks Can Kill", detail: "Sencillo principal de su quinto EP lanzado en octubre de 2026", highlight: true },
+                    { rank: "04", label: "I AM", detail: "Uno de los temas más coreados por el público en Estambul", highlight: true },
+                    { rank: "05", label: "Renegade (Estreno mundial en vivo)", detail: "Tema colaborativo oficial de THE SQUAD x IVE", highlight: true }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "261211 IVE (아이브) Full Performance @ PUBG Global Championship in Istanbul, Türkiye",
+                youtubeId: "6HKoPwnvPzU"
+            }
         ],
         source: "Games Press · Krafton · JoongAng Ilbo · ETNews · Insider Gaming · Diciembre 2026"
     },
@@ -140,13 +216,50 @@ const diveNewsData = [
         date: "11 de diciembre de 2026",
         isoDate: "2026-12-11",
         isWeekly: false,
-        image: "img/album-revive.jpg",
-        imageAlt: "Portada oficial del segundo álbum de estudio REVIVE+ de IVE",
+        image: "img/reviveera.jpg",
+        imageAlt: "Las seis integrantes de IVE en la sesión conceptual del álbum REVIVE+",
         summary: "La publicación estadounidense destacó el 11 de diciembre a \"REVIVE+\" en su listado anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\" por la evolución sonora y narrativa del sexteto.",
         content: [
-            "El 11 de diciembre de 2026 (hora local), la revista estadounidense Billboard publicó su selección editorial anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\", incluyendo al segundo álbum de estudio de IVE, \"REVIVE+\", entre los lanzamientos más destacados del año.",
-            "Billboard elogió la evolución natural del grupo al ampliar su narrativa característica centrada en la autoconfianza del \"yo\" hacia las conexiones y vínculos compartidos del \"nosotros\", resaltando la cohesión artística del proyecto publicado en febrero de 2026.",
-            "La reseña editorial subrayó la energía de apertura con temas como \"BLACKHOLE\" y \"BANG BANG\", seguida por las canciones en solitario de cada integrante, demostrando una amplia versatilidad musical sin perder la identidad propia de IVE."
+            "El 11 de diciembre de 2026 (hora local), la revista estadounidense Billboard, en colaboración con Billboard Korea, publicó su selección editorial anual \"The 25 Best K-Pop Albums of 2026: Staff Picks\", otorgando al segundo álbum de estudio de IVE, \"REVIVE+\", el puesto número 9 entre los lanzamientos más sobresalientes del año.",
+            "En su reseña crítica, Billboard elogió la madurez y evolución natural del sexteto al expandir su narrativa insignia, centrada tradicionalmente en la autoconfianza del \"yo\", hacia un mensaje más amplio de conexión y pertenencia alrededor del \"nosotros\". Publicado el 23 de febrero de 2026, el álbum fue reconocido por sostener un hilo narrativo coherente sin perder frescura.",
+            "Los editores subrayaron la fuerza de arranque de sus dos sencillos principales, \"BLACKHOLE\" y el fenómeno digital \"BANG BANG\", seguidos por seis temas en solitario que permiten brillar la identidad vocal y estilística individual de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo.",
+            "Con este puesto 9, IVE figura dentro del Top 10 de la crítica estadounidense junto a producciones de THE 8 y Vernon (SEVENTEEN), NMIXX, Taeyang, Red Velvet, LNGSHOT, SHINee, ENHYPEN, BTS y KiiiKiii, superando también a discos destacados de RIIZE, ILLIT, TOMORROW X TOGETHER, Stray Kids, aespa y LE SSERAFIM en la lista completa de 25 títulos."
+        ],
+        bodyLists: [
+            {
+                kicker: "Lista completa · Billboard & Billboard Korea",
+                title: "The 25 Best K-Pop Albums of 2026: Staff Picks",
+                note: "Selección editorial anual publicada el 11 de diciembre de 2026 con IVE en el puesto 9.",
+                ordered: true,
+                afterParagraph: 4,
+                items: [
+                    { rank: "#1", label: "THE 8 & Vernon (SEVENTEEN)", detail: "V8" },
+                    { rank: "#2", label: "NMIXX", detail: "Heavy Serenade" },
+                    { rank: "#3", label: "Taeyang", detail: "QUINTESSENCE" },
+                    { rank: "#4", label: "Red Velvet", detail: "Velvet Summer" },
+                    { rank: "#5", label: "LNGSHOT", detail: "SHOT CALLERS" },
+                    { rank: "#6", label: "SHINee", detail: "Atmos" },
+                    { rank: "#7", label: "ENHYPEN", detail: "THE SIN: BLISS" },
+                    { rank: "#8", label: "BTS", detail: "ARIRANG" },
+                    { rank: "#9", label: "IVE", detail: "REVIVE+ (Segundo álbum de estudio)", highlight: true },
+                    { rank: "#10", label: "KiiiKiii", detail: "WhyKiiiKiii" },
+                    { rank: "#11", label: "WOODZ", detail: "Archive. 1" },
+                    { rank: "#12", label: "RIIZE", detail: "II" },
+                    { rank: "#13", label: "P1Harmony", detail: "BLOW UP" },
+                    { rank: "#14", label: "ILLIT", detail: "MAMIHLAPINATAPAI" },
+                    { rank: "#15", label: "TOMORROW X TOGETHER", detail: "PERFECT STORM" },
+                    { rank: "#16", label: "Stray Kids", detail: "THIS & THAT" },
+                    { rank: "#17", label: "Yves", detail: "NAIL" },
+                    { rank: "#18", label: "aespa", detail: "LEMONADE" },
+                    { rank: "#19", label: "AKMU", detail: "FLOWERING" },
+                    { rank: "#20", label: "PLAVE", detail: "HYPERDRIVE" },
+                    { rank: "#21", label: "D.O.", detail: "DOPAMINE" },
+                    { rank: "#22", label: "T.O.P", detail: "TOP SPOT - ANOTHER DIMENSION" },
+                    { rank: "#23", label: "LE SSERAFIM", detail: "PUREFLOW, Pt. 1" },
+                    { rank: "#24", label: "idntt", detail: "yesweare" },
+                    { rank: "#25", label: "NEXZ", detail: "SAUCIN'" }
+                ]
+            }
         ],
         source: "Billboard · Chosun Ilbo · StarNews Korea · BreakNews · Diciembre 2026"
     },
@@ -161,9 +274,10 @@ const diveNewsData = [
         imageAlt: "An Yu-jin de IVE en el vlog oficial LACOSTE GIRL in Paris",
         summary: "Tras el lanzamiento de \"[IVE LOG] LACOSTE GIRL in 파리 | 윶 LOG\" en YouTube, la líder de IVE publicó en Instagram fotografías por calles y florerías parisinas con el mensaje \"just after watching my paris vlog\".",
         content: [
-            "El 10 de diciembre de 2026, el canal oficial de IVE en YouTube estrenó el episodio \"[IVE LOG] LACOSTE GIRL~(,,﹥﹤,,)♡ in 파리 | 윶 LOG\", que sigue a An Yu-jin durante su visita a París con motivo del desfile de Lacoste.",
-            "Al día siguiente, 11 de diciembre, la líder del grupo compartió en su cuenta oficial de Instagram una galería de recuerdos bajo la frase \"just after watching my paris vlog\", posando frente a una florería y en distintos paseos por las calles parisinas.",
-            "Medios surcoreanos como Chosun Ilbo, Top Star News y Korea Daily destacaron la frescura de sus estilismos casuales, que combinaron camisetas a rayas, minifalda y cárdigans, sumando elogios entre seguidores dentro y fuera de Corea."
+            "El 10 de diciembre de 2026, el canal oficial de IVE en YouTube estrenó el episodio \"[IVE LOG] LACOSTE GIRL~(,,﹥﹤,,)♡ in 파리 | 윶 LOG\", un diario audiovisual que acompaña a An Yu-jin durante su viaje a París con motivo del desfile internacional de Lacoste.",
+            "A lo largo del vlog, la líder de IVE comparte con cercanía sus recorridos por la capital francesa, sus preparativos previos al evento de moda y momentos relajados entre compromisos, dejando ver su espontaneidad frente a la cámara más allá de los focos oficiales.",
+            "Al día siguiente, 11 de diciembre, An Yu-jin complementó el estreno en su cuenta personal de Instagram con una galería de fotografías bajo el mensaje \"just after watching my paris vlog\", posando frente a una florería y en distintos paseos al aire libre por las calles parisinas.",
+            "Medios surcoreanos como Chosun Ilbo, Top Star News y Korea Daily destacaron el aire fresco y atemporal de sus atuendos casuales, combinando camisetas a rayas, minifalda y cárdigans, reforzando su vínculo con casas europeas de moda y estilo de vida."
         ],
         videos: [
             {
@@ -193,9 +307,10 @@ const diveNewsData = [
         imageAlt: "Las seis integrantes de IVE en su salida desde el Aeropuerto Internacional de Incheon rumbo a Estambul",
         summary: "Las seis integrantes de IVE viajaron la tarde del 10 de diciembre desde la Terminal 2 de Incheon hacia Turquía para encabezar la ceremonia de apertura del 2026 PMGC.",
         content: [
-            "La tarde del 10 de diciembre de 2026, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo se presentaron en la Terminal 2 del Aeropuerto Internacional de Incheon para abordar su vuelo rumbo a Estambul, Turquía.",
-            "Medios surcoreanos como Newsen registraron la partida del sexteto con sus estilismos de invierno antes de cumplir su agenda internacional dentro del festival PUBG UNITED y las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC).",
-            "El grupo tiene previsto encabezar la ceremonia de apertura el 11 de diciembre en Estambul como parte del proyecto musical THE SQUAD, donde interpretarán por primera vez en vivo su tema colaborativo \"Renegade\"."
+            "La tarde del 10 de diciembre de 2026, las seis integrantes de IVE (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo) se reunieron en la Terminal 2 del Aeropuerto Internacional de Incheon para emprender su vuelo hacia Estambul, Turquía, marcando el regreso del grupo completo a una gran cita internacional fuera de Asia.",
+            "Las cámaras de medios surcoreanos como Newsen registraron su paso por la terminal, donde cada integrante llamó la atención con estilismos invernales cuidados al detalle, abrigos estructurados y saludos cálidos hacia la prensa y los seguidores que acudieron a despedirlas.",
+            "El desplazamiento responde a su participación estelar en el festival PUBG UNITED 2026, evento que unifica las finales mundiales del PUBG Global Championship (PGC) y del 2026 PUBG MOBILE Global Championship (PMGC) en el Turkcell Basketball Development Center.",
+            "En Estambul, el sexteto tiene asignado el papel central en la ceremonia de apertura del 11 de diciembre bajo el proyecto musical THE SQUAD, donde interpretarán por primera vez en vivo su sencillo colaborativo \"Renegade\" antes de continuar su ruta hacia Japón."
         ],
         videos: [
             {
@@ -212,21 +327,22 @@ const diveNewsData = [
         date: "10 de diciembre de 2026",
         isoDate: "2026-12-10",
         isWeekly: false,
-        image: "img/wongyoungwhitedress.jpg",
-        imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería plateada y peinado recogido",
+        image: "img/wonpiglet.jpg",
+        imageAlt: "Jang Wonyoung de IVE en sus selfis junto a Piglet luciendo vestido blanco con pedrería plateada",
         summary: "La integrante de IVE publicó el 10 de diciembre nuevas selfis frente al espejo abrazando un peluche de Piglet y tiras fotográficas en solitario que conquistaron los titulares surcoreanos.",
         content: [
-            "El 10 de diciembre de 2026, Jang Wonyoung actualizó su cuenta oficial de Instagram con una nueva serie de fotografías tras bambalinas en las que luce el vestido blanco sin tirantes bordado con pedrería plateada y su clásico peinado recogido.",
-            "Junto al breve mensaje \"내 때지\" acompañado de un emoji de nariz de cerdito, la artista posó frente al espejo abrazando un peluche de Piglet de Winnie the Pooh e incluyó tiras fotográficas en solitario estilo \"Life4Cuts\" con poses juguetonas.",
-            "Portales surcoreanos como News1, StarNews Korea, FnNews, Top Star News y Seoul Shinmun destacaron la publicación por el contraste entre su elegancia de gala y el encanto cercano de las postales."
+            "El 10 de diciembre de 2026, Jang Wonyoung actualizó su cuenta oficial de Instagram con una nueva galería de fotografías tras bambalinas en las que luce el vestido blanco sin tirantes bordado con pedrería plateada y su clásico peinado recogido de gala.",
+            "Acompañando las imágenes con el cariñoso mensaje \"내 때지\" junto a un emoji de nariz de cerdito, la integrante de IVE posó frente al espejo abrazando un peluche de Piglet de Winnie the Pooh, generando ternura inmediata entre DIVE.",
+            "El carrusel también incluyó tiras fotográficas en solitario estilo \"Life4Cuts\" con poses juguetonas y expresivas, mostrando el lado más luminoso y desenfadado de la artista detrás de su impecable imagen de alfombra roja.",
+            "Portales surcoreanos como News1, StarNews Korea, FnNews, Top Star News y Seoul Shinmun destacaron ampliamente la publicación, celebrando el contraste entre el glamour de su atuendo de ceremonia y el encanto cercano que la ha convertido en uno de los mayores referentes virales del K-Pop."
         ],
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/for_everyoung10/",
+                url: "https://www.instagram.com/p/DgwWaNfEcvx/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@for_everyoung10",
                 title: "Instagram Oficial · Jang Wonyoung (IVE)",
-                caption: "Explora el perfil oficial de Jang Wonyoung para ver sus selfis junto a Piglet y las postales Life4Cuts."
+                caption: "Consulta la publicación original de Jang Wonyoung con sus selfis junto a Piglet y las postales Life4Cuts."
             }
         ],
         source: "News1 · StarNews Korea · FnNews · Top Star News · Instagram Oficial · Diciembre 2026"
@@ -242,9 +358,10 @@ const diveNewsData = [
         imageAlt: "Arte promocional oficial de PUBG BATTLEGROUNDS x THE SQUAD con las seis integrantes de IVE",
         summary: "Tras el mantenimiento de la actualización 44.2 del 10 de diciembre, PlayStation 5 y Xbox Series X|S recibieron el evento THE SQUAD con IVE, paquetes especiales y los rostros refinados del grupo.",
         content: [
-            "El 10 de diciembre de 2026, Krafton y PUBG: BATTLEGROUNDS habilitaron oficialmente en consolas (PlayStation 5 y Xbox Series X|S) la colaboración \"THE SQUAD\" protagonizada por IVE tras concluir el mantenimiento de la actualización 44.2.",
-            "El lanzamiento en consola incorpora las mejoras visuales aplicadas a los modelos de personaje de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo, además de escenarios temáticos en Erangel como cafeterías decoradas y áreas inspiradas en \"Renegade\".",
-            "Junto con el estreno, los jugadores de consola ya pueden acceder a los Step-Up Packs, eventos de registro desde el 10 de diciembre y fabricación especial de THE SQUAD con ventanas de tienda y canje extendidas hasta enero de 2027."
+            "El 10 de diciembre de 2026, Krafton y PUBG: BATTLEGROUNDS habilitaron oficialmente en consolas (PlayStation 5 y Xbox Series X|S) la colaboración \"THE SQUAD\" protagonizada por IVE, completando así el despliegue multiplataforma tras su llegada previa a PC el 2 de diciembre y a PUBG MOBILE el 7 de diciembre.",
+            "Con la actualización 44.2 ya activa, los jugadores de consola pueden equipar los modelos mejorados de personaje de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo, que incorporan refinamientos faciales y detalles de vestuario diseñados específicamente para reflejar la imagen del grupo en esta era.",
+            "Dentro del mapa clásico de Erangel, la colaboración suma espacios temáticos interactivos como cafeterías decoradas de THE SQUAD, zonas fotográficas y ambientación musical inspirada en el sencillo \"Renegade\", integrando la presencia de IVE en el ritmo habitual de las partidas.",
+            "Además, el estreno en consolas desbloqueó los Step-Up Packs, eventos especiales de registro diario desde el 10 de diciembre y recompensas de fabricación especial de THE SQUAD con ventanas de tienda y canje extendidas hasta enero de 2027."
         ],
         source: "PUBG: BATTLEGROUNDS Oficial · Krafton · Inven Global · Diciembre 2026"
     },
@@ -259,9 +376,24 @@ const diveNewsData = [
         imageAlt: "Arte promocional de PUBG THE SQUAD x IVE para el escenario de PUBG UNITED 2026",
         summary: "El 9 de diciembre se anunció el programa musical completo de las finales del PMGC 2026 en Estambul, donde IVE abrirá el 11 de diciembre con el estreno en vivo de \"Renegade\" junto a Alan Walker, OneRepublic y Motive.",
         content: [
-            "El 9 de diciembre de 2026, PUBG MOBILE dio a conocer desde Estambul el cartel oficial de entretenimiento y las actividades especiales para las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC), integradas dentro del festival PUBG UNITED.",
-            "El torneo se disputará del 11 al 13 de diciembre en el Turkcell Basketball Development Center con 16 equipos compitiendo por un premio de 3 millones de dólares. IVE encabezará la ceremonia de apertura el 11 de diciembre como parte de THE SQUAD para presentar por primera vez en vivo su tema colaborativo \"Renegade\".",
-            "La programación musical se completará con Alan Walker el 12 de diciembre en la WOW Party, OneRepublic estrenando en vivo \"LEAN\" el 13 de diciembre y el rapero turco Motive, además de activaciones en la ciudad como un espectáculo de 2,026 drones, un airdrop gigante en la Torre de la Doncella, un convoy en el Bósforo y refugios invernales para gatos callejeros."
+            "El 9 de diciembre de 2026, PUBG MOBILE dio a conocer desde Estambul el cartel oficial de entretenimiento y las actividades especiales para las finales mundiales del 2026 PUBG MOBILE Global Championship (PMGC), integradas dentro del festival PUBG UNITED 2026.",
+            "El campeonato se celebrará del 11 al 13 de diciembre en el Turkcell Basketball Development Center con 16 equipos internacionales compitiendo por un premio de 3 millones de dólares en la disciplina móvil. IVE ocupa el lugar central del programa al encabezar la ceremonia de apertura el 11 de diciembre como protagonista de THE SQUAD para presentar por primera vez en vivo \"Renegade\".",
+            "Junto a IVE, la programación musical internacional reúne a figuras de distintos géneros durante las tres jornadas: el DJ y productor noruego Alan Walker encabezará la WOW Party el 12 de diciembre, la banda estadounidense OneRepublic estrenará en vivo \"LEAN\" el 13 de diciembre y el rapero turco Motive se presentará los días 12 y 13.",
+            "Más allá del escenario principal, Krafton y PUBG MOBILE prepararon una serie de activaciones urbanas en Estambul que incluyen un espectáculo nocturno de 2,026 drones, un airdrop gigante en la histórica Torre de la Doncella, un convoy temático por el Bósforo y refugios invernales dedicados a los gatos callejeros de la ciudad."
+        ],
+        bodyLists: [
+            {
+                kicker: "Programa musical completo · Estambul",
+                title: "Cartel oficial del 2026 PMGC Grand Finals y PUBG UNITED",
+                note: "11 al 13 de diciembre de 2026 · Turkcell Basketball Development Center, Estambul.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "11 DIC", label: "IVE (THE SQUAD)", detail: "Ceremonia de apertura y estreno mundial en vivo de \"Renegade\"", highlight: true },
+                    { rank: "12 DIC", label: "Alan Walker", detail: "Presentación estelar en la WOW Party" },
+                    { rank: "12-13 DIC", label: "Motive", detail: "Actuaciones especiales del rapero turco durante las jornadas centrales" },
+                    { rank: "13 DIC", label: "OneRepublic", detail: "Cierre musical con estreno en vivo del tema \"LEAN\"" }
+                ]
+            }
         ],
         bodyImages: [
             {
@@ -284,9 +416,10 @@ const diveNewsData = [
         imageAlt: "Las seis integrantes de IVE posando juntas en la foto especial de Berriz por el DIVE DAY",
         summary: "El 9 de diciembre, fecha que conmemora el nacimiento oficial del fandom DIVE, el grupo publicó fotografías inéditas, clips cortos y saludos especiales en Berriz y sus redes oficiales.",
         content: [
-            "El 9 de diciembre de 2026, IVE y Starship Entertainment celebraron una nueva edición del \"DIVE DAY\", la fecha que marca el aniversario del anuncio oficial del nombre de su club de fans, DIVE, en 2021.",
-            "Para festejar los cinco años junto a su comunidad global, la plataforma Berriz y los canales oficiales del grupo difundieron imágenes exclusivas, contenido en formato corto, selfis y fotografías tras bambalinas de la transmisión especial por el quinto aniversario.",
-            "Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo también compartieron mensajes dedicados a sus seguidores, cerrando una semana conmemorativa que inició el 1 de diciembre con el especial en vivo y la dinámica \"From IVE to IVE\"."
+            "El 9 de diciembre de 2026, IVE y Starship Entertainment celebraron una nueva edición del \"DIVE DAY\", la fecha que conmemora el quinto aniversario del anuncio oficial del nombre de su club de fans, DIVE, revelado el 9 de diciembre de 2021 apenas días después de su debut.",
+            "Para festejar estos cinco años compartidos con su comunidad global, la plataforma oficial Berriz y las redes del grupo publicaron una colección especial de fotografías inéditas, retratos grupales, contenido en formato corto y postales firmadas individualmente por cada integrante.",
+            "An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo dedicaron mensajes manuscritos llenos de gratitud hacia sus seguidores, recordando el recorrido desde \"ELEVEN\" hasta un 2026 marcado por la gira mundial \"SHOW WHAT I AM\", el álbum \"REVIVE+\", el EP \"Looks Can Kill\" y múltiples premios mayores.",
+            "La celebración cerró con broche de oro la semana conmemorativa del quinto aniversario iniciada el 1 de diciembre con el especial en vivo y la dinámica \"From IVE to IVE\", reafirmando el vínculo cercano entre el sexteto y DIVE antes de sus conciertos encore en el KSPO DOME."
         ],
         bodyCarousel: {
             title: "Postales oficiales de Happy DIVE Day (12/09)",
@@ -347,9 +480,10 @@ const diveNewsData = [
         imageAlt: "An Yu-jin de IVE en retrato de gala con estilismo nocturno",
         summary: "La líder de IVE publicó el 8 de diciembre una serie de fotografías en vestido strapless plateado con joyería a juego y tiara decorada con estrellas, sumando elogios en medios surcoreanos.",
         content: [
-            "El 8 de diciembre de 2026, An Yu-jin compartió en su cuenta oficial de Instagram una sesión de fotografías en la que luce un vestido largo strapless cubierto de lentejuelas y pedrería plateada.",
-            "La líder de IVE acompañó el estilismo con un peinado recogido con mechones sueltos, joyería en tono plata, tacones claros de punta fina y una tiara brillante con detalles de estrellas, sumando emojis de corona y destellos en la publicación.",
-            "Medios surcoreanos como Sports Seoul, Top Star News, MyDaily y Kstarfashion destacaron la elegancia de las imágenes, resaltando el porte de gala de la artista en plena temporada de eventos y festivales de fin de año."
+            "El 8 de diciembre de 2026, An Yu-jin cautivó a seguidores y prensa en su cuenta oficial de Instagram al publicar una sesión de fotografías de gala en la que luce un vestido largo strapless cubierto de lentejuelas y pedrería plateada.",
+            "La líder de IVE completó el estilismo con un peinado recogido de aire romántico con mechones sueltos enmarcando el rostro, joyería fina en tono plata, tacones claros de punta estilizada y una tiara brillante decorada con estrellas, acompañando la publicación con emojis de corona y destellos.",
+            "Medios surcoreanos como Sports Seoul, Top Star News, MyDaily y Kstarfashion dedicaron titulares a las imágenes, destacando la elegancia clásica, la silueta escultural y el porte escénico que distinguen a la artista en cada aparición formal.",
+            "La publicación llegó en pleno apogeo de la temporada de galas y festivales de fin de año de IVE, sumando otro momento viral a la presencia digital de An Yu-jin tras un año especialmente activo entre música, campañas de moda internacional y escenarios globales."
         ],
         socialEmbeds: [
             {
@@ -373,9 +507,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung de IVE luciendo un vestido blanco con pedrería y trofeo en los AAA 2026",
         summary: "La integrante de IVE compartió en Instagram imágenes desde el camerino de Kaohsiung tras su sexta conducción consecutiva y su triple corona en los Asia Artist Awards 2026.",
         content: [
-            "El 8 de diciembre de 2026, Jang Wonyoung publicó en su cuenta personal de Instagram una serie de fotografías inéditas tomadas tras bambalinas y en el camerino durante los Asia Artist Awards 2026 (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán.",
-            "En las postales, la artista luce el vestido blanco sin tirantes bordado con pedrería plateada y el peinado recogido que llevó en la primera parte de la gala, desatando elogios en medios surcoreanos como Chosun Ilbo, SPOTV News y Sports Seoul por su porte elegante.",
-            "La actualización llega después de que Wonyoung completara su sexto año consecutivo como presentadora principal del evento y obtuviera una triple corona con los premios Asia Celebrity, Muse y el reconocimiento Best Artist para IVE."
+            "El 8 de diciembre de 2026, Jang Wonyoung compartió en su cuenta personal de Instagram una colección de fotografías inéditas capturadas tras bambalinas y en el camerino del Estadio Nacional de Kaohsiung, Taiwán, donde se celebraron los Asia Artist Awards 2026 (AAA 2026).",
+            "En las postales, la integrante de IVE posa con el vestido blanco sin tirantes bordado con pedrería plateada y el peinado recogido que estrenó durante la primera parte de la ceremonia, mostrando tanto retratos de cuerpo completo como primeros planos junto a los detalles del vestuario.",
+            "Medios surcoreanos como Chosun Ilbo, SPOTV News y Sports Seoul elogiaron la pulcritud y sofisticación de las imágenes, describiendo su estética como una de las más comentadas de toda la temporada de premiaciones asiáticas de 2026.",
+            "La actualización sirve además como celebración visual tras una noche histórica para Wonyoung, quien completó su sexto año consecutivo como MC principal de los AAA junto al actor Ji Chang-wook y se llevó una triple corona con los trofeos Asia Celebrity, AAA Muse y el galardón Best Artist en nombre de IVE."
         ],
         socialEmbeds: [
             {
@@ -399,9 +534,37 @@ const diveNewsData = [
         imageAlt: "Las seis integrantes de IVE en atuendos de gala rumbo a los escenarios de premios",
         summary: "La organización HLL anunció el 7 de diciembre la incorporación de IVE al cartel de la 41.ª edición de los premios, que se celebrará los días 9 y 10 de enero de 2027 en Vietnam.",
         content: [
-            "El 7 de diciembre de 2026, la organizadora HLL dio a conocer una nueva tanda de artistas confirmados para los 41.º Golden Disc Awards, incluyendo oficialmente a IVE en la programación de la segunda jornada de la ceremonia.",
-            "La gala se llevará a cabo el 9 y 10 de enero de 2027 en el escenario especial al aire libre del Vietnam Exposition Center (VEC) en Hanói, con la conducción de Sung Si-kyung y Moon Ga-young, y la presencia de figuras como Jay Park, Soyeon de (G)I-DLE, Hwasa, P1Harmony y HIEUTHUHAI.",
-            "Además de su presentación en vivo, IVE llega a esta edición con doble nominación al premio Bonsang tanto en la categoría de Canción Digital como en la de Álbum."
+            "El 7 de diciembre de 2026, la organizadora HLL dio a conocer la ampliación del cartel oficial para los 41.º Golden Disc Awards, confirmando la participación estelar de IVE en la segunda jornada de la ceremonia que abrirá el calendario de premiaciones de 2027.",
+            "IVE llega a esta edición en un momento cumbre de su trayectoria, respaldado por una doble nominación al premio Bonsang tanto en la categoría de Canción Digital como en la de Álbum tras el impacto comercial y crítico de \"REVIVE+\", \"BANG BANG\" y \"Looks Can Kill\". Su actuación del domingo 10 de enero promete ser uno de los platos fuertes de toda la gala.",
+            "El evento se llevará a cabo los días 9 y 10 de enero de 2027 en un escenario especial al aire libre en el Vietnam Exposition Center (VEC) de Hanói, bajo la conducción de Sung Si-kyung y Mun Ka-young. En la jornada de IVE también destacan presentaciones de Girls' Generation-HRS (Hyoyeon, Yuri y Sooyoung), HWASA, Jay Park, P1Harmony, TWS y YEONJUN de TXT, mientras que la primera noche reunirá a ZEROBASEONE, SOYEON de (G)I-DLE, YENA, CORTIS, KiiiKiii y Hearts2Hearts.",
+            "La ceremonia contará además con la participación especial de actores reconocidos como presentadores de premios, entre ellos Kim Moo-yul y Hwang In-youp el primer día, y Ryu Seung-ryong, Ji Chang-wook y Go Youn-jung durante la segunda noche."
+        ],
+        bodyLists: [
+            {
+                kicker: "Cartel completo · Día 2 (10 de enero de 2027)",
+                title: "41.º Golden Disc Awards en Hanói · Jornada de IVE",
+                note: "Vietnam Exposition Center (VEC), Hanói · MCs: Sung Si-kyung y Mun Ka-young.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "LIVE", label: "IVE", detail: "Presentación estelar + doble nominación al Bonsang (Canción Digital y Álbum)", highlight: true },
+                    { rank: "LIVE", label: "Girls' Generation-HRS (Hyoyeon, Yuri y Sooyoung)", detail: "Actuación especial en la segunda noche" },
+                    { rank: "LIVE", label: "HWASA · Jay Park (Escenario especial) · YEONJUN (TXT)", detail: "Solistas destacados del Día 2" },
+                    { rank: "LIVE", label: "P1Harmony · TWS · RESCENE · LNGSHOT · ALPHA DRIVE ONE · AND2BLE", detail: "Grupos confirmados para el Día 2" },
+                    { rank: "PREMIOS", label: "Presentadores Día 2", detail: "Ryu Seung-ryong, Ji Chang-wook y Go Youn-jung" }
+                ]
+            },
+            {
+                kicker: "Cartel completo · Día 1 (9 de enero de 2027)",
+                title: "Artistas y presentadores confirmados para la primera noche",
+                note: "Escenario al aire libre del Vietnam Exposition Center (VEC), Hanói.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "LIVE", label: "ZEROBASEONE · SOYEON ((G)I-DLE) · YENA (Choi Ye-na)", detail: "Figuras principales del Día 1" },
+                    { rank: "LIVE", label: "CORTIS · Hearts2Hearts · KiiiKiii · HIEUTHUHAI", detail: "Alineación del Día 1" },
+                    { rank: "LIVE", label: "A2O LITE · AHOF · ALLDAY PROJECT · NAZE", detail: "Alineación del Día 1" },
+                    { rank: "PREMIOS", label: "Presentadores Día 1", detail: "Kim Moo-yul y Hwang In-youp" }
+                ]
+            }
         ],
         source: "Forbes · Korea JoongAng Daily · Maeil Business · Soompi · Diciembre 2026"
     },
@@ -416,9 +579,42 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung de IVE sosteniendo tres trofeos en los Asia Artist Awards 2026",
         summary: "En la segunda jornada de los AAA 2026 en Kaohsiung, IVE obtuvo el premio Best Artist y Jang Wonyoung sumó AAA Muse y Asia Celebrity mientras cumplía su sexto año consecutivo como MC.",
         content: [
-            "El 6 de diciembre de 2026 se celebró la segunda jornada de los Asia Artist Awards 2026 (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán, donde IVE y Jang Wonyoung destacaron entre los principales ganadores de la noche.",
-            "IVE fue reconocido con el galardón Best Artist en la categoría musical. Jang Wonyoung subió al escenario para recibir el premio en representación del grupo, agradeciendo a DIVE por su apoyo durante la gira mundial de este año y recordando a sus compañeras por los cinco años de trayectoria compartida rumbo a los conciertos encore en Seúl.",
-            "En el plano individual, Wonyoung completó una triple corona al recibir los trofeos AAA Muse y Asia Celebrity, además de encabezar la conducción de la gala por sexto año consecutivo junto al actor Ji Chang-wook."
+            "El 6 de diciembre de 2026 concluyó la 11.ª edición de los Asia Artist Awards (AAA 2026) en el Estadio Nacional de Kaohsiung, Taiwán, una ceremonia de dos jornadas en la que IVE y Jang Wonyoung figuraron entre los grandes nombres de la noche.",
+            "IVE fue distinguido con el galardón Best Artist en el apartado musical. Jang Wonyoung subió al escenario para recibir el trofeo en nombre del sexteto, agradeciendo a DIVE por acompañar la gira mundial \"SHOW WHAT I AM\" durante todo el año y dedicando un emotivo mensaje a sus cinco compañeras al cumplirse cinco años de trayectoria compartida rumbo a los conciertos encore en el KSPO DOME.",
+            "En el plano individual, Jang Wonyoung coronó una actuación impecable con una triple corona al recibir también los premios AAA Muse y Asia Celebrity, al tiempo que completó su sexto año consecutivo como anfitriona principal de los AAA compartiendo escenario con el actor Ji Chang-wook.",
+            "En el cuadro general de la ceremonia, que entregó un total de 12 premios mayores (Daesang) entre música y actuación a lo largo del 5 y 6 de diciembre, sobresalieron nombres como ATEEZ, RIIZE, ITZY, TXT, CORTIS y NMIXX en música, junto a Kim Seon-ho, Go Youn-jung, Park Ji Hoon, Byeon Woo-seok y Kim Yoo-jung en drama y cine."
+        ],
+        bodyLists: [
+            {
+                kicker: "Triunfo de IVE y Wonyoung · AAA 2026",
+                title: "Premios obtenidos por IVE y Jang Wonyoung en Kaohsiung",
+                note: "Estadio Nacional de Kaohsiung, Taiwán · 6 de diciembre de 2026.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "GRUPO", label: "IVE - Best Artist Award (Música)", detail: "Recibido en el escenario por Jang Wonyoung en representación del sexteto", highlight: true },
+                    { rank: "SOLO", label: "Jang Wonyoung - AAA Muse", detail: "Reconocimiento individual de impacto cultural y estilo", highlight: true },
+                    { rank: "SOLO", label: "Jang Wonyoung - Asia Celebrity Award", detail: "Completa su triple corona personal durante la ceremonia", highlight: true },
+                    { rank: "MC", label: "Jang Wonyoung (Anfitriona Día 2)", detail: "Sexto año consecutivo como MC principal junto al actor Ji Chang-wook", highlight: true }
+                ]
+            },
+            {
+                kicker: "Cuadro completo · 12 Daesangs",
+                title: "Todos los ganadores de Daesang en los Asia Artist Awards 2026",
+                note: "Ganadores de los premios mayores en las jornadas del 5 y 6 de diciembre.",
+                afterParagraph: 4,
+                items: [
+                    { rank: "DÍA 1", label: "Album of the Year: ATEEZ", detail: "Daesang musical de la primera noche" },
+                    { rank: "DÍA 1", label: "Stage of the Year: RIIZE", detail: "Daesang musical de la primera noche" },
+                    { rank: "DÍA 1", label: "Music Icon of the Year: ITZY", detail: "Daesang musical de la primera noche" },
+                    { rank: "DÍA 1", label: "Actor of the Year: Kim Seon-ho · Actress of the Year (OTT): Go Youn-jung", detail: "Ambos reconocidos por \"Can This Love Be Translated?\"" },
+                    { rank: "DÍA 2", label: "Artist of the Year (Cantante): TXT", detail: "Daesang musical de la segunda noche" },
+                    { rank: "DÍA 2", label: "Song of the Year: CORTIS (\"REDRED\")", detail: "Daesang musical de la segunda noche" },
+                    { rank: "DÍA 2", label: "Performance of the Year: NMIXX", detail: "Daesang musical de la segunda noche" },
+                    { rank: "DÍA 2", label: "Music Frontier of the Year: CORTIS", detail: "Segundo Daesang de la noche para CORTIS" },
+                    { rank: "DÍA 2", label: "Actor of the Year: Park Ji Hoon", detail: "Daesang de actuación de la segunda noche" },
+                    { rank: "DÍA 2", label: "Best Actor (TV): Byeon Woo-seok · Best Actress (TV): Kim Yoo-jung", detail: "Daesangs de televisión de la segunda noche" }
+                ]
+            }
         ],
         videos: [
             {
@@ -439,9 +635,10 @@ const diveNewsData = [
         imageAlt: "Retrato de Rei de IVE publicado por The Korea Herald",
         summary: "The Korea Herald reportó el 6 de diciembre que la integrante japonesa no participó junto a sus cinco compañeras en el evento promocional de Looks Can Kill en China.",
         content: [
-            "El 6 de diciembre de 2026, el diario surcoreano The Korea Herald publicó un reporte sobre la ausencia de Rei en el reciente encuentro de firmas de IVE en Qingdao, China, realizado para promocionar su quinto EP \"Looks Can Kill\".",
-            "A la actividad promocional asistieron las cinco integrantes surcoreanas del grupo (An Yujin, Gaeul, Jang Wonyoung, Liz y Leeseo), mientras que Starship Entertainment no emitió un comunicado oficial detallando el motivo de la ausencia de la artista japonesa.",
-            "El medio señaló que la situación ocurrió en medio de tensiones diplomáticas recientes entre China y Japón, un contexto que también ha afectado agendas promocionales y apariciones de otros artistas multinacionales en la región."
+            "El 6 de diciembre de 2026, el diario surcoreano The Korea Herald publicó un informe analizando la ausencia de Rei en el encuentro de firmas celebrado por IVE en Qingdao, China, como parte de la gira promocional de su quinto EP, \"Looks Can Kill\".",
+            "Al evento con seguidores locales asistieron las cinco integrantes surcoreanas del sexteto (An Yu-jin, Gaeul, Jang Wonyoung, Liz y Leeseo), quienes cumplieron con la actividad frente a DIVE en China, mientras Starship Entertainment no difundió un comunicado oficial especificando el motivo de la ausencia de la artista japonesa.",
+            "El periódico enmarcó la situación dentro de un periodo reciente de tensiones diplomáticas entre China y Japón, un contexto que durante las últimas semanas también ha generado ajustes en agendas promocionales, visados y apariciones presenciales de otros artistas multinacionales de K-Pop con integrantes japoneses.",
+            "Pese a no asistir a esa cita puntual en territorio chino, Rei continuó plenamente integrada en el resto de la agenda internacional de IVE en diciembre, participando en las celebraciones del quinto aniversario, en el DIVE DAY y en el viaje del grupo completo a Estambul para PUBG UNITED 2026."
         ],
         source: "The Korea Herald · Diciembre 2026"
     },
@@ -456,9 +653,10 @@ const diveNewsData = [
         imageAlt: "An Yu-jin en el episodio de IVE ON junto a Chanel Watches",
         summary: "El canal oficial de IVE estrenó el video \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", mostrando a la líder durante su sesión editorial con el reloj Chanel Première.",
         content: [
-            "El 3 de diciembre de 2026 el canal oficial de IVE en YouTube publicó el episodio \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", dedicado al detrás de cámaras de la sesión fotográfica de An Yu-jin junto a Chanel Watches y la revista W Korea.",
-            "El video sigue a la líder de IVE durante las distintas tomas en estudio luciendo piezas de alta relojería, destacando el clásico modelo Chanel Première y sus cambios de estilismo minimalista.",
-            "La publicación se suma a los lanzamientos audiovisuales recientes del canal oficial en la primera semana de diciembre, acompañando las celebraciones del quinto aniversario del grupo."
+            "El 3 de diciembre de 2026, el canal oficial de IVE en YouTube estrenó el episodio \"[IVE ON] ANYUJIN X CHANEL WATCH BEHIND\", una pieza documental breve que abre las puertas al detrás de cámaras de la sesión editorial protagonizada por An Yu-jin junto a Chanel Watches y la revista W Korea.",
+            "Durante el recorrido en estudio, la líder de IVE demuestra su dominio frente a la cámara en distintos encuadres minimalistas, luciendo piezas icónicas de alta relojería encabezadas por el emblemático reloj Chanel Première, que combina siluetas clásicas con un acabado moderno.",
+            "El video también captura los momentos más distendidos entre cambios de vestuario, con An Yu-jin revisando las tomas en el monitor junto al equipo creativo y compartiendo sus impresiones sobre la atmósfera refinada de la sesión.",
+            "Este lanzamiento audiovisual se suma al intenso calendario de contenidos del canal oficial de IVE durante la primera semana de diciembre, reflejando cómo la proyección individual de las integrantes en casas de lujo potencia el alcance global del grupo en su quinto aniversario."
         ],
         videos: [
             {
@@ -479,9 +677,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung en su salida desde el Aeropuerto Internacional de Gimpo rumbo a Kaohsiung",
         summary: "La integrante de IVE partió la mañana del 5 de diciembre desde el Aeropuerto Internacional de Gimpo acompañada por su hermana, la actriz Jang Da-ah, rumbo a la gala en Taiwán.",
         content: [
-            "La mañana del 5 de diciembre de 2026, Jang Wonyoung partió desde el Aeropuerto Internacional de Gimpo en Seúl con destino a Kaohsiung, Taiwán, para cumplir su agenda en la undécima edición de los Asia Artist Awards (AAA 2026).",
-            "La artista realizó el viaje acompañada por su hermana mayor, la actriz Jang Da-ah, captando de inmediato la atención de medios como Chosun, Dispatch, Newsen y Top Star News por su estilo invernal en tono azul marino con detalles de peluche, falda y botas UGG.",
-            "Wonyoung encabeza la conducción de la segunda jornada del evento el 6 de diciembre en el Estadio Nacional de Kaohsiung junto al actor Ji Chang-wook, completando su sexto año consecutivo como MC principal de la ceremonia."
+            "La mañana del 5 de diciembre de 2026, Jang Wonyoung acudió al Aeropuerto Internacional de Gimpo, en Seúl, para abordar su vuelo con destino a Kaohsiung, Taiwán, donde se celebraba la 11.ª edición de los Asia Artist Awards (AAA 2026).",
+            "Uno de los detalles más comentados por la prensa y los seguidores fue que la integrante de IVE realizó el trayecto acompañada por su hermana mayor, la actriz Jang Da-ah, protagonizando una inusual aparición conjunta que rápidamente acaparó titulares en medios como Chosun, Dispatch, Newsen y Top Star News.",
+            "Para la salida matutina, Wonyoung apostó por un look invernal cálido y pulido en tono azul marino con detalles de peluche, falda corta y botas UGG, combinando comodidad de viaje con su sello estilístico característico frente a decenas de fotógrafos.",
+            "El viaje marcó el inicio de una participación inolvidable en Kaohsiung, donde el 6 de diciembre condujo por sexto año consecutivo la ceremonia junto a Ji Chang-wook y se coronó con tres premios para ella y para IVE."
         ],
         videos: [
             {
@@ -502,9 +701,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung en el vlog NYOUNG LOG junto a Dior en París",
         summary: "El canal oficial de IVE en YouTube publicó el 4 de diciembre un diario audiovisual que sigue a la embajadora de Dior durante las pruebas de vestuario y su primer desfile en París.",
         content: [
-            "El 4 de diciembre de 2026 el canal oficial de IVE en YouTube lanzó el episodio \"[IVE LOG] DIOR과 함께 장원영한 하루 보내기 | NYOUNG LOG\", centrado en la jornada parisina de Jang Wonyoung como embajadora de Dior.",
-            "Las imágenes muestran a la integrante antes de pasar por maquillaje y peinado, bromeando con su equipo de estilismo y preparándose para su primer desfile de la casa francesa junto a pruebas de vestuario y la fiesta posterior.",
-            "Medios como Allkpop, Sports Chosun y Xportsnews destacaron la naturalidad de la artista frente a cámara y el contraste entre sus momentos cotidianos tras bambalinas y su presencia en la semana de la moda de París."
+            "El 4 de diciembre de 2026, el canal oficial de IVE en YouTube estrenó el episodio \"[IVE LOG] DIOR과 함께 장원영한 하루 보내기 | NYOUNG LOG\", un diario audiovisual que sigue paso a paso la jornada de Jang Wonyoung en París como embajadora de la casa francesa Dior.",
+            "El vlog comienza desde las horas previas en el hotel, mostrando a la artista antes de pasar por maquillaje y peinado mientras conversa con cercanía y sentido del humor con su equipo de estilismo, ofreciendo a DIVE una mirada íntima a su rutina durante la semana de la moda.",
+            "Más adelante, la cámara acompaña a Wonyoung en las pruebas finales de vestuario, su esperada asistencia a su primer desfile oficial de Dior en París y el ambiente exclusivo de la fiesta posterior, donde volvió a acaparar flashes internacionales.",
+            "Medios como Allkpop, Sports Chosun y Xportsnews celebraron la naturalidad y calidez de la integrante de IVE frente a la lente, destacando el contraste encantador entre sus bromas cotidianas tras bambalinas y su magnetismo en la primera fila de la alta moda europea."
         ],
         videos: [
             {
@@ -525,9 +725,10 @@ const diveNewsData = [
         imageAlt: "Leeseo de IVE posando con diadema gamer frente a monitores en estudio",
         summary: "La integrante menor de IVE publicó el 4 de diciembre una fotografía desde un estudio de videojuegos usando auriculares con micrófono y un mensaje divertido para sus seguidores.",
         content: [
-            "El 4 de diciembre de 2026 Leeseo sorprendió a DIVE en su cuenta oficial de Instagram con una publicación ambientada en un estudio de videojuegos, posando frente a múltiples monitores con unos auriculares gamer de gran tamaño.",
-            "La artista acompañó la imagen con la expresión breve y juguetona \"Apaah\", despertando comentarios positivos de sus seguidores por su estética relajada y su guiño al universo de PUBG tras el estreno de \"Renegade\" junto a THE SQUAD.",
-            "Portales como Top Star News y Kstarfashion resaltaron la publicación en medio de una temporada muy activa para Leeseo y el grupo tras los lanzamientos de \"BANG BANG\", \"REVIVE+\" y su quinto EP \"Looks Can Kill\"."
+            "El 4 de diciembre de 2026, Leeseo sorprendió a DIVE en su cuenta oficial de Instagram con una divertida publicación ambientada en un estudio de videojuegos, posando frente a múltiples monitores y luciendo unos llamativos auriculares gamer de gran tamaño con micrófono.",
+            "La integrante menor de IVE acompañó la imagen con la expresión breve y espontánea \"Apaah\", generando de inmediato miles de comentarios afectuosos de seguidores que celebraron su frescura natural y su complicidad con el universo gaming.",
+            "La fotografía conectó de lleno con el entusiasmo desatado por el reciente estreno de \"Renegade\", la colaboración de IVE con PUBG: BATTLEGROUNDS y PUBG MOBILE bajo el proyecto musical THE SQUAD, donde las seis integrantes adoptaron una identidad visual inspirada en el battle royale.",
+            "Portales surcoreanos como Top Star News y Kstarfashion destacaron la publicación como muestra del gran momento de Leeseo y del grupo, cerrando un 2026 repleto de hits como \"BANG BANG\", el álbum \"REVIVE+\" y el quinto EP \"Looks Can Kill\"."
         ],
         source: "Top Star News · Kstarfashion · Instagram Oficial · Diciembre 2026",
         socialEmbeds: [
@@ -551,9 +752,25 @@ const diveNewsData = [
         imageAlt: "IVE en el videoclip oficial de LUCID DREAM para su cuarto EP japonés",
         summary: "Billboard Japan publicó el 4 de diciembre sus listas anuales de 2026, ubicando al cuarto EP japonés \"LUCID DREAM\" en el puesto 20 de Top Albums Sales con 280,277 copias vendidas.",
         content: [
-            "El 4 de diciembre de 2026 Billboard Japan dio a conocer sus esperados rankings anuales (Year-End Charts) correspondientes al periodo de medición comprendido del 24 de noviembre de 2025 al 22 de noviembre de 2026.",
-            "Según reportes de la agencia Yonhap News y las listas oficiales de Billboard Japan, IVE figuró entre los grupos de K-Pop destacados del año en el mercado japonés, alcanzando el puesto 20 en el listado anual Top Albums Sales gracias a las 280,277 copias acumuladas por su cuarto EP japonés, \"LUCID DREAM\".",
-            "Este resultado consolida el desempeño constante del sexteto en Japón a lo largo de 2026, luego de que el mismo lanzamiento debutara previamente en el primer lugar semanal tanto de Oricon como de Billboard Japan."
+            "El 4 de diciembre de 2026, Billboard Japan dio a conocer sus esperados rankings anuales (Year-End Charts) correspondientes al periodo de medición comprendido entre el 24 de noviembre de 2025 y el 22 de noviembre de 2026, confirmando la sólida base de seguidores de IVE en el segundo mercado discográfico más grande del mundo.",
+            "Según reportes de Yonhap News y los listados oficiales de Billboard Japan, el cuarto EP japonés de IVE, \"LUCID DREAM\", ingresó en el puesto número 20 del ranking anual Top Albums Sales al acumular 280,277 copias físicas vendidas durante el periodo anual.",
+            "El resultado corona un desempeño sobresaliente para el proyecto editado junto a Sony Music Japan, ya que \"LUCID DREAM\" había debutado previamente en el primer lugar semanal tanto de Oricon como de Billboard Japan, consolidando la fidelidad de DIVE en Japón a lo largo de todo 2026.",
+            "En la parte alta de la clasificación anual japonesa de ventas de álbumes destacaron lanzamientos de gran volumen como M!LK con \"LOVE ENG!NE\" en el primer puesto, Snow Man con \"AMENITY\" en el segundo, &TEAM con \"We on Fire\" en el tercero y TOMORROW X TOGETHER en el décimo lugar, situando a IVE entre los representantes de K-Pop más fuertes del Top 20 anual."
+        ],
+        bodyLists: [
+            {
+                kicker: "Destacados · Billboard Japan 2026",
+                title: "Posiciones clave en el ranking anual Top Albums Sales 2026",
+                note: "Periodo de medición: 24 de noviembre de 2025 al 22 de noviembre de 2026.",
+                afterParagraph: 4,
+                items: [
+                    { rank: "#1", label: "M!LK", detail: "LOVE ENG!NE" },
+                    { rank: "#2", label: "Snow Man", detail: "AMENITY" },
+                    { rank: "#3", label: "&TEAM", detail: "We on Fire" },
+                    { rank: "#10", label: "TOMORROW X TOGETHER", detail: "Presencia K-Pop dentro del Top 10 anual" },
+                    { rank: "#20", label: "IVE - \"LUCID DREAM\"", detail: "280,277 copias vendidas · Cuarto EP japonés del sexteto", highlight: true }
+                ]
+            }
         ],
         videos: [
             {
@@ -574,9 +791,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung de IVE en ceremonia de premios de 2026",
         summary: "Medios surcoreanos destacaron el 4 de diciembre la participación de Jang Wonyoung como anfitriona de la 11.ª edición de los AAA en Kaohsiung junto al actor Ji Chang-wook.",
         content: [
-            "El 4 de diciembre de 2026 medios surcoreanos como Money Today y Star News Korea confirmaron que Jang Wonyoung volverá a encabezar la conducción de los Asia Artist Awards (AAA 2026), consolidando una racha de seis años consecutivos al frente de la ceremonia desde su debut como la MC más joven en 2021.",
-            "La undécima edición del evento se celebrará los días 5 y 6 de diciembre en el Estadio Nacional de Kaohsiung, en Taiwán, con transmisión en vivo a través de Disney+. Jang Wonyoung compartirá escenario como presentadora de la segunda jornada del 6 de diciembre junto al actor Ji Chang-wook.",
-            "Conocida por su fluidez en coreano, inglés y japonés sobre el escenario internacional, la integrante de IVE reafirma su posición como una de las figuras centrales de la gala anual que reúne a estrellas de la música y la actuación asiática."
+            "El 4 de diciembre de 2026, medios surcoreanos como Money Today y Star News Korea destacaron el regreso de Jang Wonyoung como anfitriona principal de los Asia Artist Awards (AAA 2026), un hito que amplía su marca histórica a seis años consecutivos al frente de la ceremonia desde que debutó en 2021 como la MC más joven del evento.",
+            "La undécima edición de la gala se programó para los días 5 y 6 de diciembre en el Estadio Nacional de Kaohsiung, en Taiwán, con transmisión internacional en vivo a través de Disney+. Para la segunda jornada del 6 de diciembre, la integrante de IVE fue emparejada en la conducción con el reconocido actor Ji Chang-wook.",
+            "Elogiada de forma constante por su dicción, serenidad en directo y fluidez en coreano, inglés y japonés frente a audiencias de estadio, Jang Wonyoung se ha convertido en el hilo conductor emblemático de los AAA, guiando galas multitudinarias que reúnen a las mayores estrellas de la música y la actuación de Asia.",
+            "Su confirmación como MC coincidió además con un cierre de año intenso para IVE, en el que Wonyoung enlaza su conducción en Kaohsiung con el festival de Tokio para KBS y la recta final de las celebraciones del quinto aniversario del grupo."
         ],
         source: "Money Today · Star News Korea · Diciembre 2026"
     },
@@ -591,9 +809,10 @@ const diveNewsData = [
         imageAlt: "Gaeul de IVE en retrato editorial reciente",
         summary: "La integrante de IVE publicó el 3 de diciembre una original fotografía reflejada en un televisor CRT vintage acompañada de un divertido mensaje que encantó a sus seguidores.",
         content: [
-            "El 3 de diciembre de 2026 Gaeul compartió en su cuenta oficial de Instagram una publicación que captó rápidamente la atención de DIVE y medios de entretenimiento surcoreanos como Top Star News.",
-            "En la imagen, la artista apostó por una estética nostálgica al capturar su selfi dentro de la pantalla de un televisor CRT vintage, acompañando el retrato con el mensaje juguetón \"싸우자( •̀∀•́ )\" (\"Peleemos\") y un emoticón expresivo.",
-            "La ocurrencia visual y el tono cercano de la publicación generaron una ola de comentarios positivos entre sus seguidores en medio de la intensa agenda decembrina de IVE."
+            "El 3 de diciembre de 2026, Gaeul publicó en su cuenta oficial de Instagram una creativa fotografía que rápidamente despertó elogios entre DIVE y captó la atención de medios de entretenimiento surcoreanos como Top Star News.",
+            "Apostando por una estética nostálgica y fuera de lo común, la integrante mayor de IVE capturó su selfi reflejada dentro de la pantalla de un televisor CRT vintage, logrando una composición visual retro que destacó de inmediato en las redes.",
+            "Para completar el contraste divertido entre su imagen serena y su humor cercano, Gaeul acompañó la publicación con el breve mensaje juguetón \"싸우자( •̀∀•́ )\" (\"Peleemos\") junto a un emoticón expresivo, provocando una avalancha de respuestas cariñosas de sus seguidores.",
+            "La publicación se produjo en medio de un diciembre especialmente celebrado para Gaeul, quien no solo brilla junto a IVE en los escenarios de fin de año, sino que también ha recibido elogios críticos por su tema en solitario \"Odd\" incluido en \"REVIVE+\"."
         ],
         source: "Top Star News · Instagram Oficial · Diciembre 2026",
         socialEmbeds: [
@@ -617,9 +836,10 @@ const diveNewsData = [
         imageAlt: "Salida de IVE desde el Aeropuerto Internacional de Incheon rumbo a Qingdao (Newsen)",
         summary: "Yujin, Gaeul, Wonyoung, Liz y Leeseo partieron la mañana del 3 de diciembre rumbo a China para participar en compromisos internacionales y un encuentro de firmas con DIVE.",
         content: [
-            "La mañana del 3 de diciembre de 2026, integrantes de IVE (Jang Wonyoung, An Yujin, Liz, Gaeul y Leeseo) partieron desde la Terminal 1 del Aeropuerto Internacional de Incheon rumbo a Qingdao, China, para cumplir una nueva parada de su agenda internacional.",
-            "Según reportes de medios surcoreanos como Newsen, el viaje responde a compromisos promocionales y un evento de firma de autógrafos con seguidores locales, donde las artistas captaron la atención de la prensa con sus estilos invernales de aeropuerto.",
-            "La agenda internacional del grupo continúa especialmente activa en esta primera semana de diciembre, luego de celebrar su quinto aniversario debut, estrenar \"Renegade\" junto a PUBG y prepararse para próximas apariciones de fin de año en Asia y Europa."
+            "La mañana del 3 de diciembre de 2026, cinco integrantes de IVE (Jang Wonyoung, An Yu-jin, Liz, Gaeul y Leeseo) llegaron a la Terminal 1 del Aeropuerto Internacional de Incheon para abordar su vuelo con destino a Qingdao, China, cumpliendo una nueva parada de su agenda promocional internacional.",
+            "Medios surcoreanos como Newsen registraron la partida matutina, destacando los abrigos largos, gorros y accesorios de temporada que cada integrante combinó para el trayecto, convirtiendo el paso por la terminal en una pasarela de moda invernal.",
+            "El viaje tuvo como eje un encuentro especial de firma de autógrafos y actividades promocionales vinculadas a su quinto EP, \"Looks Can Kill\", acercando al grupo a la numerosa comunidad de DIVE en China.",
+            "Este desplazamiento se enmarcó en una primera semana de diciembre sumamente intensa para IVE, inmediatamente después de celebrar su quinto aniversario el 1 de diciembre, lanzar el videoclip de \"Renegade\" el 2 de diciembre y preparar sus presentaciones internacionales de mediados de mes."
         ],
         videos: [
             {
@@ -640,9 +860,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung en el photocall del evento festivo de UGG en Dosan",
         summary: "La embajadora Asia-Pacífico de UGG brilló el 1 de diciembre en la tienda insignia de Dosan y volvió a viralizarse en redes al compartir sus retratos invernales de cuello alto.",
         content: [
-            "El 1 de diciembre de 2026, Jang Wonyoung asistió al photocall del evento festivo de UGG celebrado en la tienda insignia de Dosan en Sinsa-dong, Gangnam, en su rol oficial como embajadora Asia-Pacífico de la marca.",
-            "Para la ocasión lució un cárdigan tejido sobre un suéter blanco de cuello alto, minifalda beige, bufanda de rombos y botas altas de UGG con lazos, además de posar con su característico gesto de orejas de conejo ante la prensa.",
-            "Al día siguiente, la artista publicó en sus redes sociales fotografías adicionales luciendo el suéter blanco de cuello alto y un recogido alto voluminoso, desatando elogios en medios como Chosun y comunidades en línea por su estética invernal."
+            "El 1 de diciembre de 2026, Jang Wonyoung asistió como figura estelar al photocall del evento festivo de UGG celebrado en la tienda insignia de Dosan, en Sinsa-dong, Gangnam, ejerciendo su papel oficial como embajadora Asia-Pacífico de la firma.",
+            "Para la cita invernal, la integrante de IVE combinó un cárdigan de punto acogedor sobre un suéter blanco de cuello alto, minifalda beige, bufanda con patrón de rombos y botas altas UGG adornadas con lazos, conquistando a los fotógrafos al posar con su emblemático gesto de orejas de conejo.",
+            "Al día siguiente, 2 de diciembre, Wonyoung prolongó el revuelo compartiendo en sus redes sociales retratos adicionales en los que luce el suéter blanco de cuello alto acompañado de un moño alto voluminoso que rápidamente se volvió tendencia en comunidades en línea.",
+            "Medios como Chosun, Maeil Business, Koreaboo y Newsen destacaron cómo cada aparición comercial de Jang Wonyoung logra traducirse de inmediato en conversación global de moda, reafirmando el poder editorial de IVE fuera de los escenarios."
         ],
         videos: [
             {
@@ -663,9 +884,10 @@ const diveNewsData = [
         imageAlt: "Las seis integrantes de IVE celebrando su quinto aniversario debut",
         summary: "El grupo conmemoró cinco años desde ELEVEN con el especial en Berriz y YouTube, anunció contenido rumbo al DIVE Day del 9 de diciembre y confirmó conciertos encore en Seúl para enero de 2027.",
         content: [
-            "El 1 de diciembre de 2026 IVE celebró oficialmente el quinto aniversario de su debut con \"ELEVEN\" reuniendo a Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo en la transmisión especial \"IVE 5TH ANNIVERSARY\" a través de Berriz y su canal oficial de YouTube.",
-            "Durante la celebración las integrantes repasaron los hitos de 2026 en segmentos como \"IVE 2026 Activity Capture\", \"IVE 5 Encounter IVE\" y la lectura de cartas anónimas \"From IVE to IVE\", agradeciendo el respaldo constante del fandom DIVE.",
-            "Starship Entertainment anunció además sorpresas exclusivas hasta el DIVE Day del 9 de diciembre y confirmó que la gira mundial \"SHOW WHAT I AM\" tendrá conciertos encore en el KSPO DOME de Seúl del 29 al 31 de enero de 2027."
+            "El 1 de diciembre de 2026, IVE celebró oficialmente el quinto aniversario de su debut con \"ELEVEN\" reuniendo a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo en la transmisión especial \"IVE 5TH ANNIVERSARY\", emitida en simultáneo a través de la plataforma Berriz y el canal oficial del grupo en YouTube.",
+            "A lo largo del programa conmemorativo, las seis integrantes repasaron sus momentos más memorables de 2026 mediante segmentos diseñados para DIVE como \"IVE 2026 Activity Capture\", \"IVE 5 Encounter IVE\" y la emotiva lectura de cartas anónimas \"From IVE to IVE\", combinando risas, recuerdos y gratitud por cinco años de éxitos continuos.",
+            "Como gran regalo para su fandom, Starship Entertainment confirmó que la gira mundial \"SHOW WHAT I AM\" regresará a Seúl con tres conciertos encore en el KSPO DOME del 29 al 31 de enero de 2027, cerrando en casa una gira que posicionó al grupo entre las más taquilleras del año.",
+            "La agencia detalló además una semana de contenidos especiales rumbo al DIVE Day del 9 de diciembre, subrayando el crecimiento artístico de IVE desde su irrupción en diciembre de 2021 hasta convertirse en un referente indiscutible del pop global."
         ],
         videos: [
             {
@@ -686,9 +908,10 @@ const diveNewsData = [
         imageAlt: "Cartel promocional de la tienda pop-up DIVE INTO MINIVE en Hong Kong",
         summary: "La experiencia oficial protagonizada por los personajes MINIVE abrirá sus puertas en Hopewell Mall del 4 al 20 de diciembre de 2026 con mercancía exclusiva.",
         content: [
-            "Como parte de la agenda internacional de cierre de año y las celebraciones del quinto aniversario de IVE, se anunció la llegada de la tienda pop-up oficial \"DIVE INTO MINIVE\" a Hong Kong.",
-            "El espacio temático estará abierto al público en Hopewell Mall del 4 al 20 de diciembre de 2026, ofreciendo zonas fotográficas y colección oficial inspirada en los personajes representativos de las seis integrantes.",
-            "La iniciativa refuerza la presencia internacional del grupo en Asia mientras los seguidores se preparan para el DIVE Day del 9 de diciembre y los conciertos encore de enero en Seúl."
+            "Como parte de la agenda internacional de cierre de año y las celebraciones del quinto aniversario de IVE, se anunció la apertura oficial de la tienda pop-up \"DIVE INTO MINIVE\" en Hong Kong, acercando el universo creativo del grupo a miles de seguidores en Asia.",
+            "Instalado en Hopewell Mall del 4 al 20 de diciembre de 2026, el espacio temático ofrece zonas fotográficas decoradas y mercancía oficial de edición limitada protagonizada por MINIVE, los personajes animados diseñados a imagen de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo.",
+            "Los personajes MINIVE se han consolidado como una de las líneas más queridas por el fandom DIVE gracias a su identidad visual tierna y reconocible, convirtiendo cada pop-up internacional en un punto de encuentro para coleccionistas y seguidores.",
+            "La iniciativa en Hong Kong acompaña un mes lleno de citas clave para IVE, enlazando el festejo del quinto aniversario del 1 de diciembre, el DIVE Day del 9 de diciembre y la cuenta regresiva hacia los conciertos encore de enero en el KSPO DOME de Seúl."
         ],
         source: "Agenda Internacional IVE · Noviembre 2026"
     },
@@ -703,9 +926,10 @@ const diveNewsData = [
         imageAlt: "Rei de IVE celebrando el lanzamiento de su cuenta personal de TikTok",
         summary: "La integrante de IVE estrenó su perfil individual en TikTok con videos de bienvenida y tendencias creativas que acumularon rápidamente miles de interacciones de DIVE.",
         content: [
-            "El 28 de noviembre de 2026 Rei sorprendió a sus seguidores al abrir oficialmente su cuenta personal de TikTok bajo el usuario @reinyourheart, ampliando su cercanía directa con el público internacional.",
-            "Desde sus primeras publicaciones de bienvenida, la rapera y vocalista de IVE destacó por su estilo visual distintivo, humor espontáneo y afinidad con las tendencias virales de la plataforma.",
-            "El lanzamiento llegó justo en la antesala de las celebraciones por el quinto aniversario del grupo, sumando un nuevo espacio para compartir detrás de cámaras y retos de baile con DIVE."
+            "El 28 de noviembre de 2026, Rei sorprendió a DIVE al inaugurar oficialmente su cuenta personal de TikTok bajo el usuario @reinyourheart, abriendo un canal directo e individual con el público internacional de la plataforma.",
+            "Desde sus primeros clips de bienvenida, la rapera y vocalista de IVE conquistó rápidamente miles de visualizaciones y comentarios gracias a su sello visual expresivo, su sentido del humor espontáneo y su afinidad natural con las tendencias de formato corto.",
+            "Reconocida por impulsar estéticas virales y poses replicadas por fans de todo el mundo, Rei traslada ahora su creatividad cotidiana a TikTok, complementando la presencia de las integrantes en Instagram y en la comunidad oficial de Berriz.",
+            "El lanzamiento llegó justo en la antesala de las celebraciones del quinto aniversario de IVE y del estreno de \"Renegade\", sumando un nuevo escaparate para retos de baile, adelantos musicales y momentos tras bambalinas junto a sus compañeras."
         ],
         source: "TikTok Oficial @reinyourheart · KFriday · Noviembre 2026"
     },
@@ -720,9 +944,10 @@ const diveNewsData = [
         imageAlt: "IVE celebrando junto a DIVE de cara a su quinto aniversario debut",
         summary: "Starship Entertainment confirmó una transmisión en vivo el 1 de diciembre a las 6:00 PM KST en Berriz, acompañada de una dinámica interactiva para el fandom.",
         content: [
-            "Con motivo del quinto aniversario desde su debut el 1 de diciembre de 2021, IVE y Starship Entertainment anunciaron una celebración especial dirigida a la comunidad global de DIVE a través de la plataforma Berriz.",
-            "La transmisión en vivo oficial fue programada para el 1 de diciembre de 2026 a las 6:00 PM KST y reunirá a las seis integrantes para repasar los hitos más importantes de su trayectoria durante estos cinco años.",
-            "Como antesala del festejo, la agencia habilitó el evento previo \"DIVE BEST PICK\", una dinámica en la que los seguidores pueden participar prediciendo los momentos favoritos elegidos por Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo."
+            "Con motivo del quinto aniversario desde su debut el 1 de diciembre de 2021 con \"ELEVEN\", IVE y Starship Entertainment anunciaron el 27 de noviembre de 2026 una programación especial dirigida a su comunidad global de DIVE a través de la plataforma Berriz.",
+            "El eje central de la convocatoria fue la transmisión en vivo oficial del 1 de diciembre a las 6:00 PM KST, diseñada para reunir a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo en un repaso cercano por los cinco años que las llevaron a la cima del K-Pop.",
+            "Como antesala interactiva, la agencia habilitó el evento previo \"DIVE BEST PICK\", una dinámica participativa donde los seguidores pudieron votar y predecir los momentos, escenarios y recuerdos favoritos seleccionados por las seis integrantes.",
+            "Este anuncio inauguró oficialmente la temporada de festejos por el 5.º aniversario de IVE, marcando el camino hacia las publicaciones del DIVE Day del 9 de diciembre y las sorpresas musicales y escénicas del cierre de 2026."
         ],
         source: "Starship Entertainment · Berriz · Noviembre 2026"
     },
@@ -737,9 +962,24 @@ const diveNewsData = [
         imageAlt: "Arte promocional oficial de PUBG THE SQUAD x IVE para Renegade",
         summary: "La compañía anunció el calendario completo del proyecto musical entre PUBG: BATTLEGROUNDS y PUBG MOBILE, incluyendo un evento pop-up en PUBG Seongsu.",
         content: [
-            "Krafton presentó oficialmente \"THE SQUAD\", un proyecto musical estacional diseñado para conectar PUBG: BATTLEGROUNDS y PUBG MOBILE rumbo al décimo aniversario de la franquicia, nombrando a IVE como el primer artista protagonista de la iniciativa.",
-            "El tema principal \"Renegade\", compuesto de manera original para reflejar la atmósfera de supervivencia del juego, se estrenará junto con su videoclip oficial el 2 de diciembre de 2026, acompañado de una tienda pop-up y una listening party en PUBG Seongsu, en Seúl.",
-            "Además del lanzamiento musical, Krafton confirmó el despliegue escalonado de contenido y objetos colaborativos dentro del juego: la versión de PC recibirá la actualización el 2 de diciembre, PUBG MOBILE el 7 de diciembre y consolas el 10 de diciembre."
+            "El 26 de noviembre de 2026, Krafton presentó oficialmente \"THE SQUAD\", un ambicioso proyecto musical estacional concebido para unir a PUBG: BATTLEGROUNDS y PUBG MOBILE rumbo al décimo aniversario de la franquicia, nombrando a IVE como el primer artista protagonista de esta nueva etapa.",
+            "El lanzamiento musical gira en torno a \"Renegade\", un sencillo creado especialmente para reflejar la tensión, la estrategia y el espíritu indomable del campo de batalla, cuyo estreno junto al videoclip oficial quedó fijado para el 2 de diciembre de 2026.",
+            "Para acompañar el debut del tema en Corea del Sur, Krafton anunció además una experiencia presencial con tienda pop-up y listening party en PUBG Seongsu, en Seúl, integrando música, moda y cultura gamer alrededor de las seis integrantes de IVE.",
+            "En paralelo, la compañía detalló el calendario oficial de actualizaciones colaborativas con modelos de personaje y objetos temáticos dentro del ecosistema PUBG: PC el 2 de diciembre, PUBG MOBILE el 7 de diciembre y consolas (PS5 y Xbox Series X|S) el 10 de diciembre."
+        ],
+        bodyLists: [
+            {
+                kicker: "Calendario oficial · Krafton",
+                title: "Despliegue multiplataforma de \"THE SQUAD\" x IVE",
+                note: "Fechas oficiales anunciadas por Krafton para el lanzamiento musical y dentro del juego.",
+                afterParagraph: 4,
+                items: [
+                    { rank: "2 DIC", label: "Estreno de \"Renegade\" (MV) + PUBG: BATTLEGROUNDS (PC)", detail: "Incluye evento pop-up y listening party en PUBG Seongsu, Seúl", highlight: true },
+                    { rank: "7 DIC", label: "PUBG MOBILE", detail: "Llegada de objetos temáticos y contenido de THE SQUAD x IVE", highlight: true },
+                    { rank: "10 DIC", label: "PUBG: BATTLEGROUNDS (Consolas)", detail: "Actualización 44.2 en PlayStation 5 y Xbox Series X|S", highlight: true },
+                    { rank: "11 DIC", label: "PUBG UNITED 2026 (Estambul)", detail: "Estreno mundial en vivo de \"Renegade\" en la ceremonia de apertura", highlight: true }
+                ]
+            }
         ],
         source: "Krafton / KR Newsroom · Inven Global · Noviembre 2026"
     },
@@ -754,9 +994,10 @@ const diveNewsData = [
         imageAlt: "Colaboración especial de PUBG MOBILE x IVE",
         summary: "IVE se une a PUBG MOBILE con el adelanto de \"Renegade\" bajo el seudónimo THE SQUAD y una recreación especial de \"LOVE DIVE\" pensada para la comunidad gamer y DIVE.",
         content: [
-            "PUBG MOBILE e IVE sorprendieron a los seguidores del K-Pop y de los videojuegos con una colaboración especial que incluye el teaser oficial de una canción colaborativa diseñada exclusivamente para el universo del juego. La canción se titula \"Renegade\" y estará bajo el seudónimo de THE SQUAD.",
-            "Además del nuevo adelanto musical, la campaña presentó una recreación especial de \"LOVE DIVE\" adaptada para PUBG MOBILE, fusionando la energía visual del battle royale con el estilo emblemático del grupo.",
-            "A continuación puedes reproducir directamente los dos videos oficiales de la colaboración en YouTube."
+            "El 25 de noviembre de 2026, PUBG MOBILE e IVE encendieron las redes sociales de los mundos del K-Pop y los videojuegos al revelar el teaser oficial de \"Renegade\", una canción colaborativa producida exclusivamente para el universo PUBG bajo el nombre de proyecto THE SQUAD.",
+            "El adelanto presentó una atmósfera sonora cinematográfica y futurista protagonizada por las seis integrantes de IVE, anticipando una fusión entre la intensidad competitiva del battle royale y la estética sofisticada que define al grupo de Starship Entertainment.",
+            "Junto al primer vistazo de \"Renegade\", la campaña estrenó una recreación especial de \"LOVE DIVE\" adaptada al universo visual de PUBG MOBILE, reimaginando uno de los himnos más emblemáticos de IVE con guiños directos a los mapas, el estilo táctico y la acción del juego.",
+            "Ambos lanzamientos oficiales en YouTube sirvieron como pistoletazo de salida de la colaboración global que culminaría en diciembre con el estreno del videoclip completo, los modelos jugables de las integrantes y su presentación en vivo en Estambul."
         ],
         videos: [
             {
@@ -781,9 +1022,10 @@ const diveNewsData = [
         imageAlt: "Rei de IVE en aparición de evento internacional",
         summary: "Circulan reportes sobre una posible presentación de apertura en Estambul en diciembre, a la espera de confirmación oficial de Starship Entertainment.",
         content: [
-            "Durante esta semana tomaron fuerza los reportes sobre una eventual participación de IVE en la ceremonia de apertura de las finales del PUBG Global Championship (PUBG United 2026), previstas para mediados de diciembre en Estambul, Turquía.",
-            "Aunque Starship Entertainment aún no ha publicado un comunicado confirmando la agenda, la posibilidad despertó gran entusiasmo entre DIVEs de Europa, Medio Oriente y Latinoamérica por tratarse de un escenario global de esports con millones de espectadores en línea.",
-            "En DiVE Community Portal actualizaremos esta nota tan pronto la agencia confirme el calendario oficial de cierre de año."
+            "El 24 de noviembre de 2026 cobraron fuerza en la prensa especializada y en comunidades internacionales los reportes sobre una posible aparición de IVE como acto musical principal en la ceremonia de apertura del PUBG Global Championship (PUBG UNITED 2026) en Estambul, Turquía.",
+            "La perspectiva de ver a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo encabezando un torneo mundial de esports con millones de espectadores simultáneos en línea despertó un enorme entusiasmo entre DIVE de Europa, Medio Oriente, Asia y Latinoamérica.",
+            "Aunque en ese momento Starship Entertainment aún no había publicado el comunicado oficial confirmando la agenda europea, las pistas acumuladas alrededor del proyecto musical conjunto con Krafton avivaron la expectativa sobre un debut en vivo de su tema colaborativo.",
+            "Semanalmente la especulación se fue consolidando hasta hacerse oficial días después, convirtiendo la parada de Estambul en uno de los escenarios internacionales más llamativos del cierre de año de IVE."
         ],
         source: "Agenda Internacional K-Pop · Noviembre 2026"
     },
@@ -798,9 +1040,10 @@ const diveNewsData = [
         imageAlt: "IVE en sesión de gala y backstage de los premios 2026",
         summary: "Tras la ceremonia en Osaka, los retratos del grupo y los atuendos marfil de corsé compartidos en Instagram acumularon cientos de miles de reacciones.",
         content: [
-            "Horas después de concluir la gala de los MAMA Awards 2026, las cuentas oficiales y el perfil de Jang Wonyoung en Instagram publicaron una serie de fotografías tras bambalinas que rápidamente se posicionaron en tendencias globales.",
-            "Los vestuarios en tono marfil con detalles de corsetería y los atuendos de gala en negro y café oscuro recibieron elogios por reflejar la estética de alta moda que IVE viene consolidando desde su era Looks Can Kill.",
-            "Los seguidores también destacaron la complicidad entre Rei, Gaeul, Wonyoung, Yujin, Leeseo y Liz al posar juntas con los dos galardones obtenidos en Japón."
+            "Horas después de concluir la gala de los MAMA Awards 2026 en el Kyocera Dome de Osaka, las cuentas oficiales de IVE y el perfil personal de Jang Wonyoung en Instagram publicaron una serie de fotografías tras bambalinas que rápidamente se posicionaron en tendencias globales.",
+            "Los estilismos en tono marfil con detalles de corsetería, combinados con conjuntos de gala en negro y café oscuro, recibieron elogios unánimes de medios de moda y seguidores por reflejar la evolución editorial de alta costura que IVE viene consolidando desde su era \"Looks Can Kill\".",
+            "Más allá del despliegue de vestuario, las imágenes capturaron la complicidad espontánea entre An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo celebrando juntas en camerinos con los dos trofeos obtenidos en Japón.",
+            "La publicación superó cientos de miles de interacciones en pocas horas, cerrando con un recuerdo cercano y elegante una de las noches internacionales más importantes de IVE en noviembre de 2026."
         ],
         source: "Redes oficiales @ivestarship · Noviembre 2026"
     },
@@ -815,9 +1058,40 @@ const diveNewsData = [
         imageAlt: "IVE sosteniendo sus trofeos en los MAMA Awards 2026",
         summary: "En el Kyocera Dome de Osaka, IVE ganó Best Female Group y Best Song Top 10 por \"BANG BANG\", además de presentar \"SNAKESKIN\" y \"BLACKHOLE\".",
         content: [
-            "IVE protagonizó uno de los momentos más comentados de los MAMA Awards 2026 celebrados en el Kyocera Dome Osaka, en Japón. Las seis integrantes se llevaron a casa dos reconocimientos principales: Best Female Group y Best Song Top 10 gracias a su éxito \"BANG BANG\".",
-            "Sobre el escenario principal presentaron una producción cinematográfica que abrió con \"SNAKESKIN\", pista de su quinto EP Looks Can Kill, continuó con \"BLACKHOLE\" de su segundo álbum REVIVE+ y cerró con una versión especial de \"BANG BANG\" que encendió al público del estadio.",
-            "Al recibir los premios, An Yu-jin y las demás integrantes agradecieron el apoyo constante de DIVE durante un año marcado por lanzamientos consecutivos y escenarios internacionales."
+            "IVE protagonizó uno de los momentos más comentados de los MAMA Awards 2026, celebrados los días 20 y 21 de noviembre en el Kyocera Dome de Osaka, Japón. Las seis integrantes se alzaron con dos galardones de enorme peso: Best Female Group durante el Capítulo 1 y un lugar destacado en Best Song Top 10 por su éxito \"BANG BANG\" en el Capítulo 2.",
+            "Sobre el escenario del estadio japonés, el sexteto ofreció un medley cinematográfico de gran escala que abrió con \"SNAKESKIN\", tema clave de su quinto EP \"Looks Can Kill\", continuó con la potencia de \"BLACKHOLE\" de \"REVIVE+\" y cerró con una versión especial de \"BANG BANG\" coreada por todo el recinto.",
+            "Al recoger los trofeos, An Yu-jin y sus compañeras agradecieron el respaldo incondicional de DIVE durante un 2026 excepcional repleto de lanzamientos, gira mundial y reconocimientos críticos dentro y fuera de Corea.",
+            "En el palmarés general de la ceremonia, los cuatro premios Daesang recayeron en BTS (Artist of the Year y Album of the Year por \"ARIRANG\"), CORTIS (Song of the Year por \"REDRED\") y ENHYPEN (Fans' Choice of the Year), mientras que categorías principales premiaron también a BIGBANG, Soyeon de (G)I-DLE, Yeonjun de TXT, aespa, ILLIT, NMIXX, LE SSERAFIM, Hwasa, AKMU, ATEEZ y ZEROBASEONE."
+        ],
+        bodyLists: [
+            {
+                kicker: "Triunfo de IVE y Daesangs · MAMA 2026",
+                title: "Premios de IVE y ganadores de Daesang en los MAMA Awards 2026",
+                note: "Kyocera Dome, Osaka, Japón · 20 y 21 de noviembre de 2026.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "IVE", label: "IVE - Best Female Group", detail: "Premio al Mejor Grupo Femenino del año (Capítulo 1)", highlight: true },
+                    { rank: "IVE", label: "IVE - Best Song Top 10 (\"BANG BANG\")", detail: "Reconocimiento a una de las 10 canciones del año (Capítulo 2)", highlight: true },
+                    { rank: "DAESANG", label: "Artist of the Year: BTS", detail: "Premio mayor del Capítulo 1" },
+                    { rank: "DAESANG", label: "Album of the Year: BTS (\"ARIRANG\")", detail: "Premio mayor del Capítulo 2" },
+                    { rank: "DAESANG", label: "Song of the Year: CORTIS (\"REDRED\")", detail: "Premio mayor del Capítulo 2" },
+                    { rank: "DAESANG", label: "Fans' Choice of the Year: ENHYPEN", detail: "Premio mayor elegido por los fans (Capítulo 1)" }
+                ]
+            },
+            {
+                kicker: "Listado completo · Best Song Top 10 y Categorías Principales",
+                title: "Las 10 canciones ganadoras y otros vencedores destacados de MAMA 2026",
+                note: "Palmarés verificado de los capítulos 1 y 2 en Osaka.",
+                afterParagraph: 4,
+                items: [
+                    { rank: "TOP 10", label: "IVE - \"BANG BANG\"", detail: "Best Song Top 10", highlight: true },
+                    { rank: "TOP 10", label: "BTS (\"SWIM\") · aespa (\"LEMONADE\") · CORTIS (\"REDRED\")", detail: "Best Song Top 10" },
+                    { rank: "TOP 10", label: "I.O.I (\"Suddenly\") · Hearts2Hearts (\"RUDE!\") · NMIXX (\"Blue Valentine\")", detail: "Best Song Top 10" },
+                    { rank: "TOP 10", label: "ILLIT (\"It's Me\") · Hwasa (\"Good Goodbye\") · LE SSERAFIM (\"SPAGHETTI (Feat. j-hope)\")", detail: "Best Song Top 10" },
+                    { rank: "ARTISTAS", label: "Best Male Group: BTS · Best Female Artist: Soyeon ((G)I-DLE) · Best Male Artist: Yeonjun (TXT)", detail: "Best New Artist: ALPHA DRIVE ONE y TUIDE · Music Visionary: BIGBANG" },
+                    { rank: "PERFORMANCE", label: "Dance Group: CORTIS / ILLIT · Vocal: AKMU / Hwasa · Collaboration: LE SSERAFIM (Feat. j-hope)", detail: "MV: BIGBANG · Choreography: ATEEZ · Rap: Zico & Lilas · Band: JANNABI" }
+                ]
+            }
         ],
         source: "Cobertura MAMA Awards 2026 · Osaka"
     },
@@ -832,9 +1106,26 @@ const diveNewsData = [
         imageAlt: "Escena oficial del videoclip BANG BANG de IVE nominado a los 69.º Premios Grammy",
         summary: "La Academia de la Grabación nominó a IVE en la nueva categoría Best Asian Pop Music Performance rumbo a la gala del 7 de febrero de 2027 en Los Ángeles.",
         content: [
-            "El 16 de noviembre de 2026 la Academia de la Grabación dio a conocer los nominados oficiales a la 69.ª edición de los Premios Grammy, destacando el nombre de IVE con su éxito \"BANG BANG\" en la recién inaugurada categoría Best Asian Pop Music Performance.",
-            "El reconocimiento corona un año sobresaliente para el segundo álbum de estudio REVIVE+, después de que \"BANG BANG\" lograra Perfect All-Kill en Corea y llevara el sonido del grupo a audiencias globales.",
-            "La ceremonia de los 69.º Premios Grammy se celebrará el 7 de febrero de 2027 en el Crypto.com Arena de Los Ángeles, marcando un nuevo capítulo en la proyección internacional de IVE."
+            "El 16 de noviembre de 2026, la Academia de la Grabación dio a conocer la lista oficial de nominados a los 69.º Premios Grammy, inscribiendo el nombre de IVE en la historia de la música asiática al nominar su éxito \"BANG BANG\" en la recién inaugurada categoría Best Asian Pop Music Performance.",
+            "La nominación corona un año extraordinario para el segundo álbum de estudio \"REVIVE+\", después de que \"BANG BANG\" conquistara cientos de Perfect All-Kills en las listas surcoreanas, se llevara el Daesang a Canción del Año en los MMA 2026 y ampliara el alcance internacional de IVE hacia nuevas audiencias globales.",
+            "En esta edición inaugural de la categoría, IVE representa al K-Pop junto a sus compañeras de sello KiiiKiii (\"404 (New Era)\"), compitiendo en una terna panasiática diversa junto a los referentes japoneses LiSA (\"Yes\") y BABYMETAL con Polyphia (\"Sunset Kiss\"), así como los fenómenos filipinos del P-Pop BINI (\"Unang Kilig\") y SB19 (\"Visa\").",
+            "La ceremonia de los 69.º Premios Grammy se celebrará el 7 de febrero de 2027 en el Crypto.com Arena de Los Ángeles, marcando uno de los hitos más importantes en la trayectoria global de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo."
+        ],
+        bodyLists: [
+            {
+                kicker: "Lista completa de nominados · 69.º Premios Grammy",
+                title: "Best Asian Pop Music Performance (Categoría inaugural 2027)",
+                note: "Anunciados por la Recording Academy el 16 de noviembre de 2026 rumbo a la gala del 7 de febrero de 2027 en Los Ángeles.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "NOM", label: "IVE - \"BANG BANG\"", detail: "Corea del Sur · Segundo álbum de estudio \"REVIVE+\"", highlight: true },
+                    { rank: "NOM", label: "KiiiKiii - \"404 (New Era)\"", detail: "Corea del Sur" },
+                    { rank: "NOM", label: "LiSA - \"Yes\"", detail: "Japón" },
+                    { rank: "NOM", label: "BABYMETAL & Polyphia - \"Sunset Kiss\"", detail: "Japón / Estados Unidos" },
+                    { rank: "NOM", label: "BINI - \"Unang Kilig\"", detail: "Filipinas" },
+                    { rank: "NOM", label: "SB19 - \"Visa\"", detail: "Filipinas" }
+                ]
+            }
         ],
         videos: [
             {
@@ -855,9 +1146,36 @@ const diveNewsData = [
         imageAlt: "IVE sobre el escenario del Gocheok Sky Dome durante los Melon Music Awards 2026",
         summary: "En el Gocheok Sky Dome de Seúl, el grupo se llevó Best Song of the Year por \"BANG BANG\", sumando 11 Daesangs en su carrera con un despliegue escénico en 4K.",
         content: [
-            "Durante la segunda noche de los Melon Music Awards 2026 en el Gocheok Sky Dome de Seúl, IVE se consagró como una de las grandes triunfadoras de la edición al llevarse cinco galardones, incluido el premio mayor Best Song of the Year (Daesang) por \"BANG BANG\".",
-            "Con este reconocimiento el sexteto alcanzó un total acumulado de 11 premios Daesang en su trayectoria, consolidando su dominio digital y escénico rumbo a su quinto aniversario.",
-            "Su presentación completa de la gala incluyó un potente medley de \"DEAR. CUPID\", \"BANG BANG\" y \"Looks Can Kill\", disponible en calidad 4K en el canal oficial de Melon."
+            "Durante la ceremonia de los Melon Music Awards 2026 (MMA 2026) celebrada en el Gocheok Sky Dome de Seúl, IVE se consagró como una de las grandes triunfadoras de la noche al conquistar cinco galardones, encabezados por el prestigioso Daesang a Canción del Año (Best Song of the Year) gracias a su arrollador éxito \"BANG BANG\".",
+            "Junto al premio mayor, el sexteto sumó los trofeos TOP10 (Bonsang), Global TOP10, Best Group (Female) y Best Music Video por \"BANG BANG\", elevando su marca histórica a un total acumulado de 11 premios Daesang en su carrera en vísperas de su quinto aniversario.",
+            "Sobre el escenario principal del domo, IVE deslumbró con una puesta en escena cinematográfica grabada en 4K que enlazó \"DEAR. CUPID\", \"BANG BANG\" y \"Looks Can Kill\", combinando coreografía de precisión, presencia escénica y arreglos pensados para estadio.",
+            "En el reparto completo de los cinco Daesangs de los MMA 2026, IVE compartió el cuadro de honor junto a BTS (Artist of the Year y KakaoBank Album of the Year por \"ARIRANG\"), CORTIS (Record of the Year) y aespa (Global K-Artist of the Year), además de figurar entre los 10 artistas del TOP10 Bonsang junto a AKMU, BTS, CORTIS, Hearts2Hearts, ILLIT, I.O.I, KiiiKiii, NCT WISH y PLAVE."
+        ],
+        bodyLists: [
+            {
+                kicker: "Cuadro completo · 5 Daesangs de MMA 2026",
+                title: "Premios de IVE y ganadores de Daesang en los Melon Music Awards 2026",
+                note: "Gocheok Sky Dome, Seúl · Noviembre de 2026.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "DAESANG", label: "Song of the Year: IVE - \"BANG BANG\"", detail: "Además ganaron TOP10, Global TOP10, Best Group (Female) y Best Music Video (5 trofeos)", highlight: true },
+                    { rank: "DAESANG", label: "Artist of the Year: BTS", detail: "Premio mayor a Artista del Año" },
+                    { rank: "DAESANG", label: "KakaoBank Album of the Year: BTS (\"ARIRANG\")", detail: "Premio mayor a Álbum del Año" },
+                    { rank: "DAESANG", label: "Record of the Year: CORTIS", detail: "Premio mayor a Grabación del Año" },
+                    { rank: "DAESANG", label: "Global K-Artist of the Year: aespa", detail: "Premio mayor al impacto global" }
+                ]
+            },
+            {
+                kicker: "Lista completa · TOP10 (Bonsang)",
+                title: "Los 10 artistas ganadores del TOP10 Bonsang en MMA 2026",
+                note: "Listado alfabético completo anunciado por Melon.",
+                afterParagraph: 4,
+                items: [
+                    { rank: "TOP10", label: "IVE", detail: "5 trofeos totales en la noche", highlight: true },
+                    { rank: "TOP10", label: "AKMU · BTS · CORTIS · Hearts2Hearts", detail: "Ganadores del TOP10 Bonsang" },
+                    { rank: "TOP10", label: "ILLIT · I.O.I · KiiiKiii · NCT WISH · PLAVE", detail: "Ganadores del TOP10 Bonsang" }
+                ]
+            }
         ],
         videos: [
             {
@@ -878,9 +1196,27 @@ const diveNewsData = [
         imageAlt: "An Yu-jin en foto conceptual de Looks Can Kill",
         summary: "El quinto mini álbum combina acción cinematográfica, proyecciones urbanas y temas destacados como \"Looks Can Kill\", \"Mirror Mirror\" y \"SNAKESKIN\".",
         content: [
-            "El 26 de octubre de 2026 IVE lanzó su quinto EP titulado Looks Can Kill, apostando por un concepto \"Girl Hero\" de alto contraste cromático con elementos urbanos, metálicos y de acción cinematográfica.",
-            "Las ediciones físicas Planet y los digipacks individuales por integrante destacaron por sus colores vibrantes y gráficos editoriales, acompañados de teasers proyectados sobre rascacielos en Seúl.",
-            "El repertorio incluye el tema principal \"Looks Can Kill\" junto a cortes favoritos del fandom como \"Mirror Mirror\" y \"SNAKESKIN\"."
+            "El 26 de octubre de 2026, IVE estrenó su quinto EP titulado \"Looks Can Kill\", una producción de seis canciones que reafirma la ambición visual y sonora del sexteto con un concepto \"Girl Hero\" de alto contraste cromático, texturas metálicas y estética de acción cinematográfica.",
+            "Anticipado el 19 de octubre por el tema principal homónimo, el lanzamiento llamó la atención desde su campaña previa con proyecciones monumentales sobre rascacielos en Seúl, ediciones físicas Planet y digipacks individuales que celebraron el carácter único de cada integrante.",
+            "En el plano creativo, el EP destaca por la creciente participación artística de las propias integrantes de IVE: Rei colaboró en la letra del sencillo principal \"Looks Can Kill\" junto a Gaeko, Seo Ji-eum y Lil Cherry, mientras que Gaeul y Liz participaron en la escritura de \"CRUMBS\" junto a Omega Sapien.",
+            "El cierre del disco suma además un puente pop internacional en \"Glow Motion\", tema que cuenta con la participación en composición de la estrella sueca Zara Larsson, redondeando un mini álbum que rápidamente se convirtió en pilar de los escenarios de fin de año del grupo."
+        ],
+        bodyLists: [
+            {
+                kicker: "Tracklist completo · 5th EP",
+                title: "Canciones y créditos destacados de \"Looks Can Kill\" (2026)",
+                note: "Publicado el 26 de octubre de 2026 por Starship Entertainment.",
+                ordered: true,
+                afterParagraph: 4,
+                items: [
+                    { rank: "01", label: "Looks Can Kill (Title Track)", detail: "Pre-lanzado el 19 de octubre · Letra con participación de Rei junto a Gaeko, Seo Ji-eum y Lil Cherry", highlight: true },
+                    { rank: "02", label: "Mirror Mirror", detail: "Pista de pop oscuro y gran protagonismo vocal" },
+                    { rank: "03", label: "SNAKESKIN", detail: "Elegida por IVE para abrir su medley cinematográfico en los MAMA Awards 2026", highlight: true },
+                    { rank: "04", label: "CRUMBS", detail: "Letra con participación de Gaeul y Liz junto a Omega Sapien", highlight: true },
+                    { rank: "05", label: "Girls Girls Girls", detail: "Corte dinámico con el sello seguro del sexteto" },
+                    { rank: "06", label: "Glow Motion", detail: "Composición con participación de la cantante sueca Zara Larsson" }
+                ]
+            }
         ],
         source: "Starship Entertainment · Archivo de lanzamientos"
     },
@@ -895,9 +1231,33 @@ const diveNewsData = [
         imageAlt: "Leeseo en foto conceptual Challengers de REVIVE+",
         summary: "El segundo álbum de estudio del grupo impulsó las listas digitales y cimentó el éxito que llevó a IVE al podio de premios de fin de año.",
         content: [
-            "Con su segundo álbum de estudio REVIVE+, IVE demostró una madurez artística que conectó tanto con el público coreano como con la audiencia internacional.",
-            "Las sesiones conceptuales Challengers mostraron una faceta intensa y dramática de las seis integrantes, respaldada por sencillos de alto impacto en streaming como \"BANG BANG\" y \"BLACKHOLE\".",
-            "Este impulso comercial y crítico preparó el terreno para la llegada posterior de Looks Can Kill y su reconocimiento en los premios de noviembre."
+            "Publicado originalmente el 23 de febrero de 2026, el segundo álbum de estudio de IVE, \"REVIVE+\", marcó el rumbo sonoro de todo el año para el grupo, demostrando una madurez artística capaz de conquistar por igual a la crítica internacional y a las listas digitales de Corea.",
+            "Compuesto por 12 pistas, el proyecto abrió con fuerza gracias a su doble apuesta principal: el intenso \"BLACKHOLE\" y el prelanzamiento \"BANG BANG\", tema que encadenó Perfect All-Kills, ganó Canción del Año en los MMA 2026 y obtuvo una histórica nominación a los 69.º Premios Grammy.",
+            "Uno de los grandes diferenciadores de \"REVIVE+\" fue dedicar la segunda mitad del álbum a seis canciones en solitario que reflejan la personalidad musical de cada integrante: \"8\" de Jang Wonyoung, \"Odd\" de Gaeul (también destacada por Dazed entre las 20 mejores canciones de K-Pop de 2026), \"Super ICY\" de Leeseo, \"Unreal\" de Liz, \"In Your Heart\" de Rei y \"Force\" de An Yu-jin.",
+            "Las sesiones conceptuales Challengers y la cohesión editorial del disco impulsaron además su selección en el puesto 9 de los 25 mejores álbumes de K-Pop de 2026 según Billboard, consolidando una era inolvidable antes de la llegada de \"Looks Can Kill\"."
+        ],
+        bodyLists: [
+            {
+                kicker: "Tracklist completo · 2.º álbum de estudio",
+                title: "Las 12 canciones de \"REVIVE+\" (incluyendo los 6 solos de IVE)",
+                note: "Publicado el 23 de febrero de 2026 por Starship Entertainment · Puesto #9 en Billboard Staff Picks 2026.",
+                ordered: true,
+                afterParagraph: 4,
+                items: [
+                    { rank: "01", label: "BLACKHOLE (Title Track)", detail: "Sencillo principal de apertura del álbum", highlight: true },
+                    { rank: "02", label: "BANG BANG (Title Track / Pre-release)", detail: "Canción del Año en MMA 2026 y nominada a los 69.º Premios Grammy", highlight: true },
+                    { rank: "03", label: "Hush (숨바꼭질)", detail: "Pista grupal de \"REVIVE+\"" },
+                    { rank: "04", label: "Stuck In Your Head (악성코드)", detail: "Pista grupal de \"REVIVE+\"" },
+                    { rank: "05", label: "Fireworks", detail: "Pista grupal de \"REVIVE+\"" },
+                    { rank: "06", label: "HOT COFFEE", detail: "Pista grupal de \"REVIVE+\"" },
+                    { rank: "07", label: "8 (Jang Wonyoung Solo)", detail: "Tema en solitario de Jang Wonyoung", highlight: true },
+                    { rank: "08", label: "Odd (Gaeul Solo)", detail: "Tema en solitario de Gaeul · Elegido por Dazed en su Top 20 de 2026", highlight: true },
+                    { rank: "09", label: "Super ICY (Leeseo Solo)", detail: "Tema en solitario de Leeseo", highlight: true },
+                    { rank: "10", label: "Unreal (Liz Solo)", detail: "Tema en solitario de Liz", highlight: true },
+                    { rank: "11", label: "In Your Heart (Rei Solo)", detail: "Tema en solitario de Rei", highlight: true },
+                    { rank: "12", label: "Force (An Yu-jin Solo)", detail: "Tema en solitario de An Yu-jin", highlight: true }
+                ]
+            }
         ],
         source: "Archivo Discográfico DiVE · 2026"
     },
@@ -912,9 +1272,10 @@ const diveNewsData = [
         imageAlt: "Jang Wonyoung en el evento Bulgari Eclettica en Seúl",
         summary: "La integrante de IVE asistió a la gala de alta joyería en Seúl reafirmando su presencia como ícono editorial de la cuarta generación.",
         content: [
-            "Jang Wonyoung fue una de las figuras más fotografiadas durante el evento Bulgari Eclettica celebrado en Seúl el 12 de mayo de 2026.",
-            "Con un collar de alta joyería en tonos rubí y diamantes sobre un vestido negro minimalista, su aparición recorrió portadas de moda y plataformas sociales internacionales.",
-            "Su actividad en eventos de lujo a lo largo del año fortaleció la proyección global de IVE más allá de los escenarios musicales."
+            "El 12 de mayo de 2026, Jang Wonyoung se convirtió en una de las figuras más fotografiadas durante la exclusiva gala Bulgari Eclettica celebrada en Seúl, confirmando una vez más su estatus como ícono editorial de la cuarta generación del K-Pop.",
+            "La integrante de IVE deslumbró en el photocall luciendo un collar de alta joyería en tonos rubí y diamantes sobre un vestido negro minimalista que cedía todo el protagonismo al brillo de la pieza, logrando un equilibrio clásico y atemporal.",
+            "Las imágenes de su llegada y de su paso por la exhibición recorrieron rápidamente portadas de moda, agencias fotográficas y plataformas sociales internacionales, sumando miles de menciones entre seguidores de la moda de lujo y la comunidad DIVE.",
+            "A lo largo de 2026, apariciones de alto perfil como Bulgari Eclettica, Dior en París y UGG en Gangnam reforzaron el impacto cultural de Jang Wonyoung y la proyección global de IVE más allá de la industria musical."
         ],
         source: "Archivo de Moda y Eventos · Mayo 2026"
     }
@@ -1229,7 +1590,10 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("articleDate").textContent = item.date;
         document.getElementById("articleSource").textContent = item.source;
 
-        const wordCount = item.content.join(" ").split(/\s+/).length;
+        const listWords = Array.isArray(item.bodyLists)
+            ? item.bodyLists.reduce((acc, list) => acc + (list.title || "").split(/\s+/).length + (Array.isArray(list.items) ? list.items.reduce((sum, entry) => sum + ((entry.label || "") + " " + (entry.detail || "")).trim().split(/\s+/).length, 0) : 0), 0)
+            : 0;
+        const wordCount = item.content.join(" ").split(/\s+/).length + listWords;
         const minutes = Math.max(1, Math.round(wordCount / 180));
         document.getElementById("articleReadTime").textContent = minutes + " min de lectura";
 
@@ -1240,6 +1604,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const bodyEl = document.getElementById("articleBody");
         const bodyImages = Array.isArray(item.bodyImages) ? item.bodyImages : [];
+        const bodyLists = Array.isArray(item.bodyLists) ? item.bodyLists : [];
         const bodyCarousel = item.bodyCarousel && Array.isArray(item.bodyCarousel.slides) && item.bodyCarousel.slides.length > 0
             ? item.bodyCarousel
             : null;
@@ -1249,6 +1614,38 @@ document.addEventListener("DOMContentLoaded", () => {
                 ${imgItem.caption ? `<figcaption>${imgItem.caption}</figcaption>` : ""}
             </figure>
         `;
+        const buildInlineList = (listItem) => {
+            const rows = Array.isArray(listItem.items) ? listItem.items : [];
+            const listTag = listItem.ordered ? "ol" : "ul";
+            const rowsHtml = rows.map((entry) => {
+                const isIve = Boolean(entry.highlight);
+                const rankHtml = entry.rank ? `<span class="gq-list-rank">${entry.rank}</span>` : "";
+                const badgeHtml = isIve ? "<span class=\"gq-list-ive-pill\">IVE</span>" : "";
+                const detailHtml = entry.detail ? `<span class="gq-list-detail">${entry.detail}</span>` : "";
+                return `
+                    <li class="gq-article-list-row${isIve ? " is-ive" : ""}">
+                        ${rankHtml}
+                        <span class="gq-list-main">
+                            <span class="gq-list-label">${entry.label}</span>
+                            ${badgeHtml}
+                            ${detailHtml}
+                        </span>
+                    </li>
+                `;
+            }).join("");
+            return `
+                <section class="gq-article-list" aria-label="${listItem.title || "Listado editorial"}">
+                    <div class="gq-article-list-head">
+                        <span class="gq-kicker">${listItem.kicker || "Listado completo"}</span>
+                        ${listItem.title ? `<h3>${listItem.title}</h3>` : ""}
+                        ${listItem.note ? `<p class="gq-article-list-note">${listItem.note}</p>` : ""}
+                    </div>
+                    <${listTag} class="gq-article-list-items">
+                        ${rowsHtml}
+                    </${listTag}>
+                </section>
+            `;
+        };
         const buildInlineCarousel = (carousel) => {
             const total = carousel.slides.length;
             const slidesHtml = carousel.slides.map((slide, idx) => `
@@ -1288,6 +1685,7 @@ document.addEventListener("DOMContentLoaded", () => {
         };
 
         const usedBodyImages = new Set();
+        const usedBodyLists = new Set();
         let carouselInserted = false;
         const bodyParts = item.content.map((paragraph, index) => {
             let block = `<p>${paragraph}</p>`;
@@ -1295,6 +1693,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (imgItem.afterParagraph === index + 1) {
                     usedBodyImages.add(imgIdx);
                     block += buildInlineFigure(imgItem);
+                }
+            });
+            bodyLists.forEach((listItem, listIdx) => {
+                if (listItem.afterParagraph === index + 1) {
+                    usedBodyLists.add(listIdx);
+                    block += buildInlineList(listItem);
                 }
             });
             if (bodyCarousel && bodyCarousel.afterParagraph === index + 1 && !carouselInserted) {
@@ -1306,6 +1710,11 @@ document.addEventListener("DOMContentLoaded", () => {
         bodyImages.forEach((imgItem, imgIdx) => {
             if (!usedBodyImages.has(imgIdx)) {
                 bodyParts.push(buildInlineFigure(imgItem));
+            }
+        });
+        bodyLists.forEach((listItem, listIdx) => {
+            if (!usedBodyLists.has(listIdx)) {
+                bodyParts.push(buildInlineList(listItem));
             }
         });
         if (bodyCarousel && !carouselInserted) {

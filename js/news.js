@@ -26,12 +26,104 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-mbc-gayo-daejejeon-gimpo-2026",
+        title: "IVE confirma su presencia en el 2026 MBC Music Festival y regresa a Corea tras triunfar en Tokio",
+        category: "Eventos",
+        date: "14 de diciembre de 2026",
+        isoDate: "2026-12-14",
+        isWeekly: true,
+        image: "img/news-ive-gimpo-arrival-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE a su llegada al Aeropuerto Internacional de Gimpo tras su agenda en Japón",
+        summary: "El 14 de diciembre MBC incluyó a IVE en el cartel oficial de 37 actos del 2026 MBC Music Festival (SHOUT OUT) para Nochevieja, el mismo día en que el sexteto aterrizó en Gimpo tras el Music Bank Global Festival in Japan.",
+        content: [
+            "El 14 de diciembre de 2026, la cadena surcoreana MBC presentó oficialmente el póster y la lista completa de 37 actos participantes para el 2026 MBC Music Festival (MBC Gayo Daejejeon), confirmando a IVE dentro de la programación especial que despedirá el año el 31 de diciembre a las 8:50 p.m. KST.",
+            "Bajo el lema \"SHOUT OUT\", la edición de este año reunirá presentaciones especiales en homenaje a las canciones y figuras musicales que han inspirado a distintas generaciones del K-Pop, culminando con la tradicional cuenta regresiva de medianoche y fuegos artificiales en la Lotte World Tower bajo la conducción de Minho de SHINee, Karina de aespa y Dohoon de TWS.",
+            "El anuncio coincidió con el regreso de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo a Corea del Sur la tarde del mismo 14 de diciembre a través del Aeropuerto Internacional de Gimpo, donde cámaras de medios como Newsen, Dispatch y Sports Chosun registraron su llegada y estilismos invernales tras completar su agenda en Japón.",
+            "Un día antes, el 13 de diciembre, IVE brilló ante el público del MUFG Stadium en la segunda jornada del 2026 Music Bank Global Festival in Japan con interpretaciones de \"BANG BANG\", \"Looks Can Kill\" y \"REBEL HEART\", en una noche en la que Jang Wonyoung completó además su quinto año consecutivo como presentadora principal del festival de KBS."
+        ],
+        bodyLists: [
+            {
+                kicker: "Agenda de fin de año · 31 de diciembre",
+                title: "Detalles confirmados del 2026 MBC Music Festival: SHOUT OUT",
+                note: "Emisión en vivo el 31 de diciembre de 2026 a las 8:50 p.m. KST · Anfitriones: Minho (SHINee), Karina (aespa) y Dohoon (TWS).",
+                afterParagraph: 2,
+                items: [
+                    { rank: "LIVE", label: "IVE", detail: "Confirmado dentro del cartel oficial de 37 artistas para la gala de Nochevieja", highlight: true },
+                    { rank: "MC", label: "Minho (SHINee) · Karina (aespa) · Dohoon (TWS)", detail: "Trío de presentadores oficiales del festival" },
+                    { rank: "LINEUP", label: "aespa · Stray Kids · ATEEZ · TXT · ENHYPEN", detail: "Grupos principales del cartel 2026" },
+                    { rank: "LINEUP", label: "ITZY · NMIXX · RIIZE · BOYNEXTDOOR · TWS · KiiiKiii", detail: "Parte de los 37 actos confirmados por MBC" }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE, Gimpo International Airport Arrival · 2026.12.14 (Newsen)",
+                youtubeId: "VZVV_WjxO2g"
+            }
+        ],
+        source: "Soompi · iMBC · BreakNews · Newsen · Dispatch · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-ami-paris-holiday-2026",
+        title: "Gaeul protagoniza la campaña navideña de AMI PARIS en Seúl y comparte una selfi invernal en Instagram",
+        category: "Moda y Redes",
+        date: "14 de diciembre de 2026",
+        isoDate: "2026-12-14",
+        isWeekly: true,
+        image: "img/gaeul.jpg",
+        imageAlt: "Gaeul de IVE en retrato editorial de invierno",
+        summary: "La firma francesa AMI PARIS estrenó el 14 de diciembre su campaña festiva junto a Gaeul desde la tienda insignia de Hannam, seguida el 15 de diciembre por una acogedora selfi de la integrante en Instagram.",
+        content: [
+            "El 14 de diciembre de 2026, la casa de moda francesa AMI PARIS presentó oficialmente su sesión fotográfica y contenidos audiovisuales de la campaña navideña junto a Gaeul de IVE, celebrando la temporada decembrina con una propuesta cálida y clásica.",
+            "Ambientada en la tienda insignia AMI Hannam Flagship Store en Seúl, la producción sitúa a Gaeul entre árboles navideños decorados con el emblema Ami de Coeur, cajas de regalo, un carrito de chocolate caliente y un taller de obsequios donde la artista decora adornos y envuelve presentes.",
+            "En las imágenes, Gaeul luce un cárdigan tejido de patrón argyle en tonos gris carbón y rojo combinado con falda plisada de lana y zapatillas Mirage de cuero negro, un estilismo invernal que medios como Newsen, Chosun Ilbo, Top Star News y Aju News destacaron por su equilibrio entre sofisticación y encanto.",
+            "El 15 de diciembre, la integrante sumó otra actualización en su cuenta oficial de Instagram al publicar una selfi de aire sereno con sudadera con capucha en tono marfil y maquillaje natural, recibiendo cálidas reacciones de DIVE."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/fallingin__fall/",
+                handle: "@fallingin__fall",
+                title: "Instagram Oficial · Gaeul (IVE)",
+                caption: "Visita el perfil oficial de Gaeul para ver sus publicaciones invernales y su reciente colaboración festiva con AMI PARIS."
+            }
+        ],
+        source: "Newsen · Chosun Ilbo · Top Star News · Aju News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-bvlgari-watch-instagram-2026",
+        title: "Jang Wonyoung deslumbra en Instagram junto a Bvlgari con su mensaje \"Just me and my watch\"",
+        category: "Moda y Redes",
+        date: "14 de diciembre de 2026",
+        isoDate: "2026-12-14",
+        isWeekly: true,
+        image: "img/wonyoung.jpg",
+        imageAlt: "Jang Wonyoung de IVE en retrato editorial de lujo",
+        summary: "Tras volver de Japón, Jang Wonyoung publicó el 14 de diciembre una galería en Instagram en colaboración con Bvlgari luciendo un suéter marfil off-shoulder con encaje y un reloj metálico bajo el mensaje \"Just me and my watch, waiting for a little new year magic\".",
+        content: [
+            "El 14 de diciembre de 2026, poco después de completar su quinta conducción consecutiva del Music Bank Global Festival in Japan y regresar a Corea del Sur, Jang Wonyoung compartió en su cuenta oficial de Instagram una nueva serie fotográfica en colaboración con Bvlgari.",
+            "Acompañando la publicación con la frase \"Just me and my watch, waiting for a little new year magic ✨\", la integrante de IVE posó en una escena cálida de fin de año con una prenda tejida marfil de corte off-shoulder y detalles de encaje, pantalones oscuros y un reloj metálico de la casa italiana.",
+            "Horas antes, Jang Wonyoung había anunciado su regreso a Seúl mediante una historia en Instagram tomada frente al espejo con el mensaje \"Back to\" acompañado de emoticones de la bandera surcoreana y un avión, generando rápida repercusión en medios como Chosun Ilbo, Newsis y Pickcon.",
+            "La galería cerró una semana de alto perfil para la artista entre Tokio y Seúl, reafirmando su posición como referente internacional de lujo y estilo rumbo a las últimas galas musicales de 2026."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/for_everyoung10/",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Explora el perfil oficial de Jang Wonyoung para ver sus imágenes de fin de año junto a Bvlgari."
+            }
+        ],
+        source: "Chosun Ilbo · Newsis · Pickcon · MHN Sports · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-rei-pubg-time-instagram-2026",
         title: "Rei comparte en Instagram una selfi frente al espejo con estética gamer bajo el mensaje \"PUBG time\"",
         category: "Moda y Redes",
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/rei-pubgtime.jpg",
         imageAlt: "Rei de IVE en su selfi frente al espejo publicada en Instagram bajo el mensaje PUBG time",
         summary: "La integrante de IVE publicó el 12 de diciembre una fotografía con flash frente al espejo luciendo un vestido negro con cuello de encaje blanco y detalles digitales púrpuras en sintonía con la era \"Renegade\".",
@@ -58,7 +150,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/yujin-shoo.jpg",
         imageAlt: "An Yu-jin de IVE en su selfi frente al espejo con estilo all-black y gafas de sol",
         summary: "La líder de IVE compartió el 12 de diciembre nuevas selfis frente al espejo en Instagram combinando un conjunto all-black y gafas de sol con pantuflas blancas peludas y auriculares con cable.",
@@ -85,7 +177,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/won-mbfj.jpg",
         imageAlt: "Jang Wonyoung de IVE en el 2026 Music Bank Global Festival in Japan",
         summary: "Tras su presentación en Estambul, IVE se prepara para subir al escenario del Estadio Nacional de Japón en Tokio el 13 de diciembre, jornada en la que Jang Wonyoung conducirá por quinto año consecutivo.",

@@ -118,6 +118,33 @@ const diveNewsData = [
         source: "Chosun Ilbo · Newsis · Pickcon · MHN Sports · Instagram Oficial · Diciembre 2026"
     },
     {
+        id: "news-liz-winter-cardigan-instagram-2026",
+        title: "Liz conquista Instagram con un cálido cárdigan invernal y un aire sereno de temporada",
+        category: "Moda y Redes",
+        date: "12 de diciembre de 2026",
+        isoDate: "2026-12-12",
+        isWeekly: false,
+        image: "img/liz.jpg",
+        imageAlt: "Liz de IVE en retrato editorial de estética invernal",
+        summary: "La vocalista de IVE compartió en Instagram una serie de fotografías bajo la luz del sol con un cárdigan tejido en tonos caqui, marfil y marrón acompañada por la frase sobre el encanto de la estación.",
+        content: [
+            "El 12 de diciembre de 2026, Liz actualizó su cuenta oficial de Instagram con una nueva galería de fotografías acompañadas por la frase \"분위기는 계절을 닮는다더니\" (\"Dicen que la atmósfera se parece a la estación\"), captando de inmediato elogios de DIVE y de la prensa de entretenimiento surcoreana.",
+            "En las imágenes, la integrante de IVE apostó por un estilo casual y cálido de aire vintage, combinando un grueso cárdigan estampado en tonos caqui, marfil y marrón sobre una prenda interior blanca, ideal para el ambiente invernal de diciembre.",
+            "Con el cabello castaño oscuro en ondas largas, flequillo ligero y poses bañadas por luz natural, Liz transmitió una imagen madura y serena que portales como Newsis, StarNews Korea y Kstarfashion destacaron por su delicadeza y naturalidad.",
+            "La publicación se sumó a la intensa semana internacional de IVE entre Estambul y Tokio, reforzando el brillo individual de Liz tanto sobre el escenario como en su conexión cercana con sus seguidores en redes sociales."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/liz.yeyo/",
+                handle: "@liz.yeyo",
+                title: "Instagram Oficial · Liz (IVE)",
+                caption: "Visita el perfil oficial de Liz para ver su reciente galería invernal y sus actualizaciones diarias."
+            }
+        ],
+        source: "Newsis · StarNews Korea · Kstarfashion · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-rei-pubg-time-instagram-2026",
         title: "Rei comparte en Instagram una selfi frente al espejo con estética gamer bajo el mensaje \"PUBG time\"",
         category: "Moda y Redes",

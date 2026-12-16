@@ -26,12 +26,98 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-papa-johns-5th-year-2026",
+        title: "IVE renueva por quinto año consecutivo con Papa John's Korea y estrena el teaser de su campaña 2027",
+        category: "Moda y Redes",
+        date: "16 de diciembre de 2026",
+        isoDate: "2026-12-16",
+        isWeekly: true,
+        image: "img/letsdive.jpg",
+        imageAlt: "Las seis integrantes de IVE en retrato grupal oficial",
+        summary: "Papa John's Korea anunció el 16 de diciembre la renovación de su contrato exclusivo con IVE por quinto año consecutivo, tras revelar el 15 de diciembre el teaser de su nuevo comercial de televisión para 2027.",
+        content: [
+            "El 16 de diciembre de 2026, Papa John's Korea anunció oficialmente la extensión de su contrato de modelo exclusivo con IVE (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo), sellando una alianza de cinco años consecutivos desde que el grupo fue elegido por primera vez en 2023 para conmemorar el vigésimo aniversario de la marca en Corea del Sur.",
+            "Como anticipo del anuncio, la firma publicó el 15 de diciembre el video adelanto \"아메리칸 프리미엄 클래스 OPEN! With IVE | Teaser\" en su sitio web oficial, YouTube, Instagram y X, confirmando que el nuevo comercial completo de televisión se estrenará el 1 de enero de 2027.",
+            "La nueva campaña presenta un universo cinematográfico ambientado en una organización ficticia dedicada a investigar la filosofía, los ingredientes y los estándares de calidad de Papa John's, combinando una estética minimalista con el carisma de las seis integrantes para reforzar la identidad premium de la marca.",
+            "A lo largo de esta colaboración sostenida, IVE y Papa John's Korea han destacado por campañas temáticas ligadas a seis pizzas emblemáticas, cajas especiales con tarjetas fotográficas coleccionables para DIVE y la iniciativa solidaria \"IVE Pick & Give\" junto a la ONG Good Neighbors, un historial que la compañía celebró al reafirmar su sinergia con el sexteto rumbo a 2027."
+        ],
+        bodyLists: [
+            {
+                kicker: "Alianza 2023-2027 · Quinto año consecutivo",
+                title: "Claves de la renovación de IVE con Papa John's Korea",
+                note: "Anuncio oficial del 16 de diciembre de 2026 · Estreno del comercial completo previsto para el 1 de enero de 2027.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "5 AÑOS", label: "Modelo exclusivo desde 2023", detail: "Renovación anual sostenida desde el 20.º aniversario de la marca en Corea", highlight: true },
+                    { rank: "15 DIC", label: "Teaser oficial 2027", detail: "Estreno de \"아메리칸 프리미엄 클래스 OPEN! With IVE | Teaser\" en canales oficiales" },
+                    { rank: "01 ENE", label: "Lanzamiento del TV CF completo", detail: "Universo cinematográfico centrado en una organización ficticia de investigación pizzera" },
+                    { rank: "IMPACTO", label: "Promociones y campaña Pick & Give", detail: "Cajas especiales, photocards para DIVE y donaciones junto a Good Neighbors" }
+                ]
+            }
+        ],
+        source: "iNews24 · BreakNews · Newspim · News1 · eToday · Diciembre 2026"
+    },
+    {
+        id: "news-leeseo-popmart-gangnam-instagram-2026",
+        title: "Leeseo conquista Instagram desde POP MART Gangnam junto a Rei con el mensaje \"Hay demasiadas cosas lindas\"",
+        category: "Moda y Redes",
+        date: "16 de diciembre de 2026",
+        isoDate: "2026-12-16",
+        isWeekly: true,
+        image: "img/leeseo.jpg",
+        imageAlt: "Leeseo de IVE en retrato editorial luminoso",
+        summary: "La integrante menor de IVE compartió el 16 de diciembre en Instagram fotografías rodeada de muñecos coleccionables durante su visita con Rei a la apertura de POP MART Gangnam.",
+        content: [
+            "El 16 de diciembre de 2026, Leeseo actualizó su cuenta oficial de Instagram con una alegre galería de fotografías acompañada por la frase \"너무 귀여운 게 많아\" (\"Hay demasiadas cosas lindas\"), conquistando rápidamente titulares en medios surcoreanos como StarNews Korea y Top Star News.",
+            "Las imágenes muestran a la integrante menor de IVE durante su visita a la tienda insignia POP MART Gangnam, el espacio más grande de la marca de art toys en Corea del Sur, a cuya apertura acudió acompañada por su compañera Rei.",
+            "Con un conjunto invernal oscuro realzado por detalles de peluche blanco, Leeseo posó sosteniendo muñecos y llaveros de personajes en tonos rosa y blanco en ambas manos, mirando a la cámara con la frescura y expresividad que la prensa elogió como una estética digna de muñeca.",
+            "La visita destacó además las vitrinas temáticas y llaveros coleccionables de la colaboración \"Fall into Sweetness\", sumándose a una semana muy activa de Leeseo en redes tras sus recientes retratos festivos de invierno junto al árbol de Navidad."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/eeseooes/",
+                handle: "@eeseooes",
+                title: "Instagram Oficial · Leeseo (IVE)",
+                caption: "Visita el perfil oficial de Leeseo para ver sus fotografías en POP MART Gangnam y sus actualizaciones de diciembre."
+            }
+        ],
+        source: "StarNews Korea · Top Star News · PAP Magazine · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-liz-red-dress-backstage-instagram-2026",
+        title: "Liz cautiva en Instagram con selfis tras bambalinas en vestido rojo off-shoulder bajo el mensaje \"Proceso\"",
+        category: "Moda y Redes",
+        date: "15 de diciembre de 2026",
+        isoDate: "2026-12-15",
+        isWeekly: true,
+        image: "img/liz-mma2026.jpg",
+        imageAlt: "Liz de IVE en retrato elegante de gala tras bambalinas",
+        summary: "La vocalista de IVE publicó la tarde del 15 de diciembre varias selfis frente a un fondo oscuro luciendo un vestido rojo intenso con hombros descubiertos, ondas largas y aretes colgantes.",
+        content: [
+            "La tarde del 15 de diciembre de 2026, Liz compartió en su cuenta oficial de Instagram una nueva serie de selfis tras bambalinas acompañadas únicamente por la breve palabra \"과정\" (\"Proceso\"), despertando elogios inmediatos de DIVE y de la prensa especializada.",
+            "Según reportó Top Star News, las fotografías retratan a la vocalista de IVE contra un fondo oscuro luciendo un vestido rojo profundo de corte off-shoulder que resalta sus hombros y proyecta una elegancia clásica propia de las grandes galas de fin de año.",
+            "Liz completó el estilismo con su melena larga en ondas suaves y aretes colgantes delicados, logrando una atmósfera madura y escénica que contrasta de manera encantadora con el cálido cárdigan invernal que había mostrado en su publicación del 12 de diciembre.",
+            "La actualización llegó justo después del regreso de IVE desde Tokio tras el 2026 Music Bank Global Festival in Japan, manteniendo en alto la presencia individual de Liz en la recta final de las presentaciones de diciembre."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/liz.yeyo/",
+                handle: "@liz.yeyo",
+                title: "Instagram Oficial · Liz (IVE)",
+                caption: "Explora el perfil oficial de Liz para ver sus selfis tras bambalinas en vestido rojo y sus publicaciones recientes."
+            }
+        ],
+        source: "Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-ive-mbc-gayo-daejejeon-gimpo-2026",
         title: "IVE confirma su presencia en el 2026 MBC Music Festival y regresa a Corea tras triunfar en Tokio",
         category: "Eventos",
         date: "14 de diciembre de 2026",
         isoDate: "2026-12-14",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-gimpo-arrival-2026.jpg",
         imageAlt: "Las seis integrantes de IVE a su llegada al Aeropuerto Internacional de Gimpo tras su agenda en Japón",
         summary: "El 14 de diciembre MBC incluyó a IVE en el cartel oficial de 37 actos del 2026 MBC Music Festival (SHOUT OUT) para Nochevieja, el mismo día en que el sexteto aterrizó en Gimpo tras el Music Bank Global Festival in Japan.",
@@ -69,7 +155,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "14 de diciembre de 2026",
         isoDate: "2026-12-14",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/gaeul.jpg",
         imageAlt: "Gaeul de IVE en retrato editorial de invierno",
         summary: "La firma francesa AMI PARIS estrenó el 14 de diciembre su campaña festiva junto a Gaeul desde la tienda insignia de Hannam, seguida el 15 de diciembre por una acogedora selfi de la integrante en Instagram.",
@@ -96,7 +182,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "14 de diciembre de 2026",
         isoDate: "2026-12-14",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/wonyoung.jpg",
         imageAlt: "Jang Wonyoung de IVE en retrato editorial de lujo",
         summary: "Tras volver de Japón, Jang Wonyoung publicó el 14 de diciembre una galería en Instagram en colaboración con Bvlgari luciendo un suéter marfil off-shoulder con encaje y un reloj metálico bajo el mensaje \"Just me and my watch, waiting for a little new year magic\".",

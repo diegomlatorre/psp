@@ -32,7 +32,7 @@ const diveNewsData = [
         date: "16 de diciembre de 2026",
         isoDate: "2026-12-16",
         isWeekly: true,
-        image: "img/letsdive.jpg",
+        image: "img/ive-papajohns-151226.jpg",
         imageAlt: "Las seis integrantes de IVE en retrato grupal oficial",
         summary: "Papa John's Korea anunció el 16 de diciembre la renovación de su contrato exclusivo con IVE por quinto año consecutivo, tras revelar el 15 de diciembre el teaser de su nuevo comercial de televisión para 2027.",
         content: [
@@ -55,6 +55,12 @@ const diveNewsData = [
                 ]
             }
         ],
+        videos: [
+            {
+                title: "Open! with IVE - Papa John's Korea",
+                youtubeId: "tikcPnAU2tM"
+            }
+        ],
         source: "iNews24 · BreakNews · Newspim · News1 · eToday · Diciembre 2026"
     },
     {
@@ -64,7 +70,7 @@ const diveNewsData = [
         date: "16 de diciembre de 2026",
         isoDate: "2026-12-16",
         isWeekly: true,
-        image: "img/leeseo.jpg",
+        image: "img/leeseo-popmart-151226.jpg",
         imageAlt: "Leeseo de IVE en retrato editorial luminoso",
         summary: "La integrante menor de IVE compartió el 16 de diciembre en Instagram fotografías rodeada de muñecos coleccionables durante su visita con Rei a la apertura de POP MART Gangnam.",
         content: [
@@ -76,7 +82,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/eeseooes/",
+                url: "https://www.instagram.com/p/Dg_y3uhEmhD/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@eeseooes",
                 title: "Instagram Oficial · Leeseo (IVE)",
                 caption: "Visita el perfil oficial de Leeseo para ver sus fotografías en POP MART Gangnam y sus actualizaciones de diciembre."
@@ -91,7 +97,7 @@ const diveNewsData = [
         date: "15 de diciembre de 2026",
         isoDate: "2026-12-15",
         isWeekly: true,
-        image: "img/liz-mma2026.jpg",
+        image: "img/liz-gala-151226.jpg",
         imageAlt: "Liz de IVE en retrato elegante de gala tras bambalinas",
         summary: "La vocalista de IVE publicó la tarde del 15 de diciembre varias selfis frente a un fondo oscuro luciendo un vestido rojo intenso con hombros descubiertos, ondas largas y aretes colgantes.",
         content: [
@@ -103,7 +109,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/liz.yeyo/",
+                url: "https://www.instagram.com/p/Dg-JjOOGE8z/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@liz.yeyo",
                 title: "Instagram Oficial · Liz (IVE)",
                 caption: "Explora el perfil oficial de Liz para ver sus selfis tras bambalinas en vestido rojo y sus publicaciones recientes."
@@ -144,7 +150,7 @@ const diveNewsData = [
         videos: [
             {
                 title: "IVE, Gimpo International Airport Arrival · 2026.12.14 (Newsen)",
-                youtubeId: "VZVV_WjxO2g"
+                youtubeId: "b6fvkdI_mYA"
             }
         ],
         source: "Soompi · iMBC · BreakNews · Newsen · Dispatch · Diciembre 2026"
@@ -156,7 +162,7 @@ const diveNewsData = [
         date: "14 de diciembre de 2026",
         isoDate: "2026-12-14",
         isWeekly: false,
-        image: "img/gaeul.jpg",
+        image: "img/gaeul-amiparis.jpg",
         imageAlt: "Gaeul de IVE en retrato editorial de invierno",
         summary: "La firma francesa AMI PARIS estrenó el 14 de diciembre su campaña festiva junto a Gaeul desde la tienda insignia de Hannam, seguida el 15 de diciembre por una acogedora selfi de la integrante en Instagram.",
         content: [
@@ -168,7 +174,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/fallingin__fall/",
+                url: "https://www.instagram.com/p/Dg6eM8sgWxu/",
                 handle: "@fallingin__fall",
                 title: "Instagram Oficial · Gaeul (IVE)",
                 caption: "Visita el perfil oficial de Gaeul para ver sus publicaciones invernales y su reciente colaboración festiva con AMI PARIS."
@@ -183,7 +189,7 @@ const diveNewsData = [
         date: "14 de diciembre de 2026",
         isoDate: "2026-12-14",
         isWeekly: false,
-        image: "img/wonyoung.jpg",
+        image: "img/wonyoung-watch-141226.jpg",
         imageAlt: "Jang Wonyoung de IVE en retrato editorial de lujo",
         summary: "Tras volver de Japón, Jang Wonyoung publicó el 14 de diciembre una galería en Instagram en colaboración con Bvlgari luciendo un suéter marfil off-shoulder con encaje y un reloj metálico bajo el mensaje \"Just me and my watch, waiting for a little new year magic\".",
         content: [
@@ -195,7 +201,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/for_everyoung10/",
+                url: "https://www.instagram.com/p/Dg7aM9QkanN/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@for_everyoung10",
                 title: "Instagram Oficial · Jang Wonyoung (IVE)",
                 caption: "Explora el perfil oficial de Jang Wonyoung para ver sus imágenes de fin de año junto a Bvlgari."
@@ -210,7 +216,7 @@ const diveNewsData = [
         date: "12 de diciembre de 2026",
         isoDate: "2026-12-12",
         isWeekly: false,
-        image: "img/liz.jpg",
+        image: "img/lizcardigan.jpg",
         imageAlt: "Liz de IVE en retrato editorial de estética invernal",
         summary: "La vocalista de IVE compartió en Instagram una serie de fotografías bajo la luz del sol con un cárdigan tejido en tonos caqui, marfil y marrón acompañada por la frase sobre el encanto de la estación.",
         content: [
@@ -222,7 +228,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/liz.yeyo/",
+                url: "https://www.instagram.com/p/Dg2hZGUGL3-/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@liz.yeyo",
                 title: "Instagram Oficial · Liz (IVE)",
                 caption: "Visita el perfil oficial de Liz para ver su reciente galería invernal y sus actualizaciones diarias."

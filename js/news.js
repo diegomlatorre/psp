@@ -26,12 +26,221 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-yujin-ive-sbs-gayo-daejeon-30th-2026",
+        title: "An Yu-jin liderará el Día 1 y un escenario especial de apertura en el 2026 SBS Gayo Daejeon 30th junto al cartel completo de IVE",
+        category: "Eventos",
+        date: "17 de diciembre de 2026",
+        isoDate: "2026-12-17",
+        isWeekly: true,
+        image: "img/sbs-gayo-171226.jpg",
+        imageAlt: "Póster oficial de presentadores del 2026 SBS Gayo Daejeon 30th con An Yu-jin en el Día 1",
+        summary: "SBS reveló el 17 de diciembre el cartel completo del 30.º aniversario de Gayo Daejeon, confirmando la actuación de IVE y el protagonismo de An Yu-jin como MC del Día 1 con una presentación colaborativa de apertura.",
+        content: [
+            "El 17 de diciembre de 2026, SBS presentó oficialmente el cartel completo y los detalles especiales de \"2026 SBS Gayo Daejeon 30th\", la histórica edición por el 30.º aniversario del festival que por primera vez se celebrará en dos jornadas consecutivas los días 24 y 25 de diciembre en el recinto KINTEX de Ilsan.",
+            "Dentro del anuncio, An Yu-jin acaparó la atención al ser confirmada no solo como presentadora principal del Día 1 (24 de diciembre) por quinto año consecutivo, sino también como integrante del escenario colaborativo de apertura junto a Yeonjun de TOMORROW X TOGETHER y Sungchan de RIIZE bajo el concepto especial \"Inkigayo All-Stars\".",
+            "Además del papel central de su líder en la conducción y la apertura de Nochebuena, IVE al completo (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo) figura dentro del cartel estelar del festival, reafirmando su presencia en las principales citas televisivas de fin de año en Corea del Sur.",
+            "De acuerdo con reportes de Allkpop, Soompi y medios surcoreanos, la segunda jornada del 25 de diciembre contará con Jisoo de BLACKPINK, Woonhak de BOYNEXTDOOR y Shinyu de TWS en la conducción, cerrando dos noches pensadas para reunir a distintas generaciones ligadas a Inkigayo."
+        ],
+        bodyLists: [
+            {
+                kicker: "30.º aniversario · 24 y 25 de diciembre en KINTEX",
+                title: "Claves de IVE y An Yu-jin en el 2026 SBS Gayo Daejeon 30th",
+                note: "Primera edición de dos días en la historia del festival · Concepto conmemorativo \"Inkigayo All-Stars\".",
+                afterParagraph: 2,
+                items: [
+                    { rank: "MC DÍA 1", label: "An Yu-jin (IVE) · Yeonjun (TXT) · Sungchan (RIIZE)", detail: "Conducción de Nochebuena (24 de diciembre) y escenario especial colaborativo de apertura", highlight: true },
+                    { rank: "LIVE", label: "IVE (grupo completo)", detail: "Confirmado dentro del cartel oficial del 30.º aniversario en KINTEX, Ilsan", highlight: true },
+                    { rank: "MC DÍA 2", label: "Jisoo (BLACKPINK) · Woonhak (BOYNEXTDOOR) · Shinyu (TWS)", detail: "Trío anfitrión confirmado para la jornada de Navidad (25 de diciembre)" },
+                    { rank: "RÉCORD", label: "Quinto año consecutivo de An Yu-jin", detail: "Consolida su posición como una de las conductoras referentes de los festivales de fin de año" }
+                ]
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/p/DghVRcEBtlS/",
+                handle: "2026 SBS Gayo Daejeon 30th",
+                title: "Publicación oficial en Instagram · An Yu-jin (IVE)",
+                caption: "Consulta la publicación oficial en Instagram sobre la participación de An Yu-jin en el 2026 SBS Gayo Daejeon 30th."
+            }
+        ],
+        source: "Allkpop · Soompi · SBS · Kpopping · Diciembre 2026"
+    },
+    {
+        id: "news-ive-show-what-i-am-encore-tickets-2026",
+        title: "IVE activa la preventa DIVE para el encore \"SHOW WHAT I AM\" en el KSPO DOME con verificación en Berriz",
+        category: "Eventos",
+        date: "17 de diciembre de 2026",
+        isoDate: "2026-12-17",
+        isWeekly: true,
+        image: "img/ive-kspo-171226.jpg",
+        imageAlt: "Póster oficial de IVE WORLD TOUR SHOW WHAT I AM Encore en el KSPO DOME",
+        summary: "Tras abrir la preventa para DIVE Corea el 16 de diciembre y continuar el 17 con DIVE Global vía Melon Ticket y verificación en Berriz, IVE prepara tres noches de cierre en Seúl del 29 al 31 de enero de 2027.",
+        content: [
+            "Entre el 16 y el 17 de diciembre de 2026, Starship Entertainment puso en marcha la preventa exclusiva de entradas para el club de fans oficial DIVE correspondiente a \"IVE WORLD TOUR <SHOW WHAT I AM> ENCORE\", la residencia de tres noches con la que el grupo despedirá su segunda gira mundial en el KSPO DOME de Seúl.",
+            "Operada en exclusiva a través de Melon Ticket y Melon Ticket Global tras la verificación previa de membresía en la comunidad oficial de IVE en Berriz, la venta arrancó el 16 de diciembre de 8:00 p.m. a 11:59 p.m. KST para DIVE Corea, continúa el 17 de diciembre en el mismo horario para DIVE Global y dará paso a la venta general el 18 de diciembre desde las 8:00 p.m. KST.",
+            "Los conciertos están programados en el Parque Olímpico de Seúl para el viernes 29 de enero de 2027 a las 7:30 p.m., el sábado 30 de enero a las 6:00 p.m. y el domingo 31 de enero a las 4:00 p.m. KST, con localidades VIP (198,000 KRW, incluyendo acceso a la prueba de sonido) y General (154,000 KRW).",
+            "Según destacó News1, el regreso de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo al KSPO DOME llega alrededor de un año y tres meses después de haber inaugurado allí la gira, tras completar exitosas paradas en domos de Japón y arenas de Norteamérica."
+        ],
+        bodyLists: [
+            {
+                kicker: "KSPO DOME, Seúl · 29 al 31 de enero de 2027",
+                title: "Calendario oficial de entradas y funciones de \"SHOW WHAT I AM\" ENCORE",
+                note: "Venta exclusiva en Melon Ticket y Melon Ticket Global · Verificación de membresía DIVE a través de Berriz.",
+                afterParagraph: 2,
+                items: [
+                    { rank: "16 DIC", label: "Preventa DIVE Corea (8:00 p.m. - 11:59 p.m. KST)", detail: "Apertura exclusiva en Melon Ticket tras verificación oficial en Berriz", highlight: true },
+                    { rank: "17 DIC", label: "Preventa DIVE Global (8:00 p.m. - 11:59 p.m. KST)", detail: "Jornada dedicada a fans internacionales en Melon Ticket Global", highlight: true },
+                    { rank: "18 DIC", label: "Venta general (desde las 8:00 p.m. KST)", detail: "Localidades VIP (198,000 KRW con soundcheck) y General (154,000 KRW)" },
+                    { rank: "29-31 ENE", label: "Tres funciones en el KSPO DOME", detail: "Viernes 7:30 p.m., sábado 6:00 p.m. y domingo 4:00 p.m. KST" }
+                ]
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "berriz",
+                url: "https://berriz.in/IVE",
+                handle: "IVE · Comunidad Oficial en Berriz",
+                title: "Verificación DIVE y avisos oficiales · SHOW WHAT I AM ENCORE",
+                caption: "Consulta la comunidad oficial de IVE en Berriz para la verificación del club de fans DIVE y los avisos de la preventa de entradas.",
+                previewImage: "img/ive-kspo-171226.jpg"
+            }
+        ],
+        source: "News1 · Starship Entertainment · Melon Ticket · Berriz · Diciembre 2026"
+    },
+    {
+        id: "news-ive-on-renegade-dance-practice-behind-2026",
+        title: "IVE estrena \"[IVE ON] 'Renegade' DANCE PRACTICE BEHIND\" y muestra la preparación grupal de su coreografía",
+        category: "Lanzamientos",
+        date: "15 de diciembre de 2026",
+        isoDate: "2026-12-15",
+        isWeekly: true,
+        image: "img/news-ive-on-renegade-dance-practice-behind-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en la sala de ensayo durante el video detrás de cámaras de Renegade",
+        summary: "El canal oficial de YouTube de IVE publicó el detrás de cámaras de los ensayos de \"Renegade\", combinando precisión coreográfica de las seis integrantes con distendidos momentos entre pausas.",
+        content: [
+            "El 15 de diciembre de 2026, Starship Entertainment publicó en el canal oficial de YouTube de IVE el episodio \"[IVE ON] 'Renegade' DANCE PRACTICE BEHIND\", abriendo las puertas de la sala de ensayo para mostrar cómo el sexteto pulió la coreografía del sencillo colaborativo con PUBG.",
+            "A lo largo del detrás de cámaras, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo repasan formaciones, sincronización y transiciones clave de \"Renegade\", tema inaugural del proyecto musical estacional \"THE SQUAD\" que el grupo llevó recientemente por primera vez al escenario en Estambul.",
+            "Además del enfoque profesional durante cada toma frente al espejo, el video despertó conversación en medios como Xportsnews y comunidades de fans por la cercanía del equipo durante los descansos, incluido un divertido instante frente a la cámara en el que el parecido entre An Yu-jin y Jang Wonyoung sorprendió a DIVE.",
+            "El estreno audiovisual prolonga el buen momento de la colaboración con PUBG: BATTLEGROUNDS y PUBG MOBILE en la recta final de 2026, mientras el grupo prepara sus presentaciones televisivas de fin de año en Corea."
+        ],
+        videos: [
+            {
+                title: "[IVE ON] 'Renegade' DANCE PRACTICE BEHIND (Oficial)",
+                youtubeId: "Rd9AoOYTx8g"
+            }
+        ],
+        source: "Canal Oficial IVE · Starship Entertainment · Xportsnews · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-odd-nme-best-songs-2026",
+        title: "NME elige \"Odd (GAEUL Solo)\" de Gaeul entre las 50 mejores canciones de 2026",
+        category: "Premios",
+        date: "17 de diciembre de 2026",
+        isoDate: "2026-12-17",
+        isWeekly: false,
+        image: "img/news-gaeul-odd-performance-2026.jpg",
+        imageAlt: "Gaeul de IVE en el video oficial de presentación de Odd (GAEUL Solo)",
+        summary: "La revista británica NME incluyó el tema en solitario de Gaeul en su listado anual \"The 50 Best Songs of 2026\", elogiando su participación en la letra, su arreglo minimalista y su interpretación vocal.",
+        content: [
+            "El 17 de diciembre de 2026, medios surcoreanos como Chosun Ilbo, BreakNews y Top Star News destacaron la inclusión de \"Odd (GAEUL Solo)\" en la prestigiosa lista anual \"The 50 Best Songs of 2026\" publicada por la revista musical británica NME.",
+            "Perteneciente al segundo álbum de estudio de IVE, \"REVIVE+\", el tema marcó la primera participación directa de Gaeul en la escritura de letras y recibió elogios de la crítica internacional por su atmósfera serena y su mirada honesta sobre aceptar la imperfección humana como camino para crear algo valioso.",
+            "En su reseña, NME subrayó la combinación de guitarra acústica y sintetizadores minimalistas que sostienen una base sencilla pero emotiva, realzada por la voz etérea y envolvente de Gaeul. Tras su lanzamiento, la canción también ingresó en la parte alta del listado HOT100 de Melon y sumó millones de vistas con su video de presentación.",
+            "La distinción llega en una semana muy activa para Gaeul, quien el 16 de diciembre también compartió en su cuenta oficial de Instagram (@fallingin__fall) nuevas selfis invernales con sudadera marfil y falda a cuadros que fueron celebradas por News1 y por DIVE."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/fallingin__fall/",
+                handle: "@fallingin__fall",
+                title: "Instagram Oficial · Gaeul (IVE)",
+                caption: "Visita el perfil oficial de Gaeul para ver sus postales invernales de diciembre y celebrar el reconocimiento de NME a \"Odd\"."
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 GAEUL 가을 'Odd' PERFORMANCE VIDEO",
+                youtubeId: "3-l7rpY1Fp0"
+            },
+            {
+                title: "IVE - Odd (GAEUL Solo) · Audio Oficial",
+                youtubeId: "fD20adz6Pi8"
+            }
+        ],
+        source: "NME · Chosun Ilbo · BreakNews · Top Star News · News1 · Diciembre 2026"
+    },
+    {
+        id: "news-rei-winter-sunlight-instagram-2026",
+        title: "Rei comparte en Instagram selfis invernales bajo el sol con un emotivo mensaje de fin de año",
+        category: "Moda y Redes",
+        date: "16 de diciembre de 2026",
+        isoDate: "2026-12-16",
+        isWeekly: false,
+        image: "img/rei-insta-171226.jpg",
+        imageAlt: "Rei de IVE en retrato editorial reciente",
+        summary: "La integrante de IVE publicó el 16 de diciembre en @reinyourheart retratos de invierno con la frase en japonés \"La emoción de este año, dentro de este año :P\" y fotografías junto a Liz.",
+        content: [
+            "El 16 de diciembre de 2026, Rei actualizó su cuenta personal oficial de Instagram (@reinyourheart) con una serie de selfis en primer plano bañadas por la luz invernal, acompañadas por el mensaje en japonés \"今年のときめきは、今年のうちに :P\" (\"La emoción de este año, dentro de este año :P\").",
+            "Según reportó Top Star News, la artista posó cubriendo la cabeza con una capucha negra y una prenda exterior con detalle de peluche mientras protegía su rostro del sol con una mano, transmitiendo una atmósfera cálida y cercana rumbo al cierre de 2026.",
+            "La publicación también incluyó imágenes compartidas junto a su compañera Liz, reflejando la complicidad entre ambas integrantes en medio de la intensa recta final de diciembre tras el regreso de IVE desde Tokio.",
+            "Con esta actualización, Rei suma un nuevo momento destacado en redes antes de las galas televisivas de fin de año junto a An Yu-jin, Gaeul, Jang Wonyoung, Liz y Leeseo."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/p/DhAVvrGlAIU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+                handle: "@reinyourheart",
+                title: "Instagram Oficial · Rei (IVE)",
+                caption: "Visita el perfil oficial de Rei para ver sus selfis invernales bajo el sol y sus fotografías recientes junto a Liz."
+            }
+        ],
+        source: "Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-ive-dolby-atmos-looks-can-kill-2026",
+        title: "Dolby Laboratories destaca \"Looks Can Kill\" de IVE entre los lanzamientos K-Pop esenciales en Dolby Atmos",
+        category: "Lanzamientos",
+        date: "16 de diciembre de 2026",
+        isoDate: "2026-12-16",
+        isWeekly: false,
+        image: "img/news-ive-dolby-atmos-2026.jpg",
+        imageAlt: "An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo de IVE en escena oficial de Looks Can Kill",
+        summary: "Dolby Laboratories presentó el 16 de diciembre su selección de música K-Pop en Dolby Atmos del cuarto trimestre de 2026, resaltando la potencia espacial y vocal del sencillo de IVE.",
+        content: [
+            "El 16 de diciembre de 2026, Dolby Laboratories dio a conocer su selección oficial de temas K-Pop destacados en tecnología Dolby Atmos correspondientes al cuarto trimestre del año, ubicando a \"Looks Can Kill\" de IVE como una de las producciones sonoras más sobresalientes del periodo.",
+            "Publicado originalmente en octubre como tema principal del quinto EP homónimo del sexteto, el sencillo refuerza el concepto \"Girl Hero\" de IVE mediante un dance-pop electrónico de graves profundos, percusión enérgica y armonías electrónicas envolventes.",
+            "De acuerdo con los reportes de Newswire, BreakNews y Slist, la mezcla en audio espacial permite percibir con mayor definición tanto el peso de los bajos como los matices vocales de An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo en plataformas compatibles como Melon, Genie Music y Apple Music.",
+            "La mención cierra un año discográfico excepcional para IVE, en el que tanto el quinto EP \"Looks Can Kill\" (con participación lírica de Rei, Gaeul y Liz en sus pistas) como el álbum \"REVIVE+\" consolidaron su alcance musical en Corea y el extranjero."
+        ],
+        bodyLists: [
+            {
+                kicker: "Selección oficial · Cuarto trimestre de 2026",
+                title: "Lanzamientos K-Pop destacados en Dolby Atmos por Dolby Laboratories",
+                note: "Anuncio oficial del 16 de diciembre de 2026 · Disponible en Melon, Genie Music y Apple Music.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "IVE", label: "Looks Can Kill", detail: "Tema principal del 5.º EP de IVE, destacado por sus graves profundos y nitidez vocal espacial", highlight: true },
+                    { rank: "K-POP", label: "RESCENE - With · TWS - 내 이름을 불러줘", detail: "Producciones recientes incluidas en la curaduría del cuarto trimestre" },
+                    { rank: "K-POP", label: "TREASURE - SHOCK · RIIZE - Insomnia", detail: "Sencillos seleccionados en audio espacial Dolby Atmos" },
+                    { rank: "K-POP", label: "ILLIT - BREAK EVEN · NMIXX - Birthday Wish", detail: "Otras pistas destacadas dentro del listado oficial de fin de año" }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'Looks Can Kill' MV Oficial",
+                youtubeId: "rsNhWkC4neE"
+            }
+        ],
+        source: "Dolby Laboratories · Newswire · BreakNews · Slist · Diciembre 2026"
+    },
+    {
         id: "news-ive-papa-johns-5th-year-2026",
         title: "IVE renueva por quinto año consecutivo con Papa John's Korea y estrena el teaser de su campaña 2027",
         category: "Moda y Redes",
         date: "16 de diciembre de 2026",
         isoDate: "2026-12-16",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ive-papajohns-151226.jpg",
         imageAlt: "Las seis integrantes de IVE en retrato grupal oficial",
         summary: "Papa John's Korea anunció el 16 de diciembre la renovación de su contrato exclusivo con IVE por quinto año consecutivo, tras revelar el 15 de diciembre el teaser de su nuevo comercial de televisión para 2027.",
@@ -69,7 +278,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "16 de diciembre de 2026",
         isoDate: "2026-12-16",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/leeseo-popmart-151226.jpg",
         imageAlt: "Leeseo de IVE en retrato editorial luminoso",
         summary: "La integrante menor de IVE compartió el 16 de diciembre en Instagram fotografías rodeada de muñecos coleccionables durante su visita con Rei a la apertura de POP MART Gangnam.",
@@ -96,7 +305,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "15 de diciembre de 2026",
         isoDate: "2026-12-15",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/liz-gala-151226.jpg",
         imageAlt: "Liz de IVE en retrato elegante de gala tras bambalinas",
         summary: "La vocalista de IVE publicó la tarde del 15 de diciembre varias selfis frente a un fondo oscuro luciendo un vestido rojo intenso con hombros descubiertos, ondas largas y aretes colgantes.",
@@ -1403,8 +1612,8 @@ const diveNewsData = [
         date: "26 de octubre de 2026",
         isoDate: "2026-10-26",
         isWeekly: false,
-        image: "img/yujin.jpg",
-        imageAlt: "An Yu-jin en foto conceptual de Looks Can Kill",
+        image: "img/ive-lkc-concept.jpeg",
+        imageAlt: "Foto conceptual del grupo",
         summary: "El quinto mini álbum combina acción cinematográfica, proyecciones urbanas y temas destacados como \"Looks Can Kill\", \"Mirror Mirror\" y \"SNAKESKIN\".",
         content: [
             "El 26 de octubre de 2026, IVE estrenó su quinto EP titulado \"Looks Can Kill\", una producción de seis canciones que reafirma la ambición visual y sonora del sexteto con un concepto \"Girl Hero\" de alto contraste cromático, texturas metálicas y estética de acción cinematográfica.",
@@ -1438,8 +1647,8 @@ const diveNewsData = [
         date: "14 de septiembre de 2026",
         isoDate: "2026-09-14",
         isWeekly: false,
-        image: "img/leeseo.jpg",
-        imageAlt: "Leeseo en foto conceptual Challengers de REVIVE+",
+        image: "img/ive-revive-concept.jpg",
+        imageAlt: "Foto conceptual del grupo",
         summary: "El segundo álbum de estudio del grupo impulsó las listas digitales y cimentó el éxito que llevó a IVE al podio de premios de fin de año.",
         content: [
             "Publicado originalmente el 23 de febrero de 2026, el segundo álbum de estudio de IVE, \"REVIVE+\", marcó el rumbo sonoro de todo el año para el grupo, demostrando una madurez artística capaz de conquistar por igual a la crítica internacional y a las listas digitales de Corea.",

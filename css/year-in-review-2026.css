@@ -1,0 +1,917 @@
+/* Edición Especial: IVE 2026 Year in Review (DiVE Community Portal)
+   Estilos dedicados que extienden la identidad GQ x Vogue de css/ive-theme.css
+   sin modificar archivos públicos del portal hasta el estreno del 25 de diciembre */
+
+.yir-preview-ribbon {
+    background: linear-gradient(90deg, #1b1134 0%, #311245 50%, #10253a 100%);
+    color: #f4f2ff;
+    border-bottom: 1px solid rgba(92, 225, 230, 0.35);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    padding: 0.55rem 0;
+}
+
+.yir-preview-ribbon-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.yir-preview-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--color-cyan);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.yir-preview-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 10px var(--color-primary);
+}
+
+/* Hero Cover estilo anuario GQ x Vogue */
+.yir-hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 18% 22%, rgba(255, 46, 147, 0.28), transparent 42%),
+        radial-gradient(circle at 84% 18%, rgba(92, 225, 230, 0.24), transparent 40%),
+        radial-gradient(circle at 60% 88%, rgba(183, 139, 250, 0.26), transparent 46%),
+        linear-gradient(145deg, #090713 0%, #150e2b 52%, #0e1c30 100%);
+    color: #ffffff;
+    padding: 3.4rem 0 3.2rem;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.yir-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+    gap: 2.4rem;
+    align-items: center;
+}
+
+.yir-issue-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--color-cyan);
+    border: 1px solid rgba(92, 225, 230, 0.4);
+    background: rgba(92, 225, 230, 0.09);
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    margin-bottom: 1.15rem;
+}
+
+.yir-hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.55rem, 5.2vw, 4.35rem);
+    line-height: 1.02;
+    margin: 0 0 1.05rem;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+
+.yir-hero h1 em {
+    font-style: italic;
+    background: linear-gradient(95deg, #ff66b5 0%, #5ce1e6 55%, #d6b6ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.yir-hero-deck {
+    font-family: var(--font-editorial);
+    font-size: clamp(1.12rem, 1.6vw, 1.32rem);
+    line-height: 1.55;
+    color: #e2dff2;
+    max-width: 60ch;
+    margin: 0 0 1.6rem;
+}
+
+.yir-chapter-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.8rem;
+}
+
+.yir-chapter-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    transition: transform var(--transition), background var(--transition), border-color var(--transition);
+}
+
+.yir-chapter-pill:hover {
+    color: #ffffff;
+    background: rgba(255, 46, 147, 0.25);
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+.yir-hero-collage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+}
+
+.yir-collage-card {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: #120d24;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.36);
+}
+
+.yir-collage-card.is-wide {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+}
+
+.yir-collage-card:not(.is-wide) {
+    aspect-ratio: 4 / 3;
+}
+
+.yir-collage-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.yir-collage-card:hover img {
+    transform: scale(1.04);
+}
+
+.yir-collage-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0.55rem 0.75rem;
+    background: linear-gradient(180deg, transparent 0%, rgba(11, 9, 20, 0.88) 100%);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: #f4f3fa;
+    letter-spacing: 0.03em;
+}
+
+/* Banda de cifras del año */
+.yir-kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2.35rem;
+    padding-top: 1.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.yir-kpi-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.1rem;
+}
+
+.yir-kpi-value {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 2.8vw, 2.25rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-cyan);
+    margin-bottom: 0.25rem;
+}
+
+.yir-kpi-label {
+    font-size: 0.83rem;
+    color: #dad6ee;
+    line-height: 1.4;
+}
+
+/* Encabezados de capítulo */
+.yir-chapter-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.section-dark .yir-chapter-head {
+    border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.yir-chapter-num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--color-primary-text);
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+.section-dark .yir-chapter-num {
+    color: var(--color-cyan);
+}
+
+.yir-chapter-head h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+    line-height: 1.1;
+    margin: 0 0 0.4rem;
+}
+
+.yir-chapter-head p {
+    margin: 0;
+    color: var(--color-muted);
+    max-width: 66ch;
+}
+
+.section-dark .yir-chapter-head p {
+    color: #d6d1eb;
+}
+
+/* Filtros interactivos */
+.yir-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+}
+
+.yir-filter-btn {
+    appearance: none;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 0.5rem 0.95rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.yir-filter-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary-text);
+}
+
+.yir-filter-btn.active {
+    background: var(--color-dark);
+    color: #ffffff;
+    border-color: var(--color-dark);
+    box-shadow: var(--shadow-sm);
+}
+
+.section-dark .yir-filter-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.18);
+    color: #ece9f8;
+}
+
+.section-dark .yir-filter-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #ffffff;
+}
+
+/* Capítulo 01: Cronología Mes a Mes */
+.yir-timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.yir-month-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.3rem 1.35rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    position: relative;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.yir-month-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(255, 46, 147, 0.45);
+}
+
+.yir-month-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.yir-month-label {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-primary-text);
+}
+
+.yir-cat-badge {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: var(--color-surface-alt);
+    color: var(--color-dark-indigo);
+    font-weight: 700;
+}
+
+.yir-month-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.28rem;
+    line-height: 1.22;
+    margin: 0;
+    color: var(--color-text);
+}
+
+.yir-month-card p {
+    margin: 0;
+    font-size: 0.91rem;
+    color: var(--color-muted);
+    line-height: 1.55;
+}
+
+.yir-month-highlight {
+    margin-top: auto;
+    padding-top: 0.7rem;
+    border-top: 1px dashed var(--color-border);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--color-dark-steel);
+}
+
+/* Capítulo 02: Explorador de Eras Discográficas 2026 */
+.yir-era-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+    gap: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    align-items: start;
+}
+
+.yir-era-art {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #120d24;
+    aspect-ratio: 16 / 10;
+}
+
+.yir-era-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.yir-era-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.9rem 0 0;
+}
+
+.yir-era-pill {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    background: rgba(92, 225, 230, 0.14);
+    color: var(--color-cyan);
+    border: 1px solid rgba(92, 225, 230, 0.3);
+}
+
+.yir-era-copy h3 {
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+    margin: 0 0 0.55rem;
+    color: #ffffff;
+}
+
+.yir-era-copy p {
+    color: #dedaf0;
+    margin: 0 0 1.2rem;
+}
+
+.yir-track-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.yir-track-item {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-sm);
+    padding: 0.65rem 0.8rem;
+}
+
+.yir-track-item strong {
+    display: block;
+    font-size: 0.92rem;
+    color: #ffffff;
+}
+
+.yir-track-item span {
+    display: block;
+    font-size: 0.78rem;
+    color: #c5bee0;
+    margin-top: 0.18rem;
+}
+
+.yir-track-item.is-featured {
+    border-color: rgba(255, 46, 147, 0.55);
+    background: rgba(255, 46, 147, 0.12);
+}
+
+/* Capítulo 03: Pasaporte Mundial 2026 */
+.yir-tour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.yir-stop-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.15rem 1.2rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.yir-stop-date {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--color-primary-text);
+    font-weight: 700;
+}
+
+.yir-stop-city {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.yir-stop-venue {
+    font-size: 0.88rem;
+    color: var(--color-muted);
+    margin: 0;
+}
+
+.yir-stop-note {
+    margin-top: 0.35rem;
+    font-size: 0.82rem;
+    color: var(--color-dark-indigo);
+    background: var(--color-bg-lilac);
+    padding: 0.4rem 0.65rem;
+    border-radius: var(--radius-sm);
+}
+
+/* Capítulo 04: Seis Voces, Seis Solos, Seis Momentos */
+.yir-members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.yir-member-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.yir-member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.yir-member-photo {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #140f24;
+}
+
+.yir-member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.yir-member-solo-badge {
+    position: absolute;
+    left: 0.85rem;
+    bottom: 0.85rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    background: rgba(11, 9, 20, 0.86);
+    color: var(--color-cyan);
+    border: 1px solid rgba(92, 225, 230, 0.45);
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+}
+
+.yir-member-body {
+    padding: 1.25rem 1.3rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    flex: 1;
+}
+
+.yir-member-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.yir-member-head h3 {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    margin: 0;
+}
+
+.yir-member-handle {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--color-primary-text);
+}
+
+.yir-member-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    font-size: 0.89rem;
+    color: var(--color-muted);
+}
+
+.yir-member-list li strong {
+    color: var(--color-text);
+}
+
+/* Capítulo 05: Shows, Variedades, Curiosidades y Encuesta DIVE */
+.yir-fun-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.yir-fun-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.yir-fun-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.2rem 1.25rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.yir-fun-award {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-primary-text);
+    background: rgba(255, 46, 147, 0.1);
+    padding: 0.22rem 0.55rem;
+    border-radius: 999px;
+    margin-bottom: 0.55rem;
+}
+
+.yir-fun-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.22rem;
+    margin: 0 0 0.45rem;
+    line-height: 1.22;
+}
+
+.yir-fun-card p {
+    margin: 0;
+    font-size: 0.89rem;
+    color: var(--color-muted);
+    line-height: 1.55;
+}
+
+/* Encuesta interactiva DIVE 2026 */
+.yir-poll-box {
+    background: linear-gradient(155deg, #120d26 0%, #1c1238 60%, #112238 100%);
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 1.65rem;
+    border: 1px solid rgba(92, 225, 230, 0.35);
+    box-shadow: var(--shadow-md);
+}
+
+.yir-poll-box h3 {
+    font-family: var(--font-display);
+    font-size: 1.55rem;
+    margin: 0.35rem 0 0.5rem;
+    color: #ffffff;
+}
+
+.yir-poll-box > p {
+    font-size: 0.9rem;
+    color: #d6d1eb;
+    margin: 0 0 1.2rem;
+}
+
+.yir-poll-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.yir-poll-option {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-sm);
+    padding: 0.78rem 0.95rem;
+    color: #ffffff;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    transition: border-color var(--transition), transform var(--transition);
+}
+
+.yir-poll-option:hover {
+    border-color: var(--color-cyan);
+    transform: translateX(2px);
+}
+
+.yir-poll-option.is-picked {
+    border-color: var(--color-primary);
+    background: rgba(255, 46, 147, 0.18);
+}
+
+.yir-poll-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(255, 46, 147, 0.36), rgba(92, 225, 230, 0.25));
+    width: 0%;
+    transition: width 0.45s ease;
+    pointer-events: none;
+}
+
+.yir-poll-row {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.yir-poll-pct {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--color-cyan);
+    font-weight: 700;
+}
+
+.yir-poll-status {
+    margin-top: 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: #c8c1e3;
+}
+
+/* Capítulo 06: Videoteca 2026 */
+.yir-video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.yir-video-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.yir-video-host {
+    aspect-ratio: 16 / 9;
+    background: #080611;
+    position: relative;
+}
+
+.yir-video-facade {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    padding: 0;
+    background: #080611;
+    cursor: pointer;
+    display: block;
+}
+
+.yir-video-facade img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
+    transition: opacity var(--transition), transform 0.35s ease;
+}
+
+.yir-video-facade:hover img {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.yir-video-host iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.yir-video-info {
+    padding: 0.95rem 1.05rem;
+}
+
+.yir-video-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--color-cyan);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.yir-video-info h3 {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    margin: 0.25rem 0 0.25rem;
+    color: #ffffff;
+}
+
+.yir-video-info p {
+    margin: 0;
+    font-size: 0.83rem;
+    color: #cbc6e2;
+}
+
+/* Carta editorial de cierre navideño */
+.yir-closing-letter {
+    background: linear-gradient(135deg, #ffffff 0%, #f5f1fc 55%, #eaf7fc 100%);
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+    padding: 2.2rem 2.4rem;
+    box-shadow: var(--shadow-md);
+}
+
+.yir-closing-letter h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    margin: 0.3rem 0 1rem;
+}
+
+.yir-closing-letter p {
+    font-family: var(--font-editorial);
+    font-size: 1.14rem;
+    line-height: 1.72;
+    color: #27213a;
+    margin: 0 0 1rem;
+}
+
+.yir-roadmap-2027 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.yir-roadmap-item {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 1rem;
+}
+
+.yir-roadmap-item span {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--color-primary-text);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.yir-roadmap-item strong {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--color-text);
+}
+
+/* Responsividad */
+@media (max-width: 980px) {
+    .yir-hero-grid,
+    .yir-era-panel,
+    .yir-fun-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .yir-kpi-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .yir-timeline-grid,
+    .yir-tour-grid,
+    .yir-members-grid,
+    .yir-video-grid,
+    .yir-roadmap-2027 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .yir-hero {
+        padding: 2.3rem 0 2.4rem;
+    }
+
+    .yir-kpi-strip,
+    .yir-timeline-grid,
+    .yir-tour-grid,
+    .yir-members-grid,
+    .yir-fun-cards,
+    .yir-track-grid,
+    .yir-video-grid,
+    .yir-roadmap-2027 {
+        grid-template-columns: 1fr;
+    }
+
+    .yir-closing-letter {
+        padding: 1.5rem 1.35rem;
+    }
+}

@@ -61,4 +61,31 @@ document.addEventListener("DOMContentLoaded", () => {
             siteHeader.classList.remove("is-hidden");
         });
     }
+
+    // Carga diferida real para iframes de terceros (evita cookies y JS innecesarios en el primer pintado)
+    const deferredIframes = document.querySelectorAll("iframe[data-src]");
+    if (deferredIframes.length > 0) {
+        const loadIframe = (frame) => {
+            const targetSrc = frame.getAttribute("data-src");
+            if (targetSrc) {
+                frame.setAttribute("src", targetSrc);
+                frame.removeAttribute("data-src");
+            }
+        };
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        loadIframe(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: "250px 0px" });
+
+            deferredIframes.forEach((frame) => observer.observe(frame));
+        } else {
+            deferredIframes.forEach(loadIframe);
+        }
+    }
 });

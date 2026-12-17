@@ -1708,7 +1708,7 @@ document.addEventListener("DOMContentLoaded", () => {
         card.className = "news-card gq-news-card";
         card.innerHTML = `
             <a href="${href}" class="news-photo-wrap" aria-label="Leer artículo: ${item.title}">
-                <img src="${item.image}" alt="${item.imageAlt}"${eagerImage ? "" : " loading=\"lazy\""} decoding="async">
+                <img src="${item.image}" alt="${item.imageAlt}" width="640" height="360"${eagerImage ? "" : " loading=\"lazy\""} decoding="async">
                 ${showBadge && item.isWeekly ? "<span class=\"news-week-pill\">Esta semana</span>" : ""}
             </a>
             <div class="news-body">
@@ -2110,7 +2110,7 @@ document.addEventListener("DOMContentLoaded", () => {
         coverStoryContainer.innerHTML = `
             <article class="gq-cover-story">
                 <a href="${coverHref}" class="gq-cover-photo" aria-label="Leer historia de portada: ${cover.title}">
-                    <img src="${cover.image}" alt="${cover.imageAlt}" fetchpriority="high" decoding="async">
+                    <img src="${cover.image}" alt="${cover.imageAlt}" width="1280" height="720" fetchpriority="high" decoding="async">
                     <span class="gq-cover-badge">Portada · ${cover.category}</span>
                 </a>
                 <div class="gq-cover-copy">
@@ -2142,7 +2142,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <h3><a href="${href}" class="news-title-link">${entry.title}</a></h3>
                         </div>
                         <a href="${href}" class="gq-latest-thumb" aria-label="Leer: ${entry.title}">
-                            <img src="${entry.image}" alt="${entry.imageAlt}" loading="lazy" decoding="async">
+                            <img src="${entry.image}" alt="${entry.imageAlt}" width="96" height="72" loading="lazy" decoding="async">
                         </a>
                     </article>
                 `;
@@ -2173,7 +2173,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
             picked.forEach((item) => {
-                weeklyContainer.appendChild(buildNewsCard(item, false, true));
+                weeklyContainer.appendChild(buildNewsCard(item, false, false));
             });
         } else {
             const weeklyItems = diveNewsData.filter((item) => item.isWeekly);

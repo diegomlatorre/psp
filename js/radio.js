@@ -1,4 +1,4 @@
-// Radio IVE (DiVE FM) - Reproductor embebido oficial de YouTube con accesos de referencia a Spotify y Apple Music
+// Radio IVE (DiVE FM) - Reproductor embebido oficial de YouTube con fachada ligera (click-to-load)
 const iveRadioStations = [
     {
         title: "Renegade (THE SQUAD)",
@@ -58,27 +58,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const isFileProtocol = window.location.protocol === "file:";
     let activeIndex = 0;
 
-    const renderPlayer = (station) => {
-        const embedUrl = `https://www.youtube-nocookie.com/embed/${station.youtubeId}?rel=0`;
-        const maxResThumb = `https://i.ytimg.com/vi/${station.youtubeId}/maxresdefault.jpg`;
-        const fallbackThumb = `https://i.ytimg.com/vi/${station.youtubeId}/hqdefault.jpg`;
-
-        if (isFileProtocol) {
-            embedHostEl.innerHTML = `
-                <a href="${station.youtubeUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback radio-yt-preview" aria-label="Reproducir ${station.title} en YouTube">
-                    <img src="${maxResThumb}" alt="${station.title} - IVE" onerror="this.onerror=null;this.src='${fallbackThumb}';">
-                    <span class="news-video-play-btn" aria-hidden="true">
-                        <svg viewBox="0 0 68 48" width="68" height="48">
-                            <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
-                            <path d="M45 24 27 14v20" fill="#ffffff"></path>
-                        </svg>
-                    </span>
-                    <span class="news-video-badge">Reproducir en YouTube ↗</span>
-                </a>
-            `;
-            return;
-        }
-
+    const mountLiveIframe = (station, autoplay) => {
+        const embedUrl = `https://www.youtube-nocookie.com/embed/${station.youtubeId}?rel=0${autoplay ? "&autoplay=1" : ""}`;
         embedHostEl.innerHTML = `
             <div class="news-video-frame radio-yt-embed">
                 <iframe
@@ -94,27 +75,75 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
     };
 
+    const renderPlayer = (station, autoMountIframe) => {
+        const maxResThumb = `https://i.ytimg.com/vi/${station.youtubeId}/hqdefault.jpg`;
+
+        if (isFileProtocol) {
+            embedHostEl.innerHTML = `
+                <a href="${station.youtubeUrl}" target="_blank" rel="noopener noreferrer" class="news-video-frame news-video-fallback radio-yt-preview" aria-label="Reproducir ${station.title} en YouTube">
+                    <img src="${maxResThumb}" alt="${station.title} - IVE" width="480" height="360" loading="lazy" decoding="async">
+                    <span class="news-video-play-btn" aria-hidden="true">
+                        <svg viewBox="0 0 68 48" width="68" height="48">
+                            <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
+                            <path d="M45 24 27 14v20" fill="#ffffff"></path>
+                        </svg>
+                    </span>
+                    <span class="news-video-badge">Reproducir en YouTube ↗</span>
+                </a>
+            `;
+            return;
+        }
+
+        if (autoMountIframe) {
+            mountLiveIframe(station, true);
+            return;
+        }
+
+        // Fachada ligera: evita cargar 800 KB de JS y cookies de YouTube hasta que el usuario pulse Play
+        embedHostEl.innerHTML = `
+            <button type="button" class="news-video-frame news-video-fallback radio-yt-preview radio-yt-facade-btn" aria-label="Reproducir ${station.title} de IVE en el reproductor de YouTube">
+                <img src="${maxResThumb}" alt="Miniatura oficial de ${station.title} - IVE" width="480" height="360" loading="lazy" decoding="async">
+                <span class="news-video-play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 68 48" width="68" height="48">
+                        <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#ff0033"></path>
+                        <path d="M45 24 27 14v20" fill="#ffffff"></path>
+                    </svg>
+                </span>
+                <span class="news-video-badge">Tocar para reproducir en YouTube</span>
+            </button>
+        `;
+
+        const facadeBtn = embedHostEl.querySelector(".radio-yt-facade-btn");
+        if (facadeBtn) {
+            facadeBtn.addEventListener("click", () => {
+                mountLiveIframe(station, true);
+            });
+        }
+    };
+
     const renderStationList = () => {
         playlistEl.innerHTML = "";
         iveRadioStations.forEach((station, idx) => {
+            const isActive = idx === activeIndex;
             const li = document.createElement("li");
-            li.className = "radio-track-item" + (idx === activeIndex ? " active" : "");
-            li.setAttribute("data-station-index", String(idx));
+            li.className = "radio-track-item" + (isActive ? " active" : "");
             li.innerHTML = `
-                <div>
-                    <strong>${idx + 1}. ${station.title}</strong>
-                    <small>${station.subtitle}</small>
-                </div>
-                <span class="station-tag">${station.tag}</span>
+                <button type="button" class="radio-track-btn" data-station-index="${idx}" aria-pressed="${String(isActive)}">
+                    <span>
+                        <strong>${idx + 1}. ${station.title}</strong>
+                        <small>${station.subtitle}</small>
+                    </span>
+                    <span class="station-tag">${station.tag}</span>
+                </button>
             `;
             playlistEl.appendChild(li);
         });
     };
 
-    const selectStation = (index) => {
+    const selectStation = (index, autoMountIframe) => {
         activeIndex = index;
         const station = iveRadioStations[activeIndex];
-        renderPlayer(station);
+        renderPlayer(station, autoMountIframe);
 
         if (statusTextEl) {
             statusTextEl.textContent = "EN EL AIRE · " + station.title;
@@ -130,15 +159,15 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     playlistEl.addEventListener("click", (event) => {
-        const item = event.target.closest(".radio-track-item");
-        if (!item) {
+        const btn = event.target.closest("button[data-station-index]");
+        if (!btn) {
             return;
         }
-        const idx = Number(item.getAttribute("data-station-index"));
+        const idx = Number(btn.getAttribute("data-station-index"));
         if (!Number.isNaN(idx)) {
-            selectStation(idx);
+            selectStation(idx, true);
         }
     });
 
-    selectStation(0);
+    selectStation(0, false);
 });

@@ -115,18 +115,16 @@ document.addEventListener("DOMContentLoaded", () => {
         const card = document.createElement("article");
         card.className = "roster-card";
         card.setAttribute("data-member-card", member.id);
-        card.setAttribute("tabindex", "0");
-        card.setAttribute("role", "button");
-        card.setAttribute("aria-label", `Abrir perfil completo de ${member.name}`);
+        const profileHref = `members.html#${member.id}`;
         const igUrl = `https://www.instagram.com/${member.instagram}/`;
         const primaryRole = member.role.split("·")[0].trim();
         card.innerHTML = `
-            <div class="roster-photo-wrap">
-                <img src="${member.photo}" alt="Retrato de ${member.name} en los MMA 2026" loading="lazy" decoding="async">
-            </div>
+            <a href="${profileHref}" class="roster-photo-wrap" aria-label="Abrir perfil completo de ${member.name}">
+                <img src="${member.photo}" alt="Retrato de ${member.name} en los MMA 2026" width="400" height="600" loading="lazy" decoding="async">
+            </a>
             <div class="roster-body">
                 <span class="roster-role">${primaryRole}</span>
-                <h3>${member.name} <span class="roster-hangul">${member.hangul}</span></h3>
+                <h3><a href="${profileHref}" class="roster-name-link">${member.name} <span class="roster-hangul">${member.hangul}</span></a></h3>
                 <a href="${igUrl}" target="_blank" rel="noopener noreferrer" class="roster-ig-link">@${member.instagram} ↗</a>
             </div>
         `;
@@ -138,9 +136,6 @@ document.addEventListener("DOMContentLoaded", () => {
         card.className = "member-card";
         card.id = member.id;
         card.setAttribute("data-member-card", member.id);
-        card.setAttribute("tabindex", "0");
-        card.setAttribute("role", "button");
-        card.setAttribute("aria-label", `Abrir perfil completo e Instagram de ${member.name}`);
         const igUrl = `https://www.instagram.com/${member.instagram}/`;
         const momentsHtml = member.iconicMoments
             .map((moment) => `<li>${moment}</li>`)
@@ -148,7 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         card.innerHTML = `
             <div class="member-photo-wrap">
-                <img src="${member.photo}" alt="Fotografía oficial de ${member.name}" loading="lazy" decoding="async">
+                <img src="${member.photo}" alt="Fotografía oficial de ${member.name}" width="400" height="600" loading="lazy" decoding="async">
                 <span class="member-role-badge">${member.role}</span>
             </div>
             <div class="member-body">

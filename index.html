@@ -5,10 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DiVE Community Portal - Edición Digital IVE</title>
+    <meta name="description" content="Portal editorial y comunitario de IVE (DiVE Community Portal): noticias verificadas diarias, perfiles MMA 2026 con Instagram oficial, Radio IVE en YouTube, estadísticas, discografía y foro DIVE.">
+    <meta property="og:title" content="DiVE Community Portal - Edición Digital IVE">
+    <meta property="og:description" content="Noticias diarias de IVE, perfiles interactivos, Radio IVE en YouTube, discografía completa y foro comunitario DIVE.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/news-renegade-mv-2026.jpg">
     <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="preload" as="image" href="img/news-renegade-mv-2026.jpg" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;0,800;1,600&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/ive-theme.css">
 </head>
@@ -16,7 +24,7 @@
     <header class="site-header">
         <div class="container header-bar">
             <a class="brand" href="index.html">
-                <img class="brand-logo" src="img/logo.png" alt="Logo DiVE Community Portal">
+                <img class="brand-logo" src="img/logo.png" alt="Logo DiVE Community Portal" width="61" height="46" decoding="async">
                 <span class="brand-text">
                     <span class="brand-title">DiVE Community Portal</span>
                     <span class="brand-subtitle">Looks Can Kill Edition · IVE</span>
@@ -146,9 +154,9 @@
                     <div class="ig-embed-card multimedia-ig-card" id="iveInstagramSection">
                         <div class="ig-profile-bar">
                             <div class="ig-profile-identity">
-                                <img src="img/logo.png" alt="Avatar IVE Official" class="ig-avatar">
+                                <img src="img/logo.png" alt="Avatar IVE Official" class="ig-avatar" width="44" height="44" loading="lazy" decoding="async">
                                 <div>
-                                    <strong>@ivestarship <span class="ig-verified" title="Perfil Oficial">✓</span></strong>
+                                    <strong>@ivestarship <span class="ig-verified" title="Perfil Oficial" aria-label="Perfil oficial verificado">✓</span></strong>
                                     <small>IVE OFFICIAL · Starship Entertainment</small>
                                 </div>
                             </div>
@@ -157,7 +165,8 @@
 
                         <div class="ig-iframe-wrap multimedia-ig-iframe">
                             <iframe
-                                src="https://www.instagram.com/ivestarship/embed"
+                                data-src="https://www.instagram.com/ivestarship/embed"
+                                src="about:blank"
                                 title="Visualizador oficial de Instagram de @ivestarship"
                                 loading="lazy"
                                 referrerpolicy="no-referrer-when-downgrade">
@@ -218,9 +227,9 @@
         </div>
     </footer>
 
-    <script src="js/app.js"></script>
-    <script src="js/news.js"></script>
-    <script src="js/members.js"></script>
-    <script src="js/radio.js"></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/news.js" defer></script>
+    <script src="js/members.js" defer></script>
+    <script src="js/radio.js" defer></script>
 </body>
 </html>

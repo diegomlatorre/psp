@@ -13,6 +13,7 @@
     --color-dark-indigo: #17102c;
     --color-dark-steel: #101d30;
     --color-primary: #ff2e93;
+    --color-primary-text: #c21468;
     --color-primary-hover: #d81b76;
     --color-cyan: #5ce1e6;
     --color-lilac: #b78bfa;
@@ -71,13 +72,13 @@ img {
 }
 
 a {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     text-decoration: none;
     transition: color var(--transition);
 }
 
 a:hover {
-    color: var(--color-primary-hover);
+    color: #9e0f53;
 }
 
 .container {
@@ -198,13 +199,13 @@ a:hover {
 }
 
 .main-nav a.nav-forum-btn {
-    background: linear-gradient(135deg, var(--color-primary), #b026ff);
+    background: linear-gradient(135deg, var(--color-primary-text), #7c1ed9);
     color: #ffffff;
     box-shadow: var(--shadow-neon);
 }
 
 .main-nav a.nav-forum-btn:hover {
-    background: linear-gradient(135deg, var(--color-primary-hover), var(--color-primary));
+    background: linear-gradient(135deg, #a51057, #6816ba);
     color: #ffffff;
 }
 
@@ -247,14 +248,14 @@ a:hover {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--color-primary), #a424ff);
+    background: linear-gradient(135deg, var(--color-primary-text), #7c1ed9);
     color: #ffffff;
     box-shadow: var(--shadow-neon);
 }
 
 .btn-primary:hover {
     color: #ffffff;
-    background: linear-gradient(135deg, var(--color-primary-hover), #8b1be0);
+    background: linear-gradient(135deg, #a51057, #6816ba);
 }
 
 .btn-accent {
@@ -603,7 +604,7 @@ main {
 
 .member-hangul {
     font-size: 0.84rem;
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     font-weight: 700;
 }
 
@@ -933,16 +934,41 @@ main {
 }
 
 .radio-track-item {
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.radio-track-btn {
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
     padding: 0.75rem 0.9rem;
-    border-radius: var(--radius-sm);
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: transparent;
+    border: 0;
+    color: inherit;
+    text-align: left;
     cursor: pointer;
-    transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    font: inherit;
+}
+
+.radio-track-btn:focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: -2px;
+    border-radius: var(--radius-sm);
+}
+
+.radio-yt-facade-btn {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    text-align: left;
 }
 
 .radio-track-item:hover {
@@ -1390,6 +1416,26 @@ main {
     align-items: start;
 }
 
+#weeklyNewsGrid {
+    min-height: 430px;
+}
+
+#weeklyNewsGrid .news-photo-wrap {
+    aspect-ratio: 16 / 9;
+    background: #0b0914;
+}
+
+#weeklyNewsGrid .news-photo-wrap img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.radio-yt-frame {
+    aspect-ratio: 16 / 9;
+    min-height: 220px;
+}
+
 .news-masonry-col {
     display: flex;
     flex-direction: column;
@@ -1437,7 +1483,7 @@ main {
     position: absolute;
     right: 0.75rem;
     top: 0.75rem;
-    background: var(--color-primary);
+    background: var(--color-primary-text);
     color: #ffffff;
     padding: 0.2rem 0.58rem;
     border-radius: 2px;
@@ -1472,7 +1518,7 @@ main {
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--color-primary);
+    color: var(--color-primary-text);
 }
 
 .news-date {
@@ -2622,6 +2668,14 @@ main {
     align-items: start;
 }
 
+.gq-cover-column {
+    min-height: 540px;
+}
+
+.gq-latest-list {
+    min-height: 440px;
+}
+
 .gq-cover-story {
     display: flex;
     flex-direction: column;
@@ -2631,6 +2685,7 @@ main {
 .gq-cover-photo {
     position: relative;
     display: block;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 2px;
     background: #0b0914;
@@ -2639,7 +2694,8 @@ main {
 
 .gq-cover-photo img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
     display: block;
     transition: transform 0.55s ease;
 }
@@ -2819,6 +2875,7 @@ main {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 1.15rem;
+    min-height: 310px;
 }
 
 .roster-card {
@@ -2842,17 +2899,28 @@ main {
 }
 
 .roster-photo-wrap {
+    display: block;
+    aspect-ratio: 3 / 4;
     overflow: hidden;
     background: var(--color-dark);
 }
 
 .roster-photo-wrap img {
     width: 100%;
-    aspect-ratio: 3 / 4;
+    height: 100%;
     object-fit: cover;
     object-position: center 14%;
     display: block;
     transition: transform 0.45s ease;
+}
+
+.roster-name-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.roster-name-link:hover {
+    color: var(--color-primary-text);
 }
 
 .roster-card:hover .roster-photo-wrap img {
@@ -2873,7 +2941,7 @@ main {
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--color-primary);
+    color: var(--color-primary-text);
 }
 
 .roster-body h3 {
@@ -3196,7 +3264,7 @@ main {
 }
 
 .chart-rank-num-kr {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
 }
 
 .chart-rank-main {
@@ -3234,8 +3302,8 @@ main {
     text-transform: uppercase;
     letter-spacing: 0.06em;
     background: #fff0f7;
-    color: var(--color-primary);
-    border: 1px solid rgba(255, 46, 147, 0.35);
+    color: var(--color-primary-text);
+    border: 1px solid rgba(194, 20, 104, 0.35);
     padding: 0.14rem 0.45rem;
     border-radius: 2px;
 }

@@ -26,12 +26,115 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-complex-stardust-revive-2026",
+        title: "Complex y Stardust destacan \"REVIVE+\" y \"BANG BANG\" de IVE entre lo mejor del K-Pop en 2026",
+        category: "Premios",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: true,
+        image: "img/news-ive-complex-stardust-revive-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en el videoclip oficial de BANG BANG",
+        summary: "La revista estadounidense Complex incluyó el segundo álbum de estudio \"REVIVE+\" en su lista de los 20 mejores discos de K-Pop de 2026, mientras Stardust seleccionó el sencillo \"BANG BANG\" entre las 26 mejores canciones del año.",
+        content: [
+            "Entre el 17 y el 18 de diciembre de 2026, medios surcoreanos como Chosun Ilbo, Top Star News, Maeil Business Newspaper y KoreaDaily destacaron la doble presencia de IVE en las listas de fin de año publicadas por las revistas estadounidenses Complex y Stardust.",
+            "Complex incluyó el segundo álbum de estudio del sexteto, \"REVIVE+\", dentro de su selección \"The 20 Best K-Pop Albums of 2026\", subrayando que el proyecto coloca a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo al frente de manera simultánea. La crítica elogió de forma especial la potencia vocal de An Yu-jin en \"BLACKHOLE\", el rap incisivo de Rei en \"BANG BANG\" y la evolución de la autoconfianza característica de IVE hacia un mensaje abierto e inclusivo.",
+            "En paralelo, Stardust eligió el tema principal \"BANG BANG\" dentro de su conteo \"The 26 Best K-Pop Songs of 2026\", resaltando su audaz cruce entre EDM de alta energía y una introducción con tintes de western swing que pasa de la calma inicial a un estribillo explosivo.",
+            "Estos reconocimientos se suman a las selecciones recientes de Billboard (con \"REVIVE+\" entre los 25 mejores álbumes de K-Pop del año y la gira \"SHOW WHAT I AM\" en el Top 10 de recaudación) y de NME con el tema en solitario \"Odd\" de Gaeul, coronando un 2026 en el que IVE logró un Perfect All-Kill, ocho victorias en programas musicales con \"BANG BANG\" y premios Daesang en ceremonias como los Melon Music Awards."
+        ],
+        bodyLists: [
+            {
+                kicker: "Balance crítico internacional · Diciembre 2026",
+                title: "Reconocimientos recientes de IVE en listados de fin de año",
+                note: "Cobertura de prensa especializada publicada entre el 17 y el 18 de diciembre de 2026.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "COMPLEX", label: "\"REVIVE+\" en The 20 Best K-Pop Albums of 2026", detail: "Destacó el protagonismo coral de las seis integrantes, la voz de An Yu-jin en \"BLACKHOLE\" y el rap de Rei en \"BANG BANG\"", highlight: true },
+                    { rank: "STARDUST", label: "\"BANG BANG\" en The 26 Best K-Pop Songs of 2026", detail: "Elogió la mezcla de EDM intenso con introducción de western swing", highlight: true },
+                    { rank: "BILLBOARD", label: "\"REVIVE+\" (#9 Staff Picks) y Gira \"SHOW WHAT I AM\" (#10 Boxscore)", detail: "Doble reconocimiento en las listas editoriales y de recaudación en vivo de 2026" },
+                    { rank: "NME", label: "\"Odd (GAEUL Solo)\" en The 50 Best Songs of 2026", detail: "Mención británica al tema en solitario escrito e interpretado por Gaeul" }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'BANG BANG' MV Oficial",
+                youtubeId: "9qkpcLK422o"
+            },
+            {
+                title: "IVE 아이브 'BANG BANG' PERFORMANCE VIDEO",
+                youtubeId: "FuPur09V9c8"
+            }
+        ],
+        source: "Complex · Stardust · Chosun Ilbo · Top Star News · Maeil Business Newspaper · Diciembre 2026"
+    },
+    {
+        id: "news-liz-rei-instagram-story-idols-table-2026",
+        title: "Liz y Rei muestran su química en Instagram mientras Rei brilla en \"IDOL'S TABLE\" de Mnet Plus",
+        category: "Moda y Redes",
+        date: "17 de diciembre de 2026",
+        isoDate: "2026-12-17",
+        isWeekly: true,
+        image: "img/dive-day-2026-liz.jpg",
+        imageAlt: "Liz de IVE en retrato editorial reciente",
+        summary: "El 17 de diciembre Liz compartió en sus historias de Instagram una publicación de Rei con la divertida frase \"Ella que me robó mi color..\", en una semana en que Rei también destacó en el episodio 11 de \"IDOL'S TABLE\".",
+        content: [
+            "El 17 de diciembre de 2026, Liz (@liz.yeyo) despertó sonrisas entre DIVE al citar en sus historias de Instagram una publicación de su compañera Rei (@reinyourheart) acompañada por la frase \"나의 색을 뺏어가버린 그녀..\" (\"Ella que me robó mi color..\").",
+            "Según reportó FanPlus, la fotografía tras bambalinas reúne a Liz con un estilismo all-black de aire sereno junto a Rei lanzando un guiño a cámara, reflejando la cercanía y el humor espontáneo que ambas integrantes suelen compartir dentro y fuera del escenario.",
+            "La interacción llegó en una semana muy activa para Rei, quien también protagonizó titulares en Chosun Ilbo, BreakNews y Top Star News entre el 15 y el 17 de diciembre tras participar en el episodio 11 del programa original de Mnet Plus \"IDOL'S TABLE\", dedicado en esta entrega a la temática \"Healthy Food\".",
+            "Durante la emisión, Rei lució un estilo deportivo, se comparó con el pastel de arroz (tteok) por sus mejillas suaves y su capacidad de adaptarse a distintos sabores, compartió su rutina de ejercicio casi diario y confesó que su plato reconfortante favorito para los días libres de dieta es el mala rosé tteokbokki, además de mencionar la ensalada butashabu y el udon."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/liz.yeyo/",
+                handle: "@liz.yeyo",
+                title: "Instagram Oficial · Liz (IVE)",
+                caption: "Visita la cuenta oficial de Liz para seguir sus historias, selfis y momentos recientes junto a sus compañeras."
+            },
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/reinyourheart/",
+                handle: "@reinyourheart",
+                title: "Instagram Oficial · Rei (IVE)",
+                caption: "Visita el perfil oficial de Rei para ver sus publicaciones junto a Liz y sus novedades de diciembre."
+            }
+        ],
+        source: "FanPlus · Chosun Ilbo · BreakNews · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-leeseo-white-fur-holiday-instagram-2026",
+        title: "Leeseo cautiva a la prensa de moda en Corea y Japón con su look navideño de peluche blanco en Instagram",
+        category: "Moda y Redes",
+        date: "17 de diciembre de 2026",
+        isoDate: "2026-12-17",
+        isWeekly: true,
+        image: "img/dive-day-2026-leeseo.jpg",
+        imageAlt: "Leeseo de IVE en retrato editorial reciente",
+        summary: "Medios de Corea y Japón como Modelpress, Kstarfashion y Top Star News destacaron esta semana la galería de Leeseo junto al árbol de Navidad luciendo una chaqueta corta de peluche blanco y falda a cuadros.",
+        content: [
+            "Entre el 16 y el 18 de diciembre de 2026, publicaciones especializadas de Corea del Sur y Japón como Modelpress (mdpr.jp), Kstarfashion y Top Star News pusieron el foco en el estilismo invernal que Leeseo compartió en su cuenta oficial de Instagram (@eeseooes) frente a un árbol de Navidad.",
+            "En la serie de fotografías publicadas originalmente el 13 de diciembre, la integrante menor de IVE luce una chaqueta corta con capucha de textura rizada en blanco nieve, equipada con cierres metálicos tipo toggle y cordones con pompones que refuerzan una estética festiva y acogedora.",
+            "Leeseo completó el conjunto con una minifalda a cuadros en tonos verde y negro y botas negras altas, logrando un contraste equilibrado entre dulzura juvenil y elegancia invernal que generó elogios tanto entre aficionados de la moda como entre seguidores de todo Asia.",
+            "Con esta repercusión editorial, Leeseo consolida una semana de fuerte presencia en redes sociales tras combinar sus retratos navideños junto al árbol con su reciente visita a la tienda insignia POP MART Gangnam junto a Rei."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/eeseooes/",
+                handle: "@eeseooes",
+                title: "Instagram Oficial · Leeseo (IVE)",
+                caption: "Visita el perfil oficial de Leeseo para ver su galería navideña junto al árbol y sus estilismos de diciembre."
+            }
+        ],
+        source: "Modelpress · Kstarfashion · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-yujin-ive-sbs-gayo-daejeon-30th-2026",
         title: "An Yu-jin liderará el Día 1 y un escenario especial de apertura en el 2026 SBS Gayo Daejeon 30th junto al cartel completo de IVE",
         category: "Eventos",
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/sbs-gayo-171226.jpg",
         imageAlt: "Póster oficial de presentadores del 2026 SBS Gayo Daejeon 30th con An Yu-jin en el Día 1",
         summary: "SBS reveló el 17 de diciembre el cartel completo del 30.º aniversario de Gayo Daejeon, confirmando la actuación de IVE y el protagonismo de An Yu-jin como MC del Día 1 con una presentación colaborativa de apertura.",
@@ -72,7 +175,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ive-kspo-171226.jpg",
         imageAlt: "Póster oficial de IVE WORLD TOUR SHOW WHAT I AM Encore en el KSPO DOME",
         summary: "Tras abrir la preventa para DIVE Corea el 16 de diciembre y continuar el 17 con DIVE Global vía Melon Ticket y verificación en Berriz, IVE prepara tres noches de cierre en Seúl del 29 al 31 de enero de 2027.",
@@ -114,7 +217,7 @@ const diveNewsData = [
         category: "Lanzamientos",
         date: "15 de diciembre de 2026",
         isoDate: "2026-12-15",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-on-renegade-dance-practice-behind-2026.jpg",
         imageAlt: "Las seis integrantes de IVE en la sala de ensayo durante el video detrás de cámaras de Renegade",
         summary: "El canal oficial de YouTube de IVE publicó el detrás de cámaras de los ensayos de \"Renegade\", combinando precisión coreográfica de las seis integrantes con distendidos momentos entre pausas.",

@@ -74,7 +74,7 @@ const diveNewsData = [
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
         isWeekly: true,
-        image: "img/dive-day-2026-liz.jpg",
+        image: "img/rei-idolstable-181226.jpg",
         imageAlt: "Liz de IVE en retrato editorial reciente",
         summary: "El 17 de diciembre Liz compartió en sus historias de Instagram una publicación de Rei con la divertida frase \"Ella que me robó mi color..\", en una semana en que Rei también destacó en el episodio 11 de \"IDOL'S TABLE\".",
         content: [
@@ -83,20 +83,18 @@ const diveNewsData = [
             "La interacción llegó en una semana muy activa para Rei, quien también protagonizó titulares en Chosun Ilbo, BreakNews y Top Star News entre el 15 y el 17 de diciembre tras participar en el episodio 11 del programa original de Mnet Plus \"IDOL'S TABLE\", dedicado en esta entrega a la temática \"Healthy Food\".",
             "Durante la emisión, Rei lució un estilo deportivo, se comparó con el pastel de arroz (tteok) por sus mejillas suaves y su capacidad de adaptarse a distintos sabores, compartió su rutina de ejercicio casi diario y confesó que su plato reconfortante favorito para los días libres de dieta es el mala rosé tteokbokki, además de mencionar la ensalada butashabu y el udon."
         ],
-        socialEmbeds: [
+        bodyImages: [
             {
-                platform: "instagram",
-                url: "https://www.instagram.com/liz.yeyo/",
-                handle: "@liz.yeyo",
-                title: "Instagram Oficial · Liz (IVE)",
-                caption: "Visita la cuenta oficial de Liz para seguir sus historias, selfis y momentos recientes junto a sus compañeras."
-            },
+                src: "img/liz-storie-181226.jpg",
+                alt: "Liz de IVE en una historia de Instagram compartida el 17 de diciembre",
+                caption: "Liz compartió en sus historias una publicación de Rei.",
+                afterParagraph: 2
+            }
+        ],
+        videos: [
             {
-                platform: "instagram",
-                url: "https://www.instagram.com/reinyourheart/",
-                handle: "@reinyourheart",
-                title: "Instagram Oficial · Rei (IVE)",
-                caption: "Visita el perfil oficial de Rei para ver sus publicaciones junto a Liz y sus novedades de diciembre."
+                title: "Rei en IDOL'S TABLE · Mnet Plus",
+                youtubeId: "bJ6Lr6DgykU"
             }
         ],
         source: "FanPlus · Chosun Ilbo · BreakNews · Top Star News · Instagram Oficial · Diciembre 2026"
@@ -108,7 +106,7 @@ const diveNewsData = [
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
         isWeekly: true,
-        image: "img/dive-day-2026-leeseo.jpg",
+        image: "img/leeseo-insta-171226.jpg",
         imageAlt: "Leeseo de IVE en retrato editorial reciente",
         summary: "Medios de Corea y Japón como Modelpress, Kstarfashion y Top Star News destacaron esta semana la galería de Leeseo junto al árbol de Navidad luciendo una chaqueta corta de peluche blanco y falda a cuadros.",
         content: [
@@ -120,7 +118,7 @@ const diveNewsData = [
         socialEmbeds: [
             {
                 platform: "instagram",
-                url: "https://www.instagram.com/eeseooes/",
+                url: "https://www.instagram.com/p/Dg33SfLEkC-/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
                 handle: "@eeseooes",
                 title: "Instagram Oficial · Leeseo (IVE)",
                 caption: "Visita el perfil oficial de Leeseo para ver su galería navideña junto al árbol y sus estilismos de diciembre."

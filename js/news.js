@@ -56,7 +56,7 @@ const diveNewsData = [
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
         isWeekly: true,
-        image: "img/dive-day-2026-group.jpg",
+        image: "img/ive-berrizawards.jpg",
         imageAlt: "Las seis integrantes de IVE en su comunidad oficial de Berriz",
         summary: "La plataforma global Berriz de Kakao Entertainment publicó el 18 de diciembre los resultados de sus premios anuales de comunicación digital, distinguiendo a IVE por el récord alcanzado durante el directo de cumpleaños de An Yu-jin.",
         content: [
@@ -81,8 +81,8 @@ const diveNewsData = [
         ],
         socialEmbeds: [
             {
-                platform: "berriz",
-                url: "https://berriz.in/IVE",
+                platform: "instagram",
+                url: "https://www.instagram.com/p/DhFRkJZERLg/?img_index=1",
                 handle: "IVE · Comunidad Oficial en Berriz",
                 title: "2026 Berriz Communication Awards · Chat Rush Award",
                 caption: "Explora la comunidad oficial de IVE en Berriz, distinguida por el récord de 3,599 mensajes en un minuto.",

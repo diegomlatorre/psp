@@ -107,15 +107,42 @@ const diveNewsData = [
             "Durante la entrevista que acompaña el reportaje, Jang Wonyoung describió a Dior como \"una presencia destinada, como el destino\" y eligió la palabra \"estabilidad\" como su concepto clave para 2027, dedicándose a sí misma el deseo de vivir un año pleno de serenidad y felicidad.",
             "La revelación editorial llegó un día después de que el 17 de diciembre la integrante compartiera en su cuenta oficial de Instagram (@for_everyoung10) postales tras bambalinas de su quinto año como presentadora del 2026 Music Bank Global Festival in Japan en Tokio, posando con un vestido strapless rosa con detalles de cristal, abrigo de pelo beige y retratos junto a su copresentador Kim Jae-won."
         ],
-        socialEmbeds: [
-            {
-                platform: "instagram",
-                url: "https://www.instagram.com/for_everyoung10/",
-                handle: "@for_everyoung10",
-                title: "Instagram Oficial · Jang Wonyoung (IVE)",
-                caption: "Visita el perfil oficial de Jang Wonyoung para ver sus postales del Music Bank Global Festival in Japan y sus proyectos con Dior."
-            }
-        ],
+        bodyCarousel: {
+            title: "Las 6 portadas de Jang Wonyoung para DAZED Korea (enero de 2027) junto a Dior",
+            afterParagraph: 2,
+            slides: [
+                {
+                    src: "img/won-dazedkr-cover1.webp",
+                    alt: "Portada 1 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 1 de 6)."
+                },
+                {
+                    src: "img/won-dazedkr-cover2.webp",
+                    alt: "Portada 2 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 2 de 6)."
+                },
+                {
+                    src: "img/won-dazedkr-cover3.webp",
+                    alt: "Portada 3 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 3 de 6)."
+                },
+                {
+                    src: "img/won-dazedkr-cover4.webp",
+                    alt: "Portada 4 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 4 de 6)."
+                },
+                {
+                    src: "img/won-dazedkr-cover5.webp",
+                    alt: "Portada 5 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 5 de 6)."
+                },
+                {
+                    src: "img/won-dazedkr-cover6.webp",
+                    alt: "Portada 6 de Jang Wonyoung de IVE para DAZED Korea enero de 2027 junto a Dior",
+                    caption: "DAZED Korea · Edición de enero de 2027 con Dior (Portada 6 de 6)."
+                }
+            ]
+        },
         source: "DAZED Korea · Dior · Chosun Ilbo · ETNews · Pickcon · Top Star News · Instagram Oficial · Diciembre 2026"
     },
     {

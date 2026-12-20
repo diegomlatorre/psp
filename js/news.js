@@ -143,6 +143,15 @@ const diveNewsData = [
                 }
             ]
         },
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/p/DhC9FCQkVjW/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Publicación oficial de Jang Wonyoung en Instagram con sus postales del Music Bank Global Festival in Japan en Tokio."
+            }
+        ],
         source: "DAZED Korea · Dior · Chosun Ilbo · ETNews · Pickcon · Top Star News · Instagram Oficial · Diciembre 2026"
     },
     {

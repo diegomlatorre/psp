@@ -26,12 +26,111 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-brand-reputation-member-december-2026",
+        title: "An Yu-jin, Liz, Leeseo y Jang Wonyoung lideran la presencia de IVE en el Top 30 de reputación de marca de diciembre",
+        category: "Premios",
+        date: "20 de diciembre de 2026",
+        isoDate: "2026-12-20",
+        isWeekly: true,
+        image: "img/IVElooks.jpg",
+        imageAlt: "Las seis integrantes de IVE en retrato grupal de gala en diciembre de 2026",
+        summary: "El 20 de diciembre, el Instituto Coreano de Investigación Empresarial ubicó a cuatro integrantes de IVE en el Top 30 individual (Jang Wonyoung #2, An Yu-jin #11, Liz #17 y Leeseo #30) y a Gaeul (#42) y Rei (#51) dentro del listado general.",
+        content: [
+            "El 20 de diciembre de 2026, el Instituto Coreano de Investigación Empresarial (BRIKorea) dio a conocer los resultados de su estudio mensual de reputación de marca individual para integrantes de grupos femeninos, elaborado a partir de 111,643,762 registros de big data recopilados entre el 20 de noviembre y el 20 de diciembre sobre 740 artistas.",
+            "IVE destacó como una de las agrupaciones con mayor presencia colectiva en la clasificación al colocar a cuatro de sus integrantes dentro de los 30 primeros lugares: Jang Wonyoung ocupó el segundo puesto general con un índice de 4,465,024 puntos, An Yu-jin alcanzó el puesto 11, Liz avanzó al puesto 17 por delante de figuras como Jeongyeon de TWICE (#18) y Rosé de BLACKPINK (#19), y Leeseo cerró el corte en el puesto 30.",
+            "Más allá del Top 30, el desglose general difundido por medios surcoreanos como GPKorea y Newsen reflejó además la presencia de Gaeul en el puesto 42 y de Rei en el puesto 51, confirmando la visibilidad simultánea de las seis integrantes de IVE en la recta final de 2026.",
+            "Este desempeño individual acompaña el sólido segundo lugar obtenido por IVE como grupo en el ranking de reputación de marca de diciembre publicado este mes (con un índice de 4,351,331 puntos, solo detrás de RESCENE y por encima de BLACKPINK, ILLIT y aespa), impulsado por su gira mundial \"SHOW WHAT I AM\", sus lanzamientos \"REVIVE+\", \"Looks Can Kill\" y \"Renegade\" y sus apariciones en galas de fin de año."
+        ],
+        bodyLists: [
+            {
+                kicker: "Medición oficial · 20 de noviembre al 20 de diciembre de 2026",
+                title: "Posiciones de IVE y líderes del ranking de reputación de marca (diciembre 2026)",
+                note: "Análisis de 111,643,762 datos sobre 740 integrantes de grupos femeninos · Fuente: BRIKorea, Soompi y GPKorea.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "#2", label: "Jang Wonyoung (IVE)", detail: "Índice total: 4,465,024 (Participación 1,134,349 · Medios 1,053,019 · Comunicación 1,368,908 · Comunidad 908,748)", highlight: true },
+                    { rank: "#11", label: "An Yu-jin (IVE)", detail: "Consolidada en la zona alta del Top 15 individual de diciembre", highlight: true },
+                    { rank: "#17", label: "Liz (IVE)", detail: "Ingresa al Top 20 por delante de Jeongyeon de TWICE (#18), Rosé de BLACKPINK (#19) y Moka de ILLIT (#20)", highlight: true },
+                    { rank: "#30", label: "Leeseo (IVE)", detail: "Cuarta integrante de IVE dentro del Top 30 oficial del mes", highlight: true },
+                    { rank: "#42 / #51", label: "Gaeul (#42) y Rei (#51)", detail: "Completan la presencia de las seis integrantes de IVE en el listado general", highlight: true },
+                    { rank: "TOP 5", label: "#1 Woni (RESCENE) · #3 Minami (RESCENE) · #4 Karina (aespa) · #5 Liv (RESCENE)", detail: "Completan las cinco primeras posiciones de la clasificación general" }
+                ]
+            }
+        ],
+        source: "Korean Business Research Institute (BRIKorea) · Soompi · Newsen · GPKorea · Diciembre 2026"
+    },
+    {
+        id: "news-ive-tokyo-looks-can-kill-dfesta-2026",
+        title: "IVE celebra su evento de \"Looks Can Kill\" en Tokio y revela su experiencia interactiva en \"D'FESTA THE ORIGIN\"",
+        category: "Eventos",
+        date: "19 de diciembre de 2026",
+        isoDate: "2026-12-19",
+        isWeekly: true,
+        image: "img/ive-lkc-concept.jpeg",
+        imageAlt: "Las seis integrantes de IVE en la sesión conceptual oficial de su quinto EP Looks Can Kill",
+        summary: "El 19 de diciembre el sexteto encabezó cuatro sesiones presenciales con DIVE en Ariake, Tokio, el mismo día en que ORICON NEWS anunció la participación de IVE con \"Housewarming Party\" en D'FESTA THE ORIGIN in TOKYO.",
+        content: [
+            "El sábado 19 de diciembre de 2026, tras aterrizar en Japón desde el Aeropuerto Internacional de Gimpo, las seis integrantes de IVE (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo) encabezaron en el Ariake Central Tower Hall & Conference (Hall B) de Tokio el evento especial presencial por el lanzamiento de su quinto EP, \"Looks Can Kill\".",
+            "Organizada mediante sorteo por código serial y entradas digitales de WithLIVE Meet&Greet para las cuatro ediciones del disco (GIRL HERO, HERO COMICS, HERO ON SET y LOVED IVE), la jornada incluyó sesiones de fotografía two-shot por integrante elegida, firma individual aleatoria, entrega de postales con todo el grupo y firma grupal con fotografía permitida, además de photocards tipo selfi exclusivas en el recinto antes de las próximas citas previstas para enero en Tokio y Osaka.",
+            "Ese mismo 19 de diciembre, medios japoneses encabezados por ORICON NEWS, Korepo y Kpop Monster revelaron los detalles completos de \"D'FESTA THE ORIGIN in TOKYO\", la gran exhibición inmersiva de K-Pop que se celebrará del 8 de enero al 28 de marzo de 2027 en dos sedes de Harajuku (el edificio Yodobashi J6 y el cuarto piso D'PARTMENT de Tokyu Plaza Harajuku HARAKADO).",
+            "IVE forma parte del cartel oficial de 9 agrupaciones y 48 artistas junto a G-DRAGON, BTS, Stray Kids, TOMORROW X TOGETHER, aespa, ENHYPEN, RIIZE y CORTIS, y protagonizará una de las ocho experiencias inéditas a nivel mundial dentro de la zona \"THE ENCOUNTER\": en \"Housewarming Party\", los visitantes eligen un regalo de inauguración, miran por la mirilla de una puerta para ver aparecer a una integrante de IVE y reciben un diagnóstico de personalidad según el obsequio elegido."
+        ],
+        bodyLists: [
+            {
+                kicker: "Agenda oficial en Tokio · Diciembre 2026 y comienzo de 2027",
+                title: "Claves del evento \"Looks Can Kill\" y \"D'FESTA THE ORIGIN in TOKYO\"",
+                note: "Información oficial del sitio japonés de IVE (ive-official.jp), ORICON NEWS y Korepo.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "19 DIC", label: "Evento especial de \"Looks Can Kill\" en Ariake, Tokio", detail: "Cuatro bloques desde las 2:00 p.m. JST: two-shot, firma aleatoria, entrega de postales y firma grupal con fotos", highlight: true },
+                    { rank: "16-17 ENE", label: "Próximas fechas presenciales en Japón", detail: "Continuación de los encuentros del quinto EP en Tokio (16 de enero) y Osaka (17 de enero de 2027)" },
+                    { rank: "8 ENE - 28 MAR", label: "D'FESTA THE ORIGIN in TOKYO (Harajuku)", detail: "15 áreas interactivas repartidas entre Yodobashi J6 Building y Tokyu Plaza Harajuku HARAKADO 4F", highlight: true },
+                    { rank: "ESTRENO", label: "Experiencia \"Housewarming Party\" de IVE en THE ENCOUNTER", detail: "Dinámica interactiva por mirilla con aparición de las integrantes y resultado de diagnóstico psicológico", highlight: true }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'Looks Can Kill' MV Oficial",
+                youtubeId: "rsNhWkC4neE"
+            }
+        ],
+        source: "ORICON NEWS · Korepo · Kpop Monster · Sitio Oficial Japón de IVE · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-merry-christmas-santa-instagram-2026",
+        title: "An Yu-jin adelanta la Navidad en Instagram con gorro de Santa y el mensaje \"merry christmas\"",
+        category: "Moda y Redes",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: true,
+        image: "img/dive-day-2026-yujin.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        summary: "La líder de IVE publicó el 18 de diciembre en @_yujin_an una serie de fotografías festivas con gorro rojo de Santa y top borgoña con encaje negro que captaron la atención de la prensa surcoreana y DIVE.",
+        content: [
+            "El 18 de diciembre de 2026, An Yu-jin actualizó su cuenta oficial de Instagram (@_yujin_an) con una nueva galería festiva acompañada por el breve mensaje \"merry christmas\", llevando el espíritu navideño a DIVE a pocos días de las celebraciones de fin de año.",
+            "En las imágenes, la líder de IVE luce un gorro rojo clásico de Santa Claus combinado con una prenda sin mangas en tono borgoña con detalles de encaje negro, logrando un contraste equilibrado entre calidez navideña y sofisticación.",
+            "Portales surcoreanos como StarNews (Money Today), Top Star News, Newsis, Segye Ilbo, BNT News, Kstarfashion y MHN Sports destacaron la frescura de sus poses, en las que alterna gestos con los dedos en V, expresiones juguetonas y gráficos de corazones rosas sobre su cabeza.",
+            "La publicación llega en la antesala de una semana intensa para An Yu-jin, quien tras cumplir compromisos en Tokio junto a Gaeul, Rei, Jang Wonyoung, Liz y Leeseo regresará a Corea para conducir por quinto año consecutivo el Día 1 del 2026 SBS Gayo Daejeon 30th el próximo 24 de diciembre."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/_yujin_an/",
+                handle: "@_yujin_an",
+                title: "Instagram Oficial · An Yu-jin (IVE)",
+                caption: "Visita el perfil oficial de An Yu-jin para ver su galería navideña con gorro de Santa y el mensaje \"merry christmas\"."
+            }
+        ],
+        source: "StarNews · Top Star News · Newsis · Segye Ilbo · BNT News · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-ive-kspo-encore-soldout-gimpo-2026",
         title: "IVE agota las tres fechas de su encore \"SHOW WHAT I AM\" en el KSPO DOME y viaja a Japón",
         category: "Eventos",
         date: "19 de diciembre de 2026",
         isoDate: "2026-12-19",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-kspo-encore-soldout-gimpo-2026.jpg",
         imageAlt: "Las seis integrantes de IVE en el Aeropuerto Internacional de Gimpo rumbo a Japón el 19 de diciembre de 2026",
         summary: "Starship Entertainment confirmó el 19 de diciembre que las tres funciones de despedida de la gira mundial en el KSPO DOME se agotaron por completo, el mismo día en que el sexteto partió desde Gimpo hacia Japón.",
@@ -55,7 +154,7 @@ const diveNewsData = [
         category: "Premios",
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ive-berrizawards.jpg",
         imageAlt: "Las seis integrantes de IVE en su comunidad oficial de Berriz",
         summary: "La plataforma global Berriz de Kakao Entertainment publicó el 18 de diciembre los resultados de sus premios anuales de comunicación digital, distinguiendo a IVE por el récord alcanzado durante el directo de cumpleaños de An Yu-jin.",
@@ -97,7 +196,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-wonyoung-dazed-dior-2026.jpg",
         imageAlt: "Jang Wonyoung de IVE en una de las seis portadas de enero de 2027 de DAZED Korea junto a Dior",
         summary: "Starship Entertainment y DAZED Korea revelaron el 18 de diciembre seis portadas de enero de 2027 con Jang Wonyoung luciendo la colección de verano 2027 de Dior, horas después de sus fotos tras bambalinas en Instagram.",
@@ -161,8 +260,8 @@ const diveNewsData = [
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
         isWeekly: false,
-        image: "img/news-ive-complex-stardust-revive-2026.jpg",
-        imageAlt: "Las seis integrantes de IVE en el videoclip oficial de BANG BANG",
+        image: "img/complex-best2026album.jpg",
+        imageAlt: "Portada de Complex para The 20 Best K-Pop Albums of 2026",
         summary: "La revista estadounidense Complex incluyó el segundo álbum de estudio \"REVIVE+\" en su lista de los 20 mejores discos de K-Pop de 2026, mientras Stardust seleccionó el sencillo \"BANG BANG\" entre las 26 mejores canciones del año.",
         content: [
             "Entre el 17 y el 18 de diciembre de 2026, medios surcoreanos como Chosun Ilbo, Top Star News, Maeil Business Newspaper y KoreaDaily destacaron la doble presencia de IVE en las listas de fin de año publicadas por las revistas estadounidenses Complex y Stardust.",

@@ -26,12 +26,105 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-kspo-encore-soldout-gimpo-2026",
+        title: "IVE agota las tres fechas de su encore \"SHOW WHAT I AM\" en el KSPO DOME y viaja a Japón",
+        category: "Eventos",
+        date: "19 de diciembre de 2026",
+        isoDate: "2026-12-19",
+        isWeekly: true,
+        image: "img/news-ive-kspo-encore-soldout-gimpo-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en el Aeropuerto Internacional de Gimpo rumbo a Japón el 19 de diciembre de 2026",
+        summary: "Starship Entertainment confirmó el 19 de diciembre que las tres funciones de despedida de la gira mundial en el KSPO DOME se agotaron por completo, el mismo día en que el sexteto partió desde Gimpo hacia Japón.",
+        content: [
+            "El 19 de diciembre de 2026, Starship Entertainment anunció oficialmente que las tres fechas de \"IVE WORLD TOUR <SHOW WHAT I AM> ENCORE\" en el KSPO DOME del Parque Olímpico de Seúl agotaron la totalidad de sus localidades tras la apertura de la venta de entradas.",
+            "Programados para los días 29, 30 y 31 de enero de 2027, los conciertos marcarán el gran cierre de la segunda gira mundial del grupo aproximadamente un año y tres meses después de haber inaugurado el tour en ese mismo recinto, tras recorrer domos en Japón como el Kyocera Dome Osaka y el Tokyo Dome y arenas en Norteamérica.",
+            "Medios surcoreanos como StarNews Korea, OSEN, News1, Chosun Ilbo y Korea JoongAng Daily resaltaron el sólido poder de convocatoria de IVE y adelantaron que el espectáculo reunirá un repertorio renovado con canciones de su quinto miniálbum millonario en ventas, \"Looks Can Kill\".",
+            "Esa misma mañana del 19 de diciembre, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo partieron desde el Aeropuerto Internacional de Gimpo rumbo a Japón para cumplir con su agenda de promociones internacionales, despidiéndose entre saludos y besos lanzados con la mano ante las cámaras de Newsen."
+        ],
+        videos: [
+            {
+                title: "IVE, Bye-bye~ Hand kisses~ (Departure) · Gimpo Airport 2026.12.19 (Newsen)",
+                youtubeId: "qcnYqPKRro0"
+            }
+        ],
+        source: "StarNews Korea · OSEN · News1 · Chosun Ilbo · Korea JoongAng Daily · Newsen · Diciembre 2026"
+    },
+    {
+        id: "news-ive-berriz-chat-rush-award-2026",
+        title: "IVE gana el \"Chat Rush Award\" en los 2026 Berriz Communication Awards con 3,599 mensajes en un minuto",
+        category: "Premios",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: true,
+        image: "img/dive-day-2026-group.jpg",
+        imageAlt: "Las seis integrantes de IVE en su comunidad oficial de Berriz",
+        summary: "La plataforma global Berriz de Kakao Entertainment publicó el 18 de diciembre los resultados de sus premios anuales de comunicación digital, distinguiendo a IVE por el récord alcanzado durante el directo de cumpleaños de An Yu-jin.",
+        content: [
+            "El 18 de diciembre de 2026, la plataforma global para fans de cultura coreana Berriz, operada por Kakao Entertainment, dio a conocer los resultados de los \"2026 Berriz Communication Awards\", un balance basado en datos reales de interacción entre artistas y seguidores registrados del 1 de enero al 30 de noviembre de 2026.",
+            "Dentro de la premiación, la comunidad oficial de IVE obtuvo el \"Chat Rush Award\", galardón que reconoce al fandom con el mayor volumen de mensajes enviados en un solo minuto dentro de la plataforma.",
+            "De acuerdo con reportes de Chosun Ilbo, Allkpop y Korea Daily, la marca histórica se produjo en septiembre alrededor de las 7:58 p.m. KST durante una transmisión en vivo especial por el cumpleaños de An Yu-jin, momento en que DIVE envió 3,599 mensajes en 60 segundos, equivalentes a cerca de 60 mensajes por segundo.",
+            "En la misma edición, Berriz también distinguió a IU con el \"Comment Explosion Award\" (23,000 comentarios en una publicación de noviembre sobre el examen CSAT y su gira de enero de 2027) y el \"Miracle Morning Award\" (41% de actividad entre las 6:00 a.m. y las 10:00 a.m.), así como a WOODZ con el \"Live Marathon Award\" por una transmisión de 3 horas y 37 minutos (217 minutos) en septiembre."
+        ],
+        bodyLists: [
+            {
+                kicker: "Balance anual · 1 de enero al 30 de noviembre de 2026",
+                title: "Ganadores destacados de los 2026 Berriz Communication Awards",
+                note: "Datos oficiales publicados por Berriz el 18 de diciembre de 2026.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "IVE", label: "Chat Rush Award", detail: "3,599 mensajes en un minuto (~60 por segundo) durante el directo de cumpleaños de An Yu-jin en septiembre", highlight: true },
+                    { rank: "IU", label: "Comment Explosion Award", detail: "23,000 comentarios en una publicación de apoyo al CSAT en noviembre" },
+                    { rank: "IU", label: "Miracle Morning Award", detail: "41% de la actividad de su comunidad concentrada entre las 6:00 a.m. y las 10:00 a.m." },
+                    { rank: "WOODZ", label: "Live Marathon Award", detail: "Transmisión continua de 3 horas y 37 minutos (217 minutos) entre el 16 y el 17 de septiembre" }
+                ]
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "berriz",
+                url: "https://berriz.in/IVE",
+                handle: "IVE · Comunidad Oficial en Berriz",
+                title: "2026 Berriz Communication Awards · Chat Rush Award",
+                caption: "Explora la comunidad oficial de IVE en Berriz, distinguida por el récord de 3,599 mensajes en un minuto.",
+                previewImage: "img/dive-day-2026-group.jpg"
+            }
+        ],
+        source: "Berriz · Chosun Ilbo · Allkpop · Korea Daily · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-dazed-dior-music-bank-ig-2026",
+        title: "Jang Wonyoung protagoniza seis portadas de DAZED Korea junto a Dior y comparte postales de Tokio en Instagram",
+        category: "Moda y Redes",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: true,
+        image: "img/news-wonyoung-dazed-dior-2026.jpg",
+        imageAlt: "Jang Wonyoung de IVE en una de las seis portadas de enero de 2027 de DAZED Korea junto a Dior",
+        summary: "Starship Entertainment y DAZED Korea revelaron el 18 de diciembre seis portadas de enero de 2027 con Jang Wonyoung luciendo la colección de verano 2027 de Dior, horas después de sus fotos tras bambalinas en Instagram.",
+        content: [
+            "El 18 de diciembre de 2026, Starship Entertainment y la revista de moda DAZED Korea presentaron oficialmente seis portadas diferentes correspondientes a la edición de enero de 2027 protagonizadas por Jang Wonyoung de IVE junto a la casa francesa Dior.",
+            "En la sesión editorial, difundida por medios como Chosun Ilbo, ETNews, Pickcon y Top Star News, la artista luce piezas de la colección femenina de verano 2027 de Dior creada por el director creativo Jonathan Anderson, combinando encaje, muselina de seda y organza.",
+            "Durante la entrevista que acompaña el reportaje, Jang Wonyoung describió a Dior como \"una presencia destinada, como el destino\" y eligió la palabra \"estabilidad\" como su concepto clave para 2027, dedicándose a sí misma el deseo de vivir un año pleno de serenidad y felicidad.",
+            "La revelación editorial llegó un día después de que el 17 de diciembre la integrante compartiera en su cuenta oficial de Instagram (@for_everyoung10) postales tras bambalinas de su quinto año como presentadora del 2026 Music Bank Global Festival in Japan en Tokio, posando con un vestido strapless rosa con detalles de cristal, abrigo de pelo beige y retratos junto a su copresentador Kim Jae-won."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/for_everyoung10/",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Visita el perfil oficial de Jang Wonyoung para ver sus postales del Music Bank Global Festival in Japan y sus proyectos con Dior."
+            }
+        ],
+        source: "DAZED Korea · Dior · Chosun Ilbo · ETNews · Pickcon · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
         id: "news-ive-complex-stardust-revive-2026",
         title: "Complex y Stardust destacan \"REVIVE+\" y \"BANG BANG\" de IVE entre lo mejor del K-Pop en 2026",
         category: "Premios",
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-complex-stardust-revive-2026.jpg",
         imageAlt: "Las seis integrantes de IVE en el videoclip oficial de BANG BANG",
         summary: "La revista estadounidense Complex incluyó el segundo álbum de estudio \"REVIVE+\" en su lista de los 20 mejores discos de K-Pop de 2026, mientras Stardust seleccionó el sencillo \"BANG BANG\" entre las 26 mejores canciones del año.",
@@ -73,7 +166,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/rei-idolstable-181226.jpg",
         imageAlt: "Liz de IVE en retrato editorial reciente",
         summary: "El 17 de diciembre Liz compartió en sus historias de Instagram una publicación de Rei con la divertida frase \"Ella que me robó mi color..\", en una semana en que Rei también destacó en el episodio 11 de \"IDOL'S TABLE\".",
@@ -105,7 +198,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "17 de diciembre de 2026",
         isoDate: "2026-12-17",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/leeseo-insta-171226.jpg",
         imageAlt: "Leeseo de IVE en retrato editorial reciente",
         summary: "Medios de Corea y Japón como Modelpress, Kstarfashion y Top Star News destacaron esta semana la galería de Leeseo junto al árbol de Navidad luciendo una chaqueta corta de peluche blanco y falda a cuadros.",

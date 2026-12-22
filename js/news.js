@@ -26,12 +26,271 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-yujin-mbc-gayo-daejejeon-woochan-2026",
+        title: "An Yu-jin protagonizará una colaboración especial junto a Woochan en el 2026 MBC Gayo Daejejeon: SHOUT OUT",
+        category: "Eventos",
+        date: "22 de diciembre de 2026",
+        isoDate: "2026-12-22",
+        isWeekly: true,
+        image: "img/yujin-mma2026.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        summary: "MBC anunció el 22 de diciembre el primer bloque de colaboraciones del 2026 MBC Gayo Daejejeon: SHOUT OUT, confirmando una presentación especial entre An Yu-jin de IVE y Woochan de ALLDAY PROJECT para el 31 de diciembre.",
+        content: [
+            "El 22 de diciembre de 2026, la cadena surcoreana MBC reveló oficialmente el primer cartel de colaboraciones especiales para el \"2026 MBC Gayo Daejejeon: SHOUT OUT\", confirmando a An Yu-jin de IVE y Woochan de ALLDAY PROJECT como una de las duplas centrales de la gala de Nochevieja.",
+            "Bajo la temática \"SHOUT OUT\", dedicada a que los artistas expresen afecto y respeto hacia las canciones que aman y las figuras que admiran, ambos intérpretes unirán fuerzas en un escenario conjunto enfocado en su dominio escénico y energía performativa.",
+            "De acuerdo con los comunicados difundidos por Soompi, iMBC, Maeil Business Newspaper y Chosun Ilbo, el primer bloque colaborativo también incluye cruces entre Hyunjin de Stray Kids y Shotaro de RIIZE, Wooyoung de ATEEZ y Bailey de ALLDAY PROJECT, Dynamic Duo junto a CORTIS, Lee Sang-mi de EX junto a Soyeon de (G)I-DLE, y una unidad femenina integrada por Minami de RESCENE, Anna de MEOVV, Bang Jeemin de izna y Youngseo de ALLDAY PROJECT.",
+            "La emisión en vivo se celebrará el jueves 31 de diciembre a las 8:50 p.m. KST bajo la conducción de Minho de SHINee, Karina de aespa y Dohoon de TWS, con IVE al completo (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo) también confirmado dentro del cartel principal tras su paso por el 2026 SBS Gayo Daejeon 30th en Navidad."
+        ],
+        bodyLists: [
+            {
+                kicker: "Emisión especial · 31 de diciembre a las 8:50 p.m. KST",
+                title: "Colaboraciones anunciadas del 2026 MBC Gayo Daejejeon: SHOUT OUT",
+                note: "Primer listado oficial publicado por MBC el 22 de diciembre de 2026 · Conducción de Minho, Karina y Dohoon.",
+                afterParagraph: 2,
+                items: [
+                    { rank: "COLAB", label: "An Yu-jin (IVE) × Woochan (ALLDAY PROJECT)", detail: "Escenario especial conjunto centrado en fuerza performativa bajo la temática SHOUT OUT", highlight: true },
+                    { rank: "COLAB", label: "Hyunjin (Stray Kids) × Shotaro (RIIZE)", detail: "Presentación especial confirmada en la primera ronda de anuncios" },
+                    { rank: "COLAB", label: "Wooyoung (ATEEZ) × Bailey (ALLDAY PROJECT)", detail: "Cruce escénico anunciado dentro del primer bloque oficial" },
+                    { rank: "COLAB", label: "Dynamic Duo × CORTIS · Lee Sang-mi (EX) × Soyeon", detail: "Encuentros intergeneracionales junto a la unidad de Minami, Anna, Bang Jeemin y Youngseo" }
+                ]
+            }
+        ],
+        source: "MBC · Soompi · iMBC · Maeil Business Newspaper · Chosun Ilbo · Pickcon · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-rei-instagram-leather-kazuha-2026",
+        title: "Gaeul comparte en Instagram su estilismo de chaqueta de cuero negra y vestido blanco tras la postal de Rei junto a Kazuha",
+        category: "Moda y Redes",
+        date: "21 de diciembre de 2026",
+        isoDate: "2026-12-21",
+        isWeekly: true,
+        image: "img/gaeul-mma2026.jpg",
+        imageAlt: "Gaeul de IVE en retrato editorial reciente",
+        summary: "El 21 de diciembre Gaeul actualizó su cuenta oficial @fallingin__fall con una serie de fotos luciendo chaqueta de cuero negra y vestido blanco, un día después de que Rei publicara en @reinyourheart retratos junto a Gaeul, An Yu-jin y Kazuha de LE SSERAFIM.",
+        content: [
+            "El 21 de diciembre de 2026, Gaeul regresó a la conversación en redes al publicar una nueva galería en su cuenta oficial de Instagram (@fallingin__fall), apostando por una combinación de contraste entre una chaqueta de cuero negra de corte estructurado y un vestido blanco.",
+            "Las imágenes, recopiladas rápidamente por archivos de K-Pop como kpopping y la comunidad de seguidores en Reddit, mostraron el costado más versátil de la integrante al equilibrar la sobriedad del cuero oscuro con la ligereza del vestido claro, sumando elogios de DIVE tras una semana marcada por el reconocimiento de NME a su tema en solitario \"Odd\" y su campaña navideña con AMI PARIS.",
+            "La actualización llegó apenas un día después de que el 20 de diciembre Rei (@reinyourheart) compartiera en su propio perfil oficial de Instagram una serie de fotografías junto a Gaeul y An Yu-jin acompañadas por Kazuha de LE SSERAFIM, celebrada entre fans internacionales por la cercanía entre ambas agrupaciones durante la agenda de diciembre.",
+            "Con estas publicaciones consecutivas del 20 y 21 de diciembre, Gaeul y Rei mantienen el protagonismo en redes sociales en la antesala de las galas televisivas de fin de año de SBS y MBC."
+        ],
+        bodyImages: [
+            {
+                src: "img/rei-mma2026.jpg",
+                alt: "Rei de IVE en retrato editorial reciente",
+                caption: "Rei reunió a Gaeul, An Yu-jin y Kazuha de LE SSERAFIM en su actualización de Instagram del 20 de diciembre.",
+                afterParagraph: 2
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/fallingin__fall/",
+                handle: "@fallingin__fall",
+                title: "Instagram Oficial · Gaeul (IVE)",
+                caption: "Visita el perfil oficial de Gaeul para ver su galería del 21 de diciembre con chaqueta de cuero negra y vestido blanco."
+            },
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/reinyourheart/",
+                handle: "@reinyourheart",
+                title: "Instagram Oficial · Rei (IVE)",
+                caption: "Explora el perfil oficial de Rei para ver su publicación del 20 de diciembre junto a Gaeul, An Yu-jin y Kazuha."
+            }
+        ],
+        source: "Instagram Oficial (@fallingin__fall, @reinyourheart) · Kpopping · Diciembre 2026"
+    },
+    {
+        id: "news-ive-kopis-msn-liz-genius-snakeskin-2026",
+        title: "IVE lidera el ranking de KOPIS y MSN Corea con impulso de Liz, mientras Genius Korea destaca \"SNAKESKIN\"",
+        category: "Premios",
+        date: "21 de diciembre de 2026",
+        isoDate: "2026-12-21",
+        isWeekly: true,
+        image: "img/liz-mma2026.jpg",
+        imageAlt: "Liz de IVE en retrato editorial reciente",
+        summary: "Entre el 20 y el 21 de diciembre se confirmaron tres hitos para IVE: el puesto #1 en reservas semanales de KOPIS por su encore en el KSPO DOME, el #1 en la semana 51 de MSN Corea liderado por Liz y la inclusión de \"SNAKESKIN\" entre los mejores B-sides de 2026 según Genius Korea.",
+        content: [
+            "El 21 de diciembre de 2026, medios surcoreanos como PNews, Econovill y Chosun Ilbo dieron a conocer los resultados semanales del Sistema Integrado de Información de Artes Escénicas (KOPIS) del 14 al 20 de diciembre, ubicando a \"IVE WORLD TOUR <SHOW WHAT I AM> ENCORE\" en el puesto #1 en reservas del género de música popular tras agotar sus tres fechas en el KSPO DOME.",
+            "Ese mismo día, Top Star News informó que IVE obtuvo por tercera ocasión el primer puesto general en la semana 51 del ranking semanal de \"me gusta\" y lectura de MSN Corea (del 14 al 20 de diciembre) con 21,133 puntos totales, superando a Lim Young-woong (#2) y TWICE (#3).",
+            "De acuerdo con el desglose de Top Star News, Liz encabezó el impulso individual del grupo al sumar 6,787 puntos (6,577 lecturas y 21 interacciones) y ubicarse en el puesto #11 general gracias a la enorme repercusión de sus selfis en vestido rojo publicadas en @liz.yeyo, acompañadas por el alto interés en las notas de estilo de Jang Wonyoung, Leeseo y Gaeul.",
+            "En el plano musical, entre el 19 y el 20 de diciembre Genius Korea seleccionó el tema \"SNAKESKIN\", tercer corte del quinto EP \"Looks Can Kill\" con letra de Seo Ji-eum y producción de The Wavys, dentro de su lista anual \"Best K-Pop B-Sides of 2026\", describiéndolo como un himno audaz y decidido sobre el renacimiento personal."
+        ],
+        bodyImages: [
+            {
+                src: "img/ive-kspo-171226.jpg",
+                alt: "Póster oficial de IVE WORLD TOUR SHOW WHAT I AM Encore en el KSPO DOME",
+                caption: "La residencia de tres noches en el KSPO DOME encabezó la clasificación semanal de KOPIS del 14 al 20 de diciembre.",
+                afterParagraph: 1
+            }
+        ],
+        bodyLists: [
+            {
+                kicker: "Balance de cierre semanal · 19 al 21 de diciembre de 2026",
+                title: "Tres reconocimientos recientes de IVE en taquilla, prensa y crítica",
+                note: "Datos semanales de KOPIS y MSN Corea (14 al 20 de diciembre) y selección anual de Genius Korea.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "#1 KOPIS", label: "IVE WORLD TOUR <SHOW WHAT I AM> ENCORE", detail: "Primer puesto en reservas de música popular rumbo a las funciones del 29 al 31 de enero en Seúl", highlight: true },
+                    { rank: "#1 MSN", label: "IVE (21,133 pts) · Liz #11 individual (6,787 pts)", detail: "Tercer liderato general del grupo en la semana 51, impulsado por Liz, Jang Wonyoung, Leeseo y Gaeul", highlight: true },
+                    { rank: "GENIUS", label: "\"SNAKESKIN\" en Best K-Pop B-Sides of 2026", detail: "Corte #3 de \"Looks Can Kill\" elogiado como un himno intrépido de renacimiento", highlight: true }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'Looks Can Kill' MV Oficial",
+                youtubeId: "rsNhWkC4neE"
+            }
+        ],
+        source: "KOPIS · PNews · Econovill · Chosun Ilbo · Top Star News · Genius Korea · Diciembre 2026"
+    },
+    {
+        id: "news-ive-gallup-korea-2026",
+        title: "IVE alcanza el puesto #3 en \"Cantante del Año 2026\" de Gallup Korea y \"BANG BANG\" entra al Top 4 de canciones",
+        category: "Premios",
+        date: "21 de diciembre de 2026",
+        isoDate: "2026-12-21",
+        isWeekly: false,
+        image: "img/news-ive-gallup-korea-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en el videoclip oficial de BANG BANG",
+        summary: "Gallup Korea publicó el 21 de diciembre los resultados de su encuesta anual 2026: entre el público de 13 a 39 años, IVE ocupó el tercer lugar en Cantante del Año (14.2%) y su éxito \"BANG BANG\" alcanzó el cuarto puesto en Canción del Año (4.8%).",
+        content: [
+            "El 21 de diciembre de 2026, la firma de investigación Gallup Korea dio a conocer los resultados de su tradicional encuesta nacional \"Cantantes y Canciones que Brillaron en el Año 2026\", confirmando el enorme respaldo popular hacia IVE en Corea del Sur al cierre de la temporada.",
+            "En la categoría de Cantante del Año entre los encuestados de 13 a 39 años (menores de 40 años), An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo obtuvieron el 14.2% de las preferencias para situarse en el puesto #3, solo detrás de BTS (#1 con 22.6%) e IU (#2 con 17.1%), y por delante de RESCENE (#4 con 11.9%) y aespa (#5 con 11.4%).",
+            "El impacto musical del sexteto también quedó reflejado en el apartado de Canción del Año para el mismo grupo etario: \"BANG BANG\", sencillo de prelanzamiento de su segundo álbum de estudio \"REVIVE+\" estrenado el 9 de febrero de 2026, alcanzó el puesto #4 con 4.8% de los votos, compitiendo junto a \"Suddenly\" de I.O.I (#1 con 6.5%), \"Good, Goodbye\" de Hwasa (#2 con 5.8%) y \"SWIM\" de BTS (#3 con 5.0%).",
+            "Medios como Soompi, Newsis, Chosun Ilbo y Dong-a Ilbo subrayaron que este doble reconocimiento en Gallup Korea corona un 2026 histórico para IVE, marcado por sus galardones Daesang, el éxito masivo de \"REVIVE+\" y \"Looks Can Kill\", y el lleno total anunciado para su encore en el KSPO DOME."
+        ],
+        bodyLists: [
+            {
+                kicker: "Encuesta anual · Público de 13 a 39 años",
+                title: "Resultados oficiales de Gallup Korea 2026 para IVE",
+                note: "Publicación oficial del 21 de diciembre de 2026 · Fuente: Gallup Korea, Soompi, Chosun Ilbo y Dong-a Ilbo.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "#3 CANTANTE", label: "IVE (14.2%)", detail: "Top 3 entre BTS (#1, 22.6%) e IU (#2, 17.1%), superando a RESCENE (#4, 11.9%) y aespa (#5, 11.4%)", highlight: true },
+                    { rank: "#4 CANCIÓN", label: "IVE - \"BANG BANG\" (4.8%)", detail: "Único tema de IVE en el Top 5 de Canción del Año junto a I.O.I (6.5%), Hwasa (5.8%), BTS (5.0%) y RESCENE (4.7%)", highlight: true }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE 아이브 'BANG BANG' MV Oficial",
+                youtubeId: "9qkpcLK422o"
+            }
+        ],
+        source: "Gallup Korea · Soompi · Newsis · Chosun Ilbo · Dong-a Ilbo · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-plugin-pet-winter-instagram-2026",
+        title: "An Yu-jin se suma a PLUG-IN PET como modelo de marca y comparte postales invernales nocturnas en Instagram",
+        category: "Moda y Redes",
+        date: "21 de diciembre de 2026",
+        isoDate: "2026-12-21",
+        isWeekly: false,
+        image: "img/yujin.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        summary: "Starship Entertainment anunció el 21 de diciembre la elección de An Yu-jin como modelo de la firma PLUG-IN PET con dos conceptos de campaña, un día después de sus acogedoras fotos nocturnas en @_yujin_an bajo el mensaje \"나 안아아아\".",
+        content: [
+            "El 21 de diciembre de 2026, Starship Entertainment confirmó oficialmente que An Yu-jin, líder de IVE, fue elegida como nueva modelo de marca de PLUG-IN PET, firma china de estilo de vida enfocada en el acompañamiento entre personas y mascotas, ampliando así su presencia publicitaria más allá de la moda y la belleza.",
+            "La campaña presentó desde el 20 de diciembre dos conceptos fotográficos contrastantes que captaron la atención de medios como Hansbiz, BreakNews, Slist y BNT News: por un lado, un estilo clásico y sofisticado en un espacio en tonos madera con traje gris oversized y corbata a rayas borgoña junto a perros y gatos; y por otro, una estampa festiva sobre paisaje nevado con camisa celeste, vestido negro de terciopelo y diadema de reno.",
+            "En paralelo, la noche del 20 de diciembre An Yu-jin actualizó su cuenta oficial de Instagram (@_yujin_an) con una galería callejera nocturna luciendo abrigo largo marrón, jeans y bufanda negra bajo la afectuosa frase \"나 안아아아\" (\"Abrázame\"), desatando elogios de DIVE y portales como Chosun Ilbo, OSEN, Top Star News y Esquire Korea.",
+            "La doble aparición refuerza la visibilidad de An Yu-jin en la recta final de diciembre mientras IVE alterna sus compromisos internacionales con los preparativos para las galas televisivas de fin de año en Corea."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/_yujin_an/",
+                handle: "@_yujin_an",
+                title: "Instagram Oficial · An Yu-jin (IVE)",
+                caption: "Visita el perfil oficial de An Yu-jin para ver su galería invernal nocturna con abrigo marrón y el mensaje \"나 안아아아\"."
+            }
+        ],
+        source: "Starship Entertainment · Hansbiz · BreakNews · Slist · Chosun Ilbo · Top Star News · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-rei-harpers-bazaar-japan-modelpress-2026",
+        title: "Rei protagonizará la portada de Harper's BAZAAR Japan y destaca en medios japoneses por su estilo en Instagram",
+        category: "Moda y Redes",
+        date: "20 de diciembre de 2026",
+        isoDate: "2026-12-20",
+        isWeekly: false,
+        image: "img/rei.webp",
+        imageAlt: "Rei de IVE en retrato editorial reciente",
+        summary: "Anunciada como estrella de portada de Harper's BAZAAR Japan (marzo de 2027) con un reportaje de 8 páginas, Rei también acaparó titulares en Modelpress el 20 de diciembre por su estilismo en @reinyourheart y apareció junto a Leeseo en la actualización de POP MART Korea.",
+        content: [
+            "Rei de IVE fue confirmada como la modelo de portada de la edición regular de marzo de 2027 de la revista de moda Harper's BAZAAR Japan, cuya salida a la venta en territorio japonés está programada para el 20 de enero de 2027 junto a una edición especial protagonizada por Natalie Portman.",
+            "Según detallan los anuncios editoriales y de preventa en Japón, el número incluirá una sesión fotográfica exclusiva y entrevista de ocho páginas dedicadas a Rei, consolidando su presencia individual en el mercado editorial nipón de cara al inicio de 2027.",
+            "En paralelo, el 20 de diciembre de 2026 el portal japonés Modelpress dedicó un artículo especial al estilo cotidiano compartido por Rei en su cuenta oficial de Instagram (@reinyourheart), donde lució una camiseta blanca ajustada y pantalones de mezclilla acampanados bajo el mensaje \"올해의 설렘은 올해 안에\" (\"La emoción de este año, dentro de este año\"), recibiendo elogios del público japonés por sus proporciones naturales.",
+            "La visibilidad de Rei en redes cerró la semana con una actualización oficial publicada el 18 de diciembre por POP MART Korea en Instagram junto a Leeseo, celebrando la visita de ambas integrantes a la tienda insignia de Gangnam por la colección colaborativa \"IVE Fall into Sweetness\" inspirada en sus personajes de MINIVE, Naori e Irang-i."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/reinyourheart/",
+                handle: "@reinyourheart",
+                title: "Instagram Oficial · Rei (IVE)",
+                caption: "Visita el perfil oficial de Rei para ver su estilismo destacado por Modelpress y seguir sus próximos proyectos editoriales en Japón."
+            }
+        ],
+        source: "Harper's BAZAAR Japan · Modelpress · HMV Japan · POP MART Korea · Instagram Oficial · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-liz-jun-hyun-moo-plan-5-2026",
+        title: "Gaeul y Liz celebran el estreno de la quinta temporada de \"Jun Hyun-moo Plan 5\" en MBN",
+        category: "Eventos",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: false,
+        image: "img/gaeul.jpg",
+        imageAlt: "Gaeul de IVE en retrato editorial",
+        summary: "El 18 de diciembre, Gaeul y Liz enviaron un mensaje especial en video para el primer episodio de \"Jun Hyun-moo Plan 5\", recordando con humor su paso sin guion por el programa gastronómico de MBN y E Channel.",
+        content: [
+            "El 18 de diciembre de 2026, el programa de viajes y gastronomía de MBN y E Channel \"Jun Hyun-moo Plan 5\", conducido por Jun Hyun-moo y KwakTube, dio inicio oficial a su quinta temporada con una emisión especial cargada de recuerdos y mensajes de antiguos invitados.",
+            "Para celebrar la trayectoria del formato tras haber recibido a 177 invitados conocidos como \"amigos de mesa\" y recorrido 381 restaurantes locales, el estreno presentó un relevo de videos de felicitación y un pastel conmemorativo en el que participaron Gaeul y Liz de IVE junto a figuras como Jung Woo, Im Soo-hyang, Lee Chan-won y U-Know Yunho.",
+            "Durante su intervención, Gaeul y Liz evocaron la experiencia vivida en su aparición anterior en la región norte de Gyeonggi durante la cuarta temporada, comentando entre risas que \"al hacerlo juntas, realmente fue sin ningún plan\" y enviando sus mejores deseos para el nuevo ciclo.",
+            "La participación televisiva de ambas integrantes coincidió con una semana activa para el grupo entre los reconocimientos críticos a la canción en solitario \"Odd\" de Gaeul en NME y la antesala de los encuentros de fin de año en Japón y Corea."
+        ],
+        bodyImages: [
+            {
+                src: "img/liz.jpg",
+                alt: "Liz de IVE en retrato editorial",
+                caption: "Liz acompañó a Gaeul en el mensaje especial de felicitación para el estreno de \"Jun Hyun-moo Plan 5\".",
+                afterParagraph: 2
+            }
+        ],
+        source: "StarNews Korea · Chosun Ilbo · iMBC · MBN / E Channel · Diciembre 2026"
+    },
+    {
+        id: "news-ive-on-renegade-mv-behind-2026",
+        title: "IVE muestra el rodaje del videoclip de \"Renegade\" con el estreno de \"[IVE ON] 'Renegade' MV BEHIND\"",
+        category: "Lanzamientos",
+        date: "18 de diciembre de 2026",
+        isoDate: "2026-12-18",
+        isWeekly: false,
+        image: "img/news-ive-on-renegade-mv-behind-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en la miniatura oficial de [IVE ON] Renegade MV BEHIND",
+        summary: "El 18 de diciembre el canal oficial de YouTube de IVE publicó el detrás de cámaras de la grabación del videoclip de \"Renegade\", completando la serie documental de su colaboración con PUBG.",
+        content: [
+            "El 18 de diciembre de 2026, Starship Entertainment estrenó en el canal oficial de YouTube de IVE el episodio \"[IVE ON] 'Renegade' MV BEHIND\", abriendo una ventana directa al set de filmación del videoclip de \"Renegade\".",
+            "A lo largo del material, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo comparten la preparación de escenas, vestuarios tácticos y momentos distendidos entre tomas durante la producción audiovisual realizada junto a PUBG: BATTLEGROUNDS y PUBG MOBILE.",
+            "Con este lanzamiento, la serie [IVE ON] completa el recorrido detrás de cámaras del sencillo inaugural del proyecto musical \"THE SQUAD\" de Krafton, sumándose a \"[IVE ON] 'Renegade' Recording BEHIND\" del 7 de diciembre y \"[IVE ON] 'Renegade' DANCE PRACTICE BEHIND\" del 15 de diciembre.",
+            "El estreno llega en plena recta final de diciembre, mientras las seis integrantes combinan sus compromisos promocionales en Japón con la preparación para los festivales televisivos de fin de año en Corea y su encore agotado en el KSPO DOME."
+        ],
+        videos: [
+            {
+                title: "[IVE ON] 'Renegade' MV BEHIND (Oficial)",
+                youtubeId: "zQW-pNAMT74"
+            }
+        ],
+        source: "Canal Oficial IVE · Starship Entertainment · NC Press · Diciembre 2026"
+    },
+    {
         id: "news-ive-brand-reputation-member-december-2026",
         title: "An Yu-jin, Liz, Leeseo y Jang Wonyoung lideran la presencia de IVE en el Top 30 de reputación de marca de diciembre",
         category: "Premios",
         date: "20 de diciembre de 2026",
         isoDate: "2026-12-20",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/IVElooks.jpg",
         imageAlt: "Las seis integrantes de IVE en retrato grupal de gala en diciembre de 2026",
         summary: "El 20 de diciembre, el Instituto Coreano de Investigación Empresarial ubicó a cuatro integrantes de IVE en el Top 30 individual (Jang Wonyoung #2, An Yu-jin #11, Liz #17 y Leeseo #30) y a Gaeul (#42) y Rei (#51) dentro del listado general.",
@@ -65,7 +324,7 @@ const diveNewsData = [
         category: "Eventos",
         date: "19 de diciembre de 2026",
         isoDate: "2026-12-19",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/ive-lkc-concept.jpeg",
         imageAlt: "Las seis integrantes de IVE en la sesión conceptual oficial de su quinto EP Looks Can Kill",
         summary: "El 19 de diciembre el sexteto encabezó cuatro sesiones presenciales con DIVE en Ariake, Tokio, el mismo día en que ORICON NEWS anunció la participación de IVE con \"Housewarming Party\" en D'FESTA THE ORIGIN in TOKYO.",
@@ -103,7 +362,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "18 de diciembre de 2026",
         isoDate: "2026-12-18",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/dive-day-2026-yujin.jpg",
         imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
         summary: "La líder de IVE publicó el 18 de diciembre en @_yujin_an una serie de fotografías festivas con gorro rojo de Santa y top borgoña con encaje negro que captaron la atención de la prensa surcoreana y DIVE.",

@@ -26,12 +26,202 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-ive-sbs-gayo-daejeon-30th-day1-2026",
+        title: "IVE brilla en el 2026 SBS Gayo Daejeon 30th con An Yu-jin como MC y escenario especial de Leeseo",
+        category: "Eventos",
+        date: "24 de diciembre de 2026",
+        isoDate: "2026-12-24",
+        isWeekly: true,
+        image: "img/news-ive-sbs-gayo-daejeon-2026.jpg",
+        imageAlt: "IVE en su presentación durante el 2026 SBS Gayo Daejeon 30th",
+        summary: "El 24 de diciembre de 2026, IVE protagonizó el Día 1 del 2026 SBS Gayo Daejeon 30th en KINTEX con una potente actuación grupal, el quinto año consecutivo de An Yu-jin como conductora de fin de año y la colaboración de Leeseo en \"MIROTIC\".",
+        content: [
+            "El 24 de diciembre de 2026, en plena Nochebuena, las seis integrantes de IVE (An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo) encabezaron el Día 1 del \"2026 SBS Gayo Daejeon 30th\" en el Centro de Exposiciones 1 de KINTEX en Ilsan, Goyang, abriendo su jornada sobre la alfombra roja con estilismos de estética invernal, cortes crop y siluetas de tiro bajo antes de tomar el escenario principal con el bloque \"INTRO + Girls Girls Girls + BRIDGE + Looks Can Kill\".",
+            "Además del espectáculo grupal, An Yu-jin asumió la conducción de la gala junto a Yeonjun de TOMORROW X TOGETHER y Sungchan de RIIZE, alcanzando su quinto año consecutivo al frente del festival de fin de año de SBS desde 2022 y su séptima participación total como presentadora de Gayo Daejeon sumando las ediciones de verano. En la apertura por el 30.º aniversario, la líder de IVE apareció a bordo de un carruaje e interpretó una versión especial del clásico \"White\" de Fin.K.L.",
+            "La noche también dejó protagonismo individual para Leeseo, quien formó equipo con Kyujin de NMIXX y Minami de RESCENE en un homenaje por el 30.º aniversario dedicado a \"주문 (MIROTIC)\" de TVXQ. Pese a un breve fallo de transmisión que dejó la pantalla en negro durante unos tres segundos en medio de un cambio de cámara, las tres intérpretes mantuvieron el pulso escénico sin perder precisión.",
+            "Tras bambalinas, Rei relató a los fans a través de Bubble que su micrófono quedó silenciado durante la emisión en vivo pese a haberlo cambiado antes de salir al escenario por el mismo inconveniente técnico ocurrido en el ensayo, confesando que se sintió muy apenada y nerviosa al no poder hacer oír su voz; sin embargo, Liz se acercó a consolarla de inmediato y grabó un TikTok junto a ella para devolverle la sonrisa."
+        ],
+        bodyLists: [
+            {
+                kicker: "KINTEX, Ilsan · 24 de diciembre de 2026 (Día 1)",
+                title: "Momentos clave de IVE en el 2026 SBS Gayo Daejeon 30th",
+                note: "Cobertura oficial de SBS, Soompi, Chosun Ilbo, MHN Sports y Top Star News.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "GRUPO", label: "INTRO + Girls Girls Girls + BRIDGE + Looks Can Kill", detail: "Presentación estelar de las seis integrantes tras su paso por la alfombra roja de Nochebuena", highlight: true },
+                    { rank: "MC / SOLO", label: "An Yu-jin (MC con Yeonjun y Sungchan) + \"White\"", detail: "Quinto año consecutivo en Gayo Daejeon de fin de año (7.º en total), entrada en carruaje y homenaje a Fin.K.L", highlight: true },
+                    { rank: "COLAB", label: "Leeseo × Kyujin (NMIXX) × Minami (RESCENE)", detail: "Escenario especial homenaje interpretando \"주문 (MIROTIC)\" de TVXQ", highlight: true },
+                    { rank: "BACKSTAGE", label: "Rei y Liz tras la transmisión en vivo", detail: "Liz consoló a Rei tras un fallo de micrófono silenciado y grabaron juntas un TikTok para animar el cierre" }
+                ]
+            }
+        ],
+        videos: [
+            {
+                title: "IVE (아이브) - INTRO + Girls Girls Girls + BRIDGE + Looks Can Kill @2026 SBS GayoDaejeon 30TH",
+                youtubeId: "V8s1bJGX2KE"
+            },
+            {
+                title: "MC An Yu-jin - White (Orig. Fin.K.L) @2026 SBS GayoDaejeon 30TH",
+                youtubeId: "vuiTfAzMrXo"
+            }
+        ],
+        source: "SBS · Soompi · Chosun Ilbo · Maeil Business Newspaper · MHN Sports · Top Star News · Pickcon · Diciembre 2026"
+    },
+    {
+        id: "news-ive-christmas-part-switch-2026",
+        title: "IVE celebra Nochebuena en YouTube con el especial \"IVE's Christmas | 압망진창 대환장 파트체인지\"",
+        category: "Lanzamientos",
+        date: "24 de diciembre de 2026",
+        isoDate: "2026-12-24",
+        isWeekly: true,
+        image: "img/news-ive-christmas-part-switch-2026.jpg",
+        imageAlt: "Las seis integrantes de IVE en la miniatura oficial de IVE's Christmas | 압망진창 대환장 파트체인지",
+        summary: "El 24 de diciembre de 2026, el canal oficial de YouTube de IVE estrenó el especial navideño de intercambio de partes en el que An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo intercambian roles entre risas para festejar con DIVE.",
+        content: [
+            "En la jornada del 24 de diciembre de 2026, Starship Entertainment estrenó en el canal oficial de YouTube de IVE el contenido especial navideño titulado \"IVE's Christmas | 압망진창 대환장 파트체인지\", preparado como obsequio de Nochebuena para DIVE en todo el mundo.",
+            "Fiel al espíritu juguetón que anticipa su título, el video reúne a An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo en un reto de intercambio de partes lleno de ocurrencias, tropiezos divertidos y complicidad grupal mientras intentan sacar adelante los roles de sus compañeras.",
+            "El estreno llega en una Nochebuena especialmente activa para el sexteto, coincidiendo con su participación en el Día 1 del 2026 SBS Gayo Daejeon 30th y con la celebración por el anuncio de sus primeros conciertos en solitario en el MUFG Stadium de Tokio para julio de 2027."
+        ],
+        videos: [
+            {
+                title: "IVE's Christmas | 압망진창 대환장 파트체인지 (Oficial)",
+                youtubeId: "wIw8CTMPDPw"
+            }
+        ],
+        source: "Canal Oficial IVE (@IVEstarship) · Starship Entertainment · Diciembre 2026"
+    },
+    {
+        id: "news-wonyoung-winter-steps-ugg-instagram-2026",
+        title: "Jang Wonyoung comparte postales invernales en Instagram bajo el mensaje \"Something lovely for my winter steps\"",
+        category: "Moda y Redes",
+        date: "24 de diciembre de 2026",
+        isoDate: "2026-12-24",
+        isWeekly: true,
+        image: "img/dive-day-2026-wonyoung.jpg",
+        imageAlt: "Jang Wonyoung de IVE en retrato editorial reciente",
+        summary: "Medios surcoreanos como Newsis, StarNews Korea y Xportsnews destacaron entre el 22 y el 24 de diciembre la galería de Jang Wonyoung en @for_everyoung10 junto a UGG, combinando blusa blanca de encaje, cárdigan a rayas, minifalda marrón y botas con detalle de peluche.",
+        content: [
+            "El 22 de diciembre de 2026, Jang Wonyoung actualizó su cuenta oficial de Instagram (@for_everyoung10) con una galería invernal acompañada por la frase \"Something lovely for my winter steps\" y la etiqueta a la cuenta oficial de la marca de calzado UGG.",
+            "Según reseñaron medios surcoreanos como Newsis (el 24 de diciembre), StarNews Korea, Xportsnews y Sportsworldi, la integrante de IVE apostó por una combinación acogedora de blusa blanca con detalles de encaje, cárdigan tejido a rayas, minifalda marrón, calcetas tejidas y botas UGG adornadas con peluche.",
+            "Las fotografías, entre las que destacan varias selfis frente al espejo, llamaron la atención por su peinado recogido en moño alto con mechones sueltos y un rubor rosado en las mejillas que la prensa describió como una estampa de hada invernal llena de frescura y naturalidad.",
+            "La publicación mantuvo a Jang Wonyoung en tendencia durante la antesala navideña, enlazando con su reciente serie de seis portadas para DAZED Korea junto a Dior y su presencia junto a todo IVE en el 2026 SBS Gayo Daejeon 30th."
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/for_everyoung10/",
+                handle: "@for_everyoung10",
+                title: "Instagram Oficial · Jang Wonyoung (IVE)",
+                caption: "Visita el perfil oficial de Jang Wonyoung para ver su galería invernal con el mensaje \"Something lovely for my winter steps\"."
+            }
+        ],
+        source: "Instagram Oficial (@for_everyoung10) · Newsis · StarNews Korea · Xportsnews · Sportsworldi · Diciembre 2026"
+    },
+    {
+        id: "news-ive-mufg-stadium-tokyo-2027",
+        title: "IVE anuncia su primer concierto en solitario en el MUFG Stadium (Estadio Nacional de Japón) en Tokio para julio de 2027",
+        category: "Eventos",
+        date: "23 de diciembre de 2026",
+        isoDate: "2026-12-23",
+        isWeekly: false,
+        image: "img/news-ive-mufg-stadium-2027.png",
+        imageAlt: "Logotipo oficial de IVE en su portal japonés tras el anuncio del concierto en el MUFG Stadium",
+        summary: "El 23 de diciembre de 2026 se anunció que IVE ofrecerá dos conciertos en solitario en el MUFG Stadium (Estadio Nacional de Japón) el 3 y 4 de julio de 2027, logrando la llegada más rápida de la historia para un artista extranjero desde su debut.",
+        content: [
+            "El 23 de diciembre de 2026, Starship Entertainment y la agencia japonesa Amuse confirmaron a través del sitio oficial japonés de IVE (ive-official.jp) que el grupo celebrará su primer concierto en solitario en el MUFG Stadium (Estadio Nacional de Japón) en Tokio los días sábado 3 y domingo 4 de julio de 2027.",
+            "Con este anuncio, recogido por medios japoneses como ORICON NEWS, Modelpress, BARKS y Real Sound, An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo alcanzarán ese histórico recinto en cinco años y siete meses desde su debut en diciembre de 2021, estableciendo el récord como el artista extranjero más rápido de la historia en encabezar un concierto en solitario en el Estadio Nacional.",
+            "De acuerdo con la información oficial difundida junto al anuncio, ambas jornadas en el MUFG Stadium tendrán apertura de puertas a las 3:00 p.m. JST e inicio del espectáculo a las 5:00 p.m. JST, con entradas en modalidad de asiento reservado a un precio de 14,800 yenes (impuestos incluidos).",
+            "El mismo 23 de diciembre a las 6:00 p.m. JST dio inicio la primera etapa de preventa para miembros de larga trayectoria del club de fans oficial DIVE JAPAN (con tres años o más de antigüedad), que permanecerá abierta hasta el 7 de enero de 2027 y dará paso a las rondas generales para todo DIVE JAPAN en enero, coronando un cierre de año marcado por el lleno total de su encore en el KSPO DOME de Seúl."
+        ],
+        bodyLists: [
+            {
+                kicker: "MUFG Stadium (Estadio Nacional), Tokio · 3 y 4 de julio de 2027",
+                title: "Fechas del concierto y calendario de preventa DIVE JAPAN",
+                note: "Información oficial publicada el 23 de diciembre de 2026 por ive-official.jp, Amuse y BARKS.",
+                afterParagraph: 3,
+                items: [
+                    { rank: "3-4 JUL", label: "IVE en MUFG Stadium (Estadio Nacional de Japón)", detail: "Apertura de puertas 3:00 p.m. JST / Inicio 5:00 p.m. JST · Asiento reservado: 14,800 yenes", highlight: true },
+                    { rank: "RÉCORD", label: "5 años y 7 meses desde el debut", detail: "Marca histórica como el artista extranjero más rápido en dar un concierto en solitario en el recinto", highlight: true },
+                    { rank: "1.ª FASE", label: "Preventa DIVE JAPAN (miembros de 3+ años)", detail: "Del 23 de diciembre de 2026 (6:00 p.m. JST) al 7 de enero de 2027 (11:59 p.m. JST)" },
+                    { rank: "2.ª / 3.ª", label: "Preventas para todos los miembros de DIVE JAPAN", detail: "Segunda ronda del 8 al 19 de enero de 2027 y tercera ronda del 20 al 27 de enero de 2027" }
+                ]
+            }
+        ],
+        source: "IVE Japan Official Site (ive-official.jp) · Amuse · ORICON NEWS · Modelpress · BARKS · Real Sound · Diciembre 2026"
+    },
+    {
+        id: "news-liz-ive-on-hm-behind-2026",
+        title: "Liz protagoniza \"[IVE ON] LIZ X H&M BEHIND\" con el detrás de cámaras de su campaña otoño-invierno 2026",
+        category: "Lanzamientos",
+        date: "22 de diciembre de 2026",
+        isoDate: "2026-12-22",
+        isWeekly: false,
+        image: "img/news-liz-hm-behind-2026.jpg",
+        imageAlt: "Liz de IVE en la miniatura oficial de [IVE ON] LIZ X H&M BEHIND",
+        summary: "El 22 de diciembre de 2026, el canal oficial de YouTube de IVE estrenó el video detrás de cámaras de Liz durante su sesión fotográfica como ícono de estilo para la colección otoño-invierno 2026 de H&M en la Gran China.",
+        content: [
+            "El 22 de diciembre de 2026, Starship Entertainment publicó en el canal oficial de YouTube de IVE el episodio \"[IVE ON] LIZ X H&M BEHIND\", mostrando la jornada de rodaje y fotografía protagonizada por Liz en su papel como ícono de estilo de la colección otoño-invierno 2026 de H&M para la región de la Gran China.",
+            "A lo largo del video, los seguidores pueden ver a la vocalista de IVE desenvolverse frente a la cámara con distintos cambios de vestuario que reflejan la versatilidad destacada por medios como Chosun Ilbo y BreakNews tras el anuncio de la colaboración.",
+            "Entre los estilismos captados en la sesión figuran un conjunto clásico de cárdigan con patrón argyle, camisa azul y falda marrón, una propuesta casual con suéter tejido colorido y jeans amplios, y un look urbano de vestido con estampado tipo periódico combinado con abrigo negro de peluche.",
+            "El lanzamiento audiovisual combina la faceta profesional de Liz durante cada toma con momentos espontáneos y cercanos en los descansos del set, reforzando su presencia individual en moda justo después de haber liderado el impulso semanal del grupo en el ranking de MSN Corea."
+        ],
+        videos: [
+            {
+                title: "[IVE ON] LIZ X H&M BEHIND (Oficial)",
+                youtubeId: "DL-rigd7vL8"
+            }
+        ],
+        source: "Canal Oficial IVE · Starship Entertainment · Chosun Ilbo · BreakNews · Diciembre 2026"
+    },
+    {
+        id: "news-leeseo-gaeul-instagram-december-23-2026",
+        title: "Leeseo comparte un momento de descanso con su tableta en Instagram tras la sesión gótica \"a wicked feast\" de Gaeul",
+        category: "Moda y Redes",
+        date: "23 de diciembre de 2026",
+        isoDate: "2026-12-23",
+        isWeekly: false,
+        image: "img/leeseo-mma2026.jpg",
+        imageAlt: "Leeseo de IVE en retrato editorial reciente",
+        summary: "El 23 de diciembre de 2026, Leeseo publicó en @eeseooes fotografías en su camerino con suéter tejido rosa y tableta en mano, mientras Gaeul compartió en @fallingin__fall una estética gótica de blusa blanca de encaje y perlas bajo el título \"a wicked feast\".",
+        content: [
+            "El 23 de diciembre de 2026, Leeseo actualizó su cuenta oficial de Instagram (@eeseooes) con una nueva serie de fotografías cotidianas tomadas en lo que aparenta ser una sala de espera entre compromisos de fin de año.",
+            "Según reseñaron Top Star News y Kpopping, la integrante menor de IVE aparece con un suéter tejido en tono rosa, apoyando el mentón en una mano mientras observa con atención la pantalla de su tableta, acompañada en la mesa por un minibolso negro y pequeños dispositivos que acentúan una atmósfera relajada.",
+            "Esa misma jornada del 23 de diciembre, Gaeul también llamó la atención en su perfil oficial de Instagram (@fallingin__fall) con una selfi de estética gótica titulada \"a wicked feast\", en la que combinó una blusa blanca de cuello de encaje, collares de perlas en capas, aretes colgantes, peinado recogido y un tenedor ornamental como utilería.",
+            "Las actualizaciones paralelas de Leeseo y Gaeul mantienen a las integrantes de IVE en conversación constante con DIVE en la víspera de las galas navideñas y de fin de año en Corea."
+        ],
+        bodyImages: [
+            {
+                src: "img/gaeul.jpg",
+                alt: "Gaeul de IVE en retrato editorial",
+                caption: "Gaeul también actualizó @fallingin__fall el 23 de diciembre con una estética gótica bajo el mensaje \"a wicked feast\".",
+                afterParagraph: 3
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/eeseooes/",
+                handle: "@eeseooes",
+                title: "Instagram Oficial · Leeseo (IVE)",
+                caption: "Visita el perfil oficial de Leeseo para ver sus fotografías del 23 de diciembre en el camerino con suéter rosa y tableta."
+            },
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/fallingin__fall/",
+                handle: "@fallingin__fall",
+                title: "Instagram Oficial · Gaeul (IVE)",
+                caption: "Explora el perfil oficial de Gaeul para ver su publicación del 23 de diciembre titulada \"a wicked feast\"."
+            }
+        ],
+        source: "Instagram Oficial (@eeseooes, @fallingin__fall) · Top Star News · Kpopping · Diciembre 2026"
+    },
+    {
         id: "news-yujin-mbc-gayo-daejejeon-woochan-2026",
         title: "An Yu-jin protagonizará una colaboración especial junto a Woochan en el 2026 MBC Gayo Daejejeon: SHOUT OUT",
         category: "Eventos",
         date: "22 de diciembre de 2026",
         isoDate: "2026-12-22",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/yujin-mma2026.jpg",
         imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
         summary: "MBC anunció el 22 de diciembre el primer bloque de colaboraciones del 2026 MBC Gayo Daejejeon: SHOUT OUT, confirmando una presentación especial entre An Yu-jin de IVE y Woochan de ALLDAY PROJECT para el 31 de diciembre.",
@@ -63,7 +253,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "21 de diciembre de 2026",
         isoDate: "2026-12-21",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/gaeul-mma2026.jpg",
         imageAlt: "Gaeul de IVE en retrato editorial reciente",
         summary: "El 21 de diciembre Gaeul actualizó su cuenta oficial @fallingin__fall con una serie de fotos luciendo chaqueta de cuero negra y vestido blanco, un día después de que Rei publicara en @reinyourheart retratos junto a Gaeul, An Yu-jin y Kazuha de LE SSERAFIM.",
@@ -105,7 +295,7 @@ const diveNewsData = [
         category: "Premios",
         date: "21 de diciembre de 2026",
         isoDate: "2026-12-21",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/liz-mma2026.jpg",
         imageAlt: "Liz de IVE en retrato editorial reciente",
         summary: "Entre el 20 y el 21 de diciembre se confirmaron tres hitos para IVE: el puesto #1 en reservas semanales de KOPIS por su encore en el KSPO DOME, el #1 en la semana 51 de MSN Corea liderado por Liz y la inclusión de \"SNAKESKIN\" entre los mejores B-sides de 2026 según Genius Korea.",

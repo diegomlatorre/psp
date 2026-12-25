@@ -88,4 +88,81 @@ document.addEventListener("DOMContentLoaded", () => {
             deferredIframes.forEach(loadIframe);
         }
     }
+
+    // Estreno automático de IVE's Rewind 2026: 30 de diciembre de 2026 a las 12:00 a.m. (-05:00)
+    const REWIND_RELEASE_AT = new Date("2026-12-30T00:00:00-05:00").getTime();
+    const params = new URLSearchParams(window.location.search);
+    const isRewindPreviewOverride = params.get("previewRewind") === "1";
+
+    const activateRewindRelease = () => {
+        const previewRibbon = document.getElementById("rwPreviewRibbon");
+        if (previewRibbon) {
+            previewRibbon.hidden = true;
+            const robotsMeta = document.querySelector("meta[name='robots']");
+            if (robotsMeta) {
+                robotsMeta.setAttribute("content", "index, follow");
+            }
+        }
+
+        const rewindModal = document.getElementById("rewindLaunchModal");
+        if (rewindModal) {
+            const dismissedKey = "dive_rewind_2026_dismissed";
+            if (!isRewindPreviewOverride && sessionStorage.getItem(dismissedKey) === "1") {
+                return;
+            }
+            rewindModal.hidden = false;
+
+            const closeModal = () => {
+                rewindModal.hidden = true;
+                if (!isRewindPreviewOverride) {
+                    sessionStorage.setItem(dismissedKey, "1");
+                }
+            };
+
+            rewindModal.querySelectorAll("[data-close-rewind]").forEach((el) => {
+                el.addEventListener("click", closeModal);
+            });
+
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape" && !rewindModal.hidden) {
+                    closeModal();
+                }
+            });
+        }
+    };
+
+    const countdownEl = document.getElementById("rwCountdownText");
+    const updateRewindCountdown = () => {
+        const remaining = REWIND_RELEASE_AT - Date.now();
+        if (remaining <= 0) {
+            activateRewindRelease();
+            return false;
+        }
+        if (countdownEl) {
+            const totalSeconds = Math.floor(remaining / 1000);
+            const days = Math.floor(totalSeconds / 86400);
+            const hours = Math.floor((totalSeconds % 86400) / 3600);
+            const mins = Math.floor((totalSeconds % 3600) / 60);
+            const secs = totalSeconds % 60;
+            countdownEl.textContent = `Estreno automático: 30 dic 2026, 12:00 a.m. · Faltan ${days}d ${hours}h ${mins}m ${secs}s`;
+        }
+        return true;
+    };
+
+    if (isRewindPreviewOverride || Date.now() >= REWIND_RELEASE_AT) {
+        activateRewindRelease();
+    } else {
+        updateRewindCountdown();
+        const msUntilRelease = REWIND_RELEASE_AT - Date.now();
+        if (msUntilRelease > 0 && msUntilRelease < 2147483647) {
+            window.setTimeout(activateRewindRelease, msUntilRelease);
+        }
+        if (countdownEl) {
+            const timer = window.setInterval(() => {
+                if (!updateRewindCountdown()) {
+                    window.clearInterval(timer);
+                }
+            }, 1000);
+        }
+    }
 });

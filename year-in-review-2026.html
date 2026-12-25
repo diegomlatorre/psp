@@ -27,11 +27,11 @@
         <div class="rw-progress-bar" id="rwProgressBar"></div>
     </div>
 
-    <!-- Banda de borrador (eliminar el 30 de diciembre al publicar) -->
-    <div class="rw-preview-ribbon" role="status">
+    <!-- Banda de borrador (se oculta automáticamente el 30 de diciembre de 2026 a las 12:00 a.m. -05:00) -->
+    <div class="rw-preview-ribbon" id="rwPreviewRibbon" role="status">
         <div class="container rw-preview-inner">
             <span class="rw-preview-tag"><span class="rw-preview-dot" aria-hidden="true"></span>Vista Previa Privada · Rewind 2026</span>
-            <span>Estreno programado: 30 de diciembre de 2026 · No enlazada en portada todavía</span>
+            <span id="rwCountdownText">Estreno automático: 30 de diciembre de 2026 · 12:00 a.m. (-05:00)</span>
         </div>
     </div>
 

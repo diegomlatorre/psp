@@ -26,12 +26,106 @@ const diveNewsData = [
         source: "Starship Entertainment · Krafton / PUBG · Diciembre 2026"
     },
     {
+        id: "news-liz-leeseo-christmas-instagram-2026",
+        title: "Liz y Leeseo comparten sus postales navideñas en Instagram con estilismos de Santa y reno",
+        category: "Moda y Redes",
+        date: "25 de diciembre de 2026",
+        isoDate: "2026-12-25",
+        isWeekly: true,
+        image: "img/dive-day-2026-liz.jpg",
+        imageAlt: "Liz de IVE en retrato editorial festivo",
+        summary: "El 25 de diciembre de 2026, Liz (@liz.yeyo) y Leeseo (@eeseooes) celebraron la Navidad en Instagram con selfis festivas de diadema de reno, capa de Santa, lazos rojos y postales junto a un muñeco de nieve.",
+        content: [
+            "El 25 de diciembre de 2026, Liz actualizó su cuenta oficial de Instagram (@liz.yeyo) con una serie de selfis acompañadas por el saludo \"Merry Christmas\". Según reseñó Top Star News, la vocalista de IVE lució una diadema brillante con astas de reno, una capa roja de Santa y un suéter blanco junto a una gran figura de Santa Claus y adornos de muñeco de nieve.",
+            "La publicación navideña llegó apenas un día después de que el 24 de diciembre Liz compartiera otras imágenes bajo la frase \"남은 겨울 예쁘게 보내기\" (\"Pasar bonito lo que queda del invierno\"), donde medios como Sportalkorea y News1 destacaron su combinación de suéter negro a cuadros con corbata y cinturón dorados, falda corta marrón y calcetas largas en rojo intenso.",
+            "Ese mismo 25 de diciembre, Leeseo también se sumó a la celebración desde su perfil oficial de Instagram (@eeseooes) con una galería nocturna descrita por Top Star News como una postal navideña junto a un muñeco de nieve. La integrante menor de IVE posó con una capa roja adornada con peluche blanco, dos lazos rojos en el cabello y una caja de regalo transparente con gran moño frente a un muñeco de nieve con gorro de Santa.",
+            "Ambas actualizaciones cierran una semana intensa tras el paso del sexteto por el Día 1 del 2026 SBS Gayo Daejeon 30th y reflejan la cercanía de Liz y Leeseo con DIVE al cierre de un 2026 marcado por \"REVIVE+\" y \"Looks Can Kill\"."
+        ],
+        bodyImages: [
+            {
+                src: "img/dive-day-2026-leeseo.jpg",
+                alt: "Leeseo de IVE en retrato editorial reciente",
+                caption: "Leeseo (@eeseooes) compartió el 25 de diciembre fotografías navideñas vestida de Santa junto a un muñeco de nieve y obsequios.",
+                afterParagraph: 3
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/liz.yeyo/",
+                handle: "@liz.yeyo",
+                title: "Instagram Oficial · Liz (IVE)",
+                caption: "Visita el perfil oficial de Liz para ver sus selfis de Navidad con diadema de reno y capa de Santa, además de su estilismo invernal del 24 de diciembre."
+            },
+            {
+                platform: "instagram",
+                url: "https://www.instagram.com/eeseooes/",
+                handle: "@eeseooes",
+                title: "Instagram Oficial · Leeseo (IVE)",
+                caption: "Explora el perfil oficial de Leeseo para ver sus fotografías navideñas con capa roja, lazos y muñeco de nieve."
+            }
+        ],
+        source: "Instagram Oficial (@liz.yeyo, @eeseooes) · Top Star News · Sportalkorea · News1 · Diciembre 2026"
+    },
+    {
+        id: "news-gaeul-temperature-ep41-haneul-berriz-2026",
+        title: "Gaeul recibe a Haneul de KISS OF LIFE en \"Gaeul's Temperature\" y saluda a DIVE en Berriz por Navidad",
+        category: "Lanzamientos",
+        date: "25 de diciembre de 2026",
+        isoDate: "2026-12-25",
+        isWeekly: true,
+        image: "img/news-gaeul-temperature-ep41-haneul-2026.jpg",
+        imageAlt: "Gaeul de IVE junto a Haneul de KISS OF LIFE en la miniatura oficial de Gaeul's Temperature episodio 41",
+        summary: "Entre el 23 y el 25 de diciembre, prensa surcoreana destacó el episodio 41 de \"가을의 온도\" (Gaeul's Temperature) con Haneul de KISS OF LIFE decorando el árbol de Navidad, mientras Gaeul también conectó en Berriz con su directo \"메리크리스마스❤️\".",
+        content: [
+            "Entre el 23 y el 25 de diciembre de 2026, medios surcoreanos como Chosun Ilbo, Top Star News, MHN Sports y NC Press destacaron el episodio 41 del canal personal de YouTube de Gaeul, \"가을의 온도\" (Gaeul's Temperature), titulado \"A Christmas miracle has happened! | Admin Night\" y publicado el 23 de diciembre con Haneul de KISS OF LIFE como invitada especial.",
+            "El encuentro, concretado tras las constantes peticiones de los fans, reunió a ambas artistas bajo el concepto \"Admin Night\". Al descubrir que comparten el mismo tipo de MBTI, Gaeul y Haneul conversaron con naturalidad sobre cine, lectura, ejercicio, manejo del estrés y rutinas matutinas para reducir la hinchazón facial, como el lavado con agua helada y las pantuflas de acupresión.",
+            "Como parte del especial navideño, ambas decoraron juntas un árbol de Navidad con fotografías Polaroid y lazos, intercambiaron libros (incluidas novelas de misterio y ensayos obsequiados por Haneul) y regalos por color, y compartieron buenos deseos mientras Gaeul animaba el sencillo navideño \"Greedy\" de KISS OF LIFE.",
+            "En paralelo, la noche del 24 de diciembre Gaeul también se conectó con DIVE en la comunidad oficial de IVE en Berriz (berriz.in/IVE) mediante la transmisión en vivo \"메리크리스마스❤️\" tras el 2026 SBS Gayo Daejeon 30th, comentando su corte bob, sus impresiones sobre la presentación de fin de año y sus gustos de pastel navideño."
+        ],
+        videos: [
+            {
+                title: "가을의 온도 41편 · A Christmas miracle has happened! | Admin Night (con Haneul)",
+                youtubeId: "-N_tV6MxtyA"
+            }
+        ],
+        socialEmbeds: [
+            {
+                platform: "berriz",
+                url: "https://berriz.in/IVE",
+                handle: "IVE · Comunidad Oficial en Berriz",
+                title: "Directo navideño de Gaeul en Berriz · 메리크리스마스❤️",
+                caption: "Visita la comunidad oficial de IVE en Berriz, donde Gaeul conversó en vivo con DIVE en Nochebuena tras el 2026 SBS Gayo Daejeon 30th.",
+                previewImage: "img/dive-day-2026-gaeul.jpg"
+            }
+        ],
+        source: "YouTube Oficial 가을의 온도 (@gaeul_mood) · Berriz · Chosun Ilbo · Top Star News · MHN Sports · NC Press · Diciembre 2026"
+    },
+    {
+        id: "news-yujin-sbs-gayo-laser-safety-2026",
+        title: "Exigen mayor seguridad en eventos tras exponerse a An Yu-jin a un puntero láser en el 2026 SBS Gayo Daejeon",
+        category: "Eventos",
+        date: "25 de diciembre de 2026",
+        isoDate: "2026-12-25",
+        isWeekly: true,
+        image: "img/yujin-mma2026.jpg",
+        imageAlt: "An Yu-jin de IVE en retrato editorial reciente",
+        summary: "El 25 de diciembre, medios como Newsis, Chosun Ilbo, Herald Corp y Koreaboo recogieron la preocupación de DIVE luego de que un punto láser rojo iluminara el rostro de An Yu-jin durante unos 10 segundos en el cierre en vivo del 2026 SBS Gayo Daejeon 30th.",
+        content: [
+            "El 25 de diciembre de 2026, numerosos medios surcoreanos e internacionales, entre ellos Newsis, Chosun Ilbo, Maeil Business Newspaper, Edaily, Herald Corp, Top Star News y Koreaboo, informaron sobre la preocupación generada tras un incidente de seguridad ocurrido durante el Día 1 del \"2026 SBS Gayo Daejeon 30th\" el 24 de diciembre en KINTEX, Ilsan.",
+            "Mientras An Yu-jin pronunciaba las palabras de cierre como conductora principal junto a Yeonjun de TOMORROW X TOGETHER y Sungchan de RIIZE, las cámaras de la transmisión en vivo y grabaciones del público captaron una luz roja de puntero láser dirigida hacia su rostro y zona ocular durante aproximadamente diez segundos.",
+            "A pesar de la incomodidad repentina que la llevó a cerrar brevemente los ojos y tensar la expresión por un instante, la líder de IVE mantuvo la compostura y completó sin interrupciones la despedida oficial de la gala.",
+            "Tras viralizarse las imágenes entre el 24 y el 25 de diciembre, DIVE y espectadores advirtieron sobre el riesgo de lesiones oculares por exposición directa a punteros láser y pidieron a SBS y a Starship Entertainment revisar el estado de salud visual de An Yu-jin, identificar a la persona responsable y reforzar los controles de objetos prohibidos en futuras galas, incluida la cita de IVE en el 2026 MBC Gayo Daejejeon el 31 de diciembre."
+        ],
+        source: "Newsis · Chosun Ilbo · Maeil Business Newspaper · Herald Corp · Edaily · Top Star News · Koreaboo · Diciembre 2026"
+    },
+    {
         id: "news-ive-sbs-gayo-daejeon-30th-day1-2026",
         title: "IVE brilla en el 2026 SBS Gayo Daejeon 30th con An Yu-jin como MC y escenario especial de Leeseo",
         category: "Eventos",
         date: "24 de diciembre de 2026",
         isoDate: "2026-12-24",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-sbs-gayo-daejeon-2026.jpg",
         imageAlt: "IVE en su presentación durante el 2026 SBS Gayo Daejeon 30th",
         summary: "El 24 de diciembre de 2026, IVE protagonizó el Día 1 del 2026 SBS Gayo Daejeon 30th en KINTEX con una potente actuación grupal, el quinto año consecutivo de An Yu-jin como conductora de fin de año y la colaboración de Leeseo en \"MIROTIC\".",
@@ -73,7 +167,7 @@ const diveNewsData = [
         category: "Lanzamientos",
         date: "24 de diciembre de 2026",
         isoDate: "2026-12-24",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/news-ive-christmas-part-switch-2026.jpg",
         imageAlt: "Las seis integrantes de IVE en la miniatura oficial de IVE's Christmas | 압망진창 대환장 파트체인지",
         summary: "El 24 de diciembre de 2026, el canal oficial de YouTube de IVE estrenó el especial navideño de intercambio de partes en el que An Yu-jin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo intercambian roles entre risas para festejar con DIVE.",
@@ -96,7 +190,7 @@ const diveNewsData = [
         category: "Moda y Redes",
         date: "24 de diciembre de 2026",
         isoDate: "2026-12-24",
-        isWeekly: true,
+        isWeekly: false,
         image: "img/dive-day-2026-wonyoung.jpg",
         imageAlt: "Jang Wonyoung de IVE en retrato editorial reciente",
         summary: "Medios surcoreanos como Newsis, StarNews Korea y Xportsnews destacaron entre el 22 y el 24 de diciembre la galería de Jang Wonyoung en @for_everyoung10 junto a UGG, combinando blusa blanca de encaje, cárdigan a rayas, minifalda marrón y botas con detalle de peluche.",
